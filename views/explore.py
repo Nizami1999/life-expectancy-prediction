@@ -1,10 +1,11 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from src.model import TARGET
-from src.ui import SERIES, get_data, get_metrics, label, show
+from src.model import DEATH_RATES, TARGET
+from src.ui import INCOME_COLORS, SERIES, get_data, get_metrics, label, show
 
-data, features = get_data(), get_metrics()["features"]
+data, features = get_data(), get_metrics()["features"] + DEATH_RATES
+FIRST, LAST = int(data["Year"].min()), int(data["Year"].max())
 
 st.title("Explore the data")
 countries_tab, factors_tab = st.tabs(["Compare countries", "Compare factors"])
@@ -13,7 +14,7 @@ with countries_tab:
     left, right = st.columns([2, 1])
     chosen = left.multiselect(
         "Countries (up to 5)", sorted(data["Country"].unique()),
-        default=["Hungary", "Japan", "Nigeria", "Brazil"], max_selections=5,
+        default=["Hungary", "Türkiye", "Japan", "Nigeria"], max_selections=5,
     )
     measure = right.selectbox("Measure", [TARGET] + features, format_func=label)
 
@@ -35,9 +36,9 @@ with countries_tab:
             )
         lines.update_layout(hovermode="x unified")
         lines.update_yaxes(title=label(measure))
-        lines.update_xaxes(range=[1999.5, 2015.5])
+        lines.update_xaxes(range=[FIRST - 0.5, LAST + 0.5])
         show(lines, legend=True)
-        st.caption("Gaps mean the value is missing. Sudden jumps are often errors in the source data.")
+        st.caption("Gaps mean the value is missing. Sudden drops in life expectancy often reflect disasters, conflicts or COVID-19.")
         with st.expander("Show as a table"):
             rows = data[data["Country"].isin(chosen)]
             st.dataframe(rows.pivot(index="Year", columns="Country", values=measure)[chosen])
@@ -46,20 +47,20 @@ with countries_tab:
 
 with factors_tab:
     left, right = st.columns([2, 1])
-    factor = left.selectbox("Factor", features, index=features.index("Schooling"), format_func=label)
-    year = right.select_slider("Year", range(2000, 2016), value=2014, key="factor_year")
+    factor = left.selectbox("Factor", features, index=features.index("Expected schooling"), format_func=label)
+    year = right.select_slider("Year", range(FIRST, LAST + 1), value=LAST, key="factor_year")
     rows = data[data["Year"] == year].dropna(subset=[factor, TARGET])
 
     # These cover several orders of magnitude, so a log axis is easier to read.
-    log = factor in ("GDP", "Population", "percentage expenditure", "Measles", "infant deaths", "under-five deaths", "HIV/AIDS")
+    log = factor in ("GDP", "Population", "HIV")
     shown = rows[rows[factor] > 0] if log else rows
 
     if len(shown) < 3:
         st.info("There is too little data for this factor and year. Try another year.")
     else:
         points = go.Figure()
-        for color, status in zip(SERIES, ["Developed", "Developing"]):
-            group = shown[shown["Status"] == status]
+        for status, color in INCOME_COLORS.items():
+            group = shown[shown["Income group"] == status]
             points.add_scatter(
                 x=group[factor], y=group[TARGET], text=group["Country"], name=status, mode="markers",
                 marker=dict(color=color, size=10, line=dict(color="white", width=1.5)),
@@ -81,4 +82,4 @@ with factors_tab:
             + " A link between two measures does not mean that one causes the other."
         )
         with st.expander("Show as a table"):
-            st.dataframe(rows[["Country", "Status", factor, TARGET]], hide_index=True)
+            st.dataframe(rows[["Country", "Income group", factor, TARGET]], hide_index=True)

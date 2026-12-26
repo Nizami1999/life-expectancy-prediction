@@ -9,8 +9,9 @@ test, models = metrics["test"], metrics["models"]
 
 st.title("How good is the model?")
 st.write(
-    f"The chosen model is a **{metrics['best_model'].lower()}**. It was tested once on {test['countries']} countries "
-    "that were kept aside and never used to build or choose it."
+    f"The main model is a **{metrics['main_model'].lower()}**. It estimates life expectancy from "
+    f"living conditions and was tested on {test['countries']} countries "
+    "that were kept aside and never used to build or tune it."
 )
 tiles = st.columns(3)
 tiles[0].metric("Average error", f"{test['mae']:.2f} years")
@@ -50,11 +51,23 @@ st.dataframe(
         for kind in ("R²", "Error") for split in ("unseen countries", "random rows")
     },
 )
-gap = models[names[1]]["unseen_countries"]["mae"] - models[names[0]]["unseen_countries"]["mae"]
+gap = models[names[2]]["unseen_countries"]["mae"] - models[names[0]]["unseen_countries"]["mae"]
 st.caption(
     f"Averages over five folds of the {metrics['training']['countries']} training countries. "
-    f"The top two models are only {gap:.2f} years apart, so neither is a clear winner."
+    f"The top three models are only {gap:.2f} years apart, so there is no clear winner. "
+    f"The app uses {metrics['main_model'].lower()} because it is the method this project studies."
 )
+
+st.subheader("Why death rates are left out")
+best = models[metrics["main_model"]]
+st.write(
+    "Life expectancy is calculated from death rates. Adding adult and under-five mortality makes the estimates look "
+    "much better, but says little about why countries differ."
+)
+compare = st.columns(3)
+compare[0].metric("Error, living conditions only", f"{best['unseen_countries']['mae']:.2f} years")
+compare[1].metric("Error with death rates added", f"{best['with_death_rates']['mae']:.2f} years")
+compare[2].metric("R² with death rates added", f"{best['with_death_rates']['r2']:.3f}")
 
 left, right = st.columns(2, gap="large")
 with left:
@@ -67,11 +80,10 @@ with left:
             textfont=dict(color=INK), cliponaxis=False, hovertemplate="%{y}<br>+%{x:.2f} years<extra></extra>",
         )
     )
-    rank.update_xaxes(title="Extra error (years)", range=[0, 2.3])
+    rank.update_xaxes(title="Extra error (years)", range=[0, 1.2 * top[-1][1]])
     show(rank, height=420)
     st.caption(
         "Shows how much the error grows when one factor's values are shuffled. "
-        "Adult mortality is closely tied to how life expectancy is calculated, so its strong effect is expected. "
         "Related factors share importance, which can make each one look weaker."
     )
 with right:
@@ -83,10 +95,10 @@ with right:
         marker=dict(color=SERIES[0], size=8, opacity=0.35),
         hovertemplate="<b>%{text}</b><br>Recorded %{x:.1f}<br>Estimated %{y:.1f}<extra></extra>",
     )
-    points.add_scatter(x=[36, 90], y=[36, 90], mode="lines", line=dict(color=MUTED, width=1.5, dash="dash"), hoverinfo="skip")
-    points.add_annotation(x=86, y=88, text="Perfect estimate", showarrow=False, xanchor="right", font=dict(color=MUTED))
-    points.update_xaxes(title="Recorded life expectancy (years)", range=[35, 91])
-    points.update_yaxes(title="Estimated (years)", range=[35, 91])
+    points.add_scatter(x=[25, 88], y=[25, 88], mode="lines", line=dict(color=MUTED, width=1.5, dash="dash"), hoverinfo="skip")
+    points.add_annotation(x=82, y=86, text="Perfect estimate", showarrow=False, xanchor="right", font=dict(color=MUTED))
+    points.update_xaxes(title="Recorded life expectancy (years)", range=[24, 90])
+    points.update_yaxes(title="Estimated (years)", range=[24, 90])
     show(points, height=420)
     st.caption("Each estimate comes from a model that had not seen that country.")
 
@@ -101,4 +113,7 @@ st.dataframe(
         "Error": st.column_config.NumberColumn(format="%+.1f"),
     },
 )
-st.caption("Some reflect real events, such as Haiti's 2010 earthquake. Others may be errors in the source data.")
+st.caption(
+    "Many are sudden losses of life that living conditions cannot show, such as conflicts and Haiti's 2010 earthquake. "
+    "Eswatini has the highest HIV rate in the data, and the model underestimates its effect there."
+)

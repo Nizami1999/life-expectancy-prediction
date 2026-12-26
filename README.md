@@ -7,9 +7,9 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6-F7931E?logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
-This project studies life expectancy in 193 countries from 2000 to 2015. It has three parts: a notebook with the original analysis, a fairer test of the model, and an interactive app.
+This project studies life expectancy in 183 countries from 2000 to 2023, using official data. It has three parts: a notebook with the original analysis, a fairer test of the model, and an interactive app.
 
-> 🏆 **Main result:** the model estimates life expectancy with an average error of **1.89 years** for countries it has never seen (R² = 0.925).
+> 🏆 **Main result:** the model estimates life expectancy with an average error of **2.53 years** for countries it has never seen (R² = 0.837), using living conditions only.
 
 👉 **Try the live app:** https://life-expectancy-team.streamlit.app/
 
@@ -31,7 +31,7 @@ This project studies life expectancy in 193 countries from 2000 to 2015. It has 
 
 The project answers three questions:
 
-1. Can life expectancy be estimated from health, education and economic data?
+1. Can life expectancy be estimated from living conditions such as health, education and income?
 2. Which factors matter most to the model?
 3. How well does the model work for a country it has not seen before?
 
@@ -40,6 +40,7 @@ The project answers three questions:
 | 📓 Notebook | Explores the data and trains the first models | `Regression Random Forest Tree Algorithm project.ipynb` |
 | 🧪 Model test | Compares four models on unseen countries | `src/model.py` |
 | 💻 App | Shows the data and the model in the browser | `app.py`, `views/` |
+| 📥 Data script | Downloads the official figures | `src/data.py` |
 | ✅ Automated checks | Test the data, model and app | `tests/` |
 
 The original notebook comes from [Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects). The changes made to it are listed in [Part 3](#-part-3-the-notebook).
@@ -48,25 +49,28 @@ The original notebook comes from [Machine-Learning-Data-Science-Projects](https:
 
 ## 📊 Part 2: The data
 
-The file `Life Expectancy Data.csv` has 2,938 rows and 22 columns. Each row is one country in one year. The value to estimate is life expectancy in years.
+The app and the model test use official figures for **183 countries from 2000 to 2023**. The file `data/official_data.csv` has 4,392 rows, one for each country and year. The value to estimate is life expectancy in years.
 
-The other columns cover:
+| Source | What it provides |
+| --- | --- |
+| 🏥 [World Health Organization](https://www.who.int/data/gho) | Life expectancy, adult mortality, alcohol, obesity and thinness |
+| 💰 [World Bank](https://data.worldbank.org) | GDP, population, health spending, vaccination, HIV, tuberculosis, anaemia, water, sanitation, births, internet use, under-five mortality and income groups |
+| 🎓 [UN Development Programme](https://hdr.undp.org/data-center) | Schooling |
 
-- 🏥 **Health:** adult mortality, infant and under-five deaths, HIV/AIDS, measles, vaccination rates, BMI and thinness
-- 💰 **Economy:** GDP, health spending and income composition of resources
-- 🎓 **Society:** schooling, alcohol use and population
+The script `src/data.py` downloads these figures and builds the file.
 
-❗ **Known problems in the data:**
+🔄 **Why the data was replaced:** the first dataset, `Life Expectancy Data.csv`, ends in 2015 and has clear errors. For example, it lists Italy at 89 years in 2004, while the World Bank gives 80.8. Only the notebook still uses it.
 
-- Some values are missing, especially population, hepatitis B vaccination and GDP.
-- Ten countries have no recorded life expectancy, so the model test uses the other 183.
-- Some values look wrong. For example, Italy is listed at 89 years in 2004, and France and Canada are labelled as developing.
+❗ **Things to know:**
+
+- Some values are missing, mostly HIV (22.5%) and hepatitis B vaccination (13.8%). Gaps are filled from the same country's other years. If a country has none, the middle value of the training countries is used.
+- Many official figures are estimates and can be revised.
 
 ---
 
 ## 📓 Part 3: The notebook
 
-The notebook works in these steps:
+The notebook uses the first dataset, `Life Expectancy Data.csv`, so its results cannot be compared directly with Part 4. It works in these steps:
 
 1. Load the data and look at its statistics.
 2. Fill missing values with the column average.
@@ -104,32 +108,37 @@ The notebook splits rows at random. The model may learn from Japan in 2010 and t
 
 The new test keeps whole countries apart. If a country is used for testing, the model has not seen any of its years.
 
+### ⚖️ Why death rates are left out
+
+Life expectancy is calculated from death rates. A model that sees them mostly repeats the answer. The model therefore uses 20 factors about living conditions and leaves out adult and under-five mortality.
+
 ### 🧩 How it works
 
 1. 37 countries are set aside for the final test.
-2. Four models are compared on the other 146 countries.
-3. The model with the lowest average error is chosen.
-4. The chosen model is tested once on the 37 countries.
+2. Four models are tuned and compared on the other 146 countries.
+3. Random forest is the main model, because it is the method this project studies.
+4. It is tested on the 37 countries, which are never used to choose factors or settings.
 
 ### 🏁 Results
 
 Average error in years on the 146 countries:
 
-| Model | New countries | Random rows |
-| --- | ---: | ---: |
-| Always guess the average | 7.75 | 7.66 |
-| Linear regression | 3.24 | 3.02 |
-| **Random forest (chosen)** | **2.06** | 1.26 |
-| Gradient boosting | 2.09 | 1.24 |
+| Model | New countries | Random rows | New countries, with death rates |
+| --- | ---: | ---: | ---: |
+| Always guess the average | 6.70 | 6.66 | 6.70 |
+| Linear regression | 2.12 | 1.90 | 0.84 |
+| **Random forest (main model)** | **2.13** | 0.71 | 1.14 |
+| Gradient boosting | 2.19 | 1.14 | 0.74 |
 
-🏆 **Final test on 37 new countries: R² = 0.925, average error 1.89 years.**
+🏆 **Final test on 37 new countries: R² = 0.837, average error 2.53 years.**
 
 ### 💡 What this means
 
-- The error is larger than the notebook's 1.27 years because the test is harder, not because the model is worse.
-- Random forest and gradient boosting are almost equal.
-- The most important factors are adult mortality, income composition of resources and HIV/AIDS.
-- Adult mortality is closely tied to how life expectancy is calculated, so its strong effect is expected.
+- Linear regression, random forest and gradient boosting are almost equal on new countries.
+- With random rows the random forest looks three times better (0.71 years), which shows how misleading the easy test is.
+- The most important factors are basic sanitation, basic drinking water and HIV.
+- An earlier version had a smaller error (1.89 years), but it used the first dataset and included death rates.
+- Adding tuberculosis, anaemia, fertility, teenage births and internet use, and filling gaps from the same country, cut the error on new countries from 2.36 to 2.13 years.
 
 ---
 
@@ -151,8 +160,8 @@ The free hosting puts the app to sleep when nobody uses it for a while. If that 
 - **Key numbers:** the average across countries, the gap between the highest and lowest country, the number of countries with data, and the model's average error.
 - **World map:** darker blue means a longer life expectancy. Point at a country to see its value.
 - **Highest and lowest:** the top ten and bottom ten countries for the year.
-- **Gap between country groups:** developed and developing countries from 2000 to 2015. The gap fell from 12.2 to 11.0 years.
-- **Main findings:** the most important results in three sentences.
+- **Life expectancy by income group:** four World Bank income groups from 2000 to 2023. The gap between high and low income fell from 22.1 to 15.5 years, and the drop during COVID-19 is visible.
+- **Main findings:** the most important results in short sentences.
 
 ### 🔍 Page 2: Explore
 
@@ -172,17 +181,17 @@ Both tabs can also show the numbers as a table.
 **Purpose:** try the model.
 
 1. Choose a country and a starting year. The sliders move to that country's real values.
-2. Change any of the six main factors: adult mortality, income composition of resources, HIV/AIDS, schooling, thinness at ages 5-9, and under-five deaths.
+2. Change any of the six main factors: basic sanitation, basic drinking water, HIV, fertility, GDP per person, and tuberculosis.
 3. The estimate changes at once.
 
 The page also shows:
 
-- **Likely range:** the estimate plus or minus 3.1 years. For new countries, 8 in 10 estimates were this close.
+- **Likely range:** the estimate plus or minus 3.5 years. For new countries, 8 in 10 estimates were this close.
 - **Recorded value:** the real value, for comparison.
 - **Effect chart:** how the estimate changes when only one factor changes.
 - **Reset button:** returns to the country's real values.
 
-The final model was trained on all countries with a recorded life expectancy, so its estimates here are often very close to the recorded values. The fair measure of quality is the 1.89-year error in Part 4.
+The final model was trained on all countries, so its estimates here are often very close to the recorded values. The fair measure of quality is the 2.53-year error in Part 4.
 
 ### 📈 Page 4: Model
 
@@ -192,6 +201,7 @@ The final model was trained on all countries with a recorded life expectancy, so
 
 - **Final test:** average error, R² and the size of the test.
 - **Model comparison:** the error of all four models for new countries and for random rows.
+- **Why death rates are left out:** the error with and without them.
 - **Factor importance:** how much the error grows when one factor is mixed up.
 - **Estimated and recorded values:** dots close to the dashed line are good estimates.
 - **Largest errors:** the ten weakest estimates. Some reflect real events, such as the 2010 earthquake in Haiti.
@@ -225,7 +235,8 @@ On Windows, use `.venv\Scripts\activate` instead of the `source` line.
 | 💻 Open the app | `streamlit run app.py` |
 | 📓 Open the notebook | `jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"` |
 | 🧪 Train the models again (about one minute) | `python -m src.model` |
-| ✅ Run the 16 automated checks | `python -m pytest` |
+| 📥 Download the official data again | `python -m src.data` |
+| ✅ Run the 17 automated checks | `python -m pytest` |
 
 The app opens at http://localhost:8501. Press `Ctrl+C` in the terminal to stop it.
 
@@ -237,10 +248,11 @@ The app opens at http://localhost:8501. Press `Ctrl+C` in the terminal to stop i
 
 - The results show links between measures, not causes. Changing one factor in real life may not change life expectancy in the same way.
 - The model was not tested on future years.
-- Suspicious values in the data were not corrected.
+- The model does not know about sudden events such as wars, disasters and pandemics.
+- It overestimates life expectancy in countries with very high HIV rates, such as Eswatini.
 - Averages count every country equally, whatever its population.
 
 ### 🌱 Possible next steps
 
 - Test the model on future years.
-- Compare suspicious values with the original WHO data and correct them.
+- Run the notebook again with the official data.

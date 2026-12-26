@@ -3,7 +3,8 @@ import streamlit as st
 from src.ui import get_metrics
 
 metrics = get_metrics()
-parameters = metrics["models"][metrics["best_model"]]["parameters"]
+parameters = metrics["models"][metrics["main_model"]]["parameters"]
+settings = "Its settings are " + ", ".join(f"`{k} = {v}`" for k, v in parameters.items()) + "." if parameters else ""
 
 st.title("About this project")
 st.markdown(
@@ -12,26 +13,32 @@ This app presents a study of life expectancy with machine learning. It adds a fa
 view to an earlier notebook.
 
 ### Data
-- WHO-associated life expectancy dataset: 2,938 rows, 193 countries, 2000 to 2015.
-- Ten countries have only one row and no recorded life expectancy, so the model uses 183 countries.
-- Country averages are not weighted by population.
+The app uses official figures for 183 countries from 2000 to 2023:
+
+- [World Health Organization](https://www.who.int/data/gho): life expectancy, adult mortality, alcohol, obesity and thinness
+- [World Bank](https://data.worldbank.org): GDP, population, health spending, vaccination, HIV, tuberculosis, anaemia,
+  water, sanitation, births, internet use, under-five mortality and income groups
+- [UN Development Programme](https://hdr.undp.org/data-center): schooling
+
+Country averages are not weighted by population. The original notebook uses an older dataset, so its results differ.
 
 ### Method
 1. Set aside {metrics["test"]["countries"]} countries as a final test.
 2. Tune and compare four models on the other {metrics["training"]["countries"]} countries, always testing on countries
    left out of training.
-3. Choose the model with the lowest average error, then test it once on the {metrics["test"]["countries"]} countries.
-4. Train the chosen model again on all countries for the Predict page.
+3. Test the main model, {metrics["main_model"].lower()}, on the {metrics["test"]["countries"]} countries.
+4. Train it again on all countries for the Predict page.
 
-The final model is a {metrics["best_model"].lower()} using {len(metrics["features"])} numeric factors. Its settings are
-{", ".join(f"`{key} = {value}`" for key, value in parameters.items())}.
+The final model is a {metrics["main_model"].lower()} using {len(metrics["features"])} numeric factors.
+{settings}
 
 ### Limitations
 - The results show links between measures, not causes.
-- The model was not tested on future years.
-- Some source values look wrong, including sudden jumps in life expectancy, average BMI values above 80 and very small
-  population figures. They were not corrected.
-- "Developed" and "Developing" are the dataset's own labels, and some are surprising.
+- The model does not know about sudden events such as wars, disasters and pandemics.
+- The model was not tested separately on future years.
+- Some values are missing, mostly for HIV and hepatitis B vaccination. Gaps are filled from
+  the same country's other years, or with the middle value of all countries if it has none.
+- Many official figures are estimates and can be revised.
 
 ### Credits
 The original notebook comes from

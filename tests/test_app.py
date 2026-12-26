@@ -25,7 +25,7 @@ def test_every_country_has_a_unique_map_code():
 
 def test_overview_works_for_every_year():
     page = open_page("overview")
-    for year in range(2000, 2016):
+    for year in range(2000, 2024):
         page.slider[0].set_value(year).run()
         assert not page.exception
 
@@ -48,9 +48,8 @@ def test_explore_without_countries_shows_a_hint():
 def test_changing_a_factor_changes_the_estimate_and_reset_restores_it():
     page = open_page("predict")
     start = page.metric[0].value
-    mortality = page.slider[0]
-    assert "Adult mortality" in mortality.label
-    mortality.set_value(600.0).run()
+    hiv = next(slider for slider in page.slider if slider.label.startswith("HIV"))
+    hiv.set_value(20.0).run()
     assert float(page.metric[0].value.split()[0]) < float(start.split()[0])
     page.button[0].click().run()
     assert page.metric[0].value == start

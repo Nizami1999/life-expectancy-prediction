@@ -1,5 +1,9 @@
 """Train and evaluate life expectancy models on countries they have not seen.
 
+The models use living conditions such as income, schooling and vaccination. Death
+rates are left out, because life expectancy is itself calculated from them. The
+results with death rates are saved too, for comparison.
+
 Run from the project folder:
 
     python -m src.model
@@ -15,6 +19,7 @@ import joblib
 import numpy as np
 import pandas as pd
 from sklearn.base import clone
+from sklearn.compose import make_column_transformer
 from sklearn.dummy import DummyRegressor
 from sklearn.ensemble import HistGradientBoostingRegressor, RandomForestRegressor
 from sklearn.impute import SimpleImputer
@@ -30,41 +35,66 @@ from sklearn.model_selection import (
     cross_validate,
 )
 from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import FunctionTransformer, StandardScaler
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT / "Life Expectancy Data.csv"
+DATA_PATH = ROOT / "data" / "official_data.csv"
 MODEL_DIR = ROOT / "models"
 
 SEED = 42
 FOLDS = 5
+JOBS = 6
 TARGET = "Life expectancy"
-NOT_FEATURES = ["Country", "Year", "Status", TARGET]
+NOT_FEATURES = ["Country", "ISO3", "Year", "Income group", TARGET]
+DEATH_RATES = ["Adult mortality", "Under-five mortality"]
+SKEWED = ["GDP", "Population"]
+
+# Random forest is the method this project studies. The others are for comparison.
+MAIN_MODEL = "Random forest"
 
 
 def load_data(path=DATA_PATH):
-    """Load the CSV and remove the stray spaces in its column names."""
-    data = pd.read_csv(path)
-    data.columns = data.columns.str.strip().str.replace(r"\s+", " ", regex=True)
+    """Load the official figures: one row for each country and year."""
+    return pd.read_csv(path)
+
+
+def fill_gaps(data):
+    """Fill missing factor values from the same country's other years.
+
+    Values between two known years follow a straight line. Values before the
+    first or after the last known year repeat it. Life expectancy is not used.
+    """
+    data = data.sort_values(["Country", "Year"])
+    factors = data.columns.difference(NOT_FEATURES)
+    data[factors] = data.groupby("Country")[list(factors)].transform(
+        lambda column: column.interpolate(limit_direction="both")
+    )
     return data
 
 
 def split_features(data):
     """Return features, target and country for rows with a known target."""
-    known = data.dropna(subset=[TARGET])
-    return known.drop(columns=NOT_FEATURES), known[TARGET], known["Country"]
+    known = fill_gaps(data.dropna(subset=[TARGET]))
+    return known.drop(columns=NOT_FEATURES + DEATH_RATES), known[TARGET], known["Country"]
+
+
+def prepare_for_linear():
+    """Fill gaps, put skewed columns on a log scale and standardize."""
+    log = make_pipeline(SimpleImputer(strategy="median"), FunctionTransformer(np.log10), StandardScaler())
+    plain = make_pipeline(SimpleImputer(strategy="median"), StandardScaler())
+    return make_column_transformer((log, SKEWED), remainder=plain)
 
 
 def candidate_models():
     """Return each model with its parameter search space (None: no search).
 
-    Missing values are filled inside each pipeline, so the fill values are
-    always learned from training data only.
+    Factors a country never reports are filled inside each pipeline, so the
+    fill values are always learned from training data only.
     """
     return {
         "Average (reference)": (make_pipeline(SimpleImputer(), DummyRegressor()), None),
         "Linear regression": (
-            make_pipeline(SimpleImputer(strategy="median"), StandardScaler(), LinearRegression()),
+            make_pipeline(prepare_for_linear(), LinearRegression()),
             None,
         ),
         "Random forest": (
@@ -105,7 +135,7 @@ def scores(actual, predicted):
 def cross_validated(model, X, y, cv, groups=None):
     """Return the average score over the folds."""
     result = cross_validate(
-        model, X, y, groups=groups, cv=cv, scoring=("r2", "neg_mean_absolute_error"), n_jobs=4
+        model, X, y, groups=groups, cv=cv, scoring=("r2", "neg_mean_absolute_error"), n_jobs=JOBS
     )
     return {
         "r2": float(result["test_r2"].mean()),
@@ -119,7 +149,7 @@ def train(searches=20):
     data = load_data()
     X, y, country = split_features(data)
 
-    # Set aside 20% of the countries. They are used once, after choosing a model.
+    # Set aside 20% of the countries. They are only used for the final score, never for tuning.
     splitter = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=SEED)
     train_rows, test_rows = next(splitter.split(X, y, country))
     X_train, y_train, c_train = X.iloc[train_rows], y.iloc[train_rows], country.iloc[train_rows]
@@ -134,7 +164,7 @@ def train(searches=20):
         if space:
             search = RandomizedSearchCV(
                 model, space, n_iter=searches, cv=by_country, random_state=SEED,
-                scoring="neg_mean_absolute_error", n_jobs=4, refit=False,
+                scoring="neg_mean_absolute_error", n_jobs=JOBS, refit=False,
             ).fit(X_train, y_train, groups=c_train)
             params = search.best_params_
             model = clone(model).set_params(**params)
@@ -142,28 +172,29 @@ def train(searches=20):
         results[name] = {
             "unseen_countries": cross_validated(model, X_train, y_train, by_country, c_train),
             "random_rows": cross_validated(model, X_train, y_train, by_row),
+            "with_death_rates": cross_validated(
+                model, X_train.join(fill_gaps(data)[DEATH_RATES]), y_train, by_country, c_train
+            ),
             "parameters": {key.split("__")[1]: value for key, value in params.items()},
         }
 
-    # Choose by cross-validation only, so the test countries stay untouched.
-    best = min(results, key=lambda name: results[name]["unseen_countries"]["mae"])
-
-    chosen = clone(tuned[best]).fit(X_train, y_train)
+    main_model = tuned[MAIN_MODEL]
+    chosen = clone(main_model).fit(X_train, y_train)
     test_scores = scores(y_test, chosen.predict(X_test))
     importance = permutation_importance(
         chosen, X_test, y_test, scoring="neg_mean_absolute_error",
-        n_repeats=10, random_state=SEED, n_jobs=4,
+        n_repeats=10, random_state=SEED, n_jobs=JOBS,
     )
 
     # Predict each country with a model that never saw it, to measure typical error.
-    held_out = cross_val_predict(tuned[best], X, y, groups=country, cv=by_country, n_jobs=4)
-    predictions = data.loc[X.index, ["Country", "Year", "Status", TARGET]].copy()
+    held_out = cross_val_predict(main_model, X, y, groups=country, cv=by_country, n_jobs=JOBS)
+    predictions = data.loc[X.index, ["Country", "Year", TARGET]].copy()
     predictions["Predicted"] = held_out.round(2)
     error = np.abs(y - held_out)
 
-    final_model = clone(tuned[best]).fit(X, y)
+    final_model = clone(main_model).fit(X, y)
     metrics = {
-        "best_model": best,
+        "main_model": MAIN_MODEL,
         "models": results,
         "test": {
             **test_scores,
@@ -194,15 +225,15 @@ def main():
     (MODEL_DIR / "metrics.json").write_text(json.dumps(metrics, indent=2) + "\n", encoding="utf-8")
     predictions.to_csv(MODEL_DIR / "predictions.csv", index=False)
 
-    print(f"{'Model':<22}{'Unseen countries':>24}{'Random rows':>24}")
+    print(f"{'Model':<22}{'Unseen countries':>24}{'Random rows':>24}{'With death rates':>24}")
     for name, result in metrics["models"].items():
         cells = [
             f"R2 {result[key]['r2']:.3f}  MAE {result[key]['mae']:.2f}"
-            for key in ("unseen_countries", "random_rows")
+            for key in ("unseen_countries", "random_rows", "with_death_rates")
         ]
-        print(f"{name:<22}{cells[0]:>24}{cells[1]:>24}")
+        print(f"{name:<22}" + "".join(f"{cell:>24}" for cell in cells))
     test = metrics["test"]
-    print(f"\nChosen model: {metrics['best_model']}")
+    print(f"\nMain model: {metrics['main_model']}")
     print(f"Test on {test['countries']} unseen countries: R2 {test['r2']:.3f}, MAE {test['mae']:.2f} years")
 
 

@@ -1,137 +1,161 @@
 {
-  "best_model": "Random forest",
+  "main_model": "Random forest",
   "models": {
     "Average (reference)": {
       "unseen_countries": {
-        "r2": -0.05183115139448584,
-        "r2_std": 0.06356228205891272,
-        "mae": 7.753817830367669
+        "r2": -0.03309910399427687,
+        "r2_std": 0.023418909784274713,
+        "mae": 6.697052074123195
       },
       "random_rows": {
-        "r2": -0.0022155699870677116,
-        "r2_std": 0.0025117446510947252,
-        "mae": 7.661391801409967
+        "r2": -0.004350940610756826,
+        "r2_std": 0.003720471051964471,
+        "mae": 6.660498983846603
+      },
+      "with_death_rates": {
+        "r2": -0.03309910399427687,
+        "r2_std": 0.023418909784274713,
+        "mae": 6.697052074123195
       },
       "parameters": {}
     },
     "Linear regression": {
       "unseen_countries": {
-        "r2": 0.7667865674716963,
-        "r2_std": 0.041835564041290296,
-        "mae": 3.2397812146142355
+        "r2": 0.875587622567181,
+        "r2_std": 0.026996854346641952,
+        "mae": 2.1219690343994038
       },
       "random_rows": {
-        "r2": 0.8079934032717029,
-        "r2_std": 0.009034056548973537,
-        "mae": 3.021460065008939
+        "r2": 0.900733682234937,
+        "r2_std": 0.004847126729196442,
+        "mae": 1.9016905378011788
+      },
+      "with_death_rates": {
+        "r2": 0.9811769110724671,
+        "r2_std": 0.005323518023140111,
+        "mae": 0.8411184395710487
       },
       "parameters": {}
     },
     "Random forest": {
       "unseen_countries": {
-        "r2": 0.9037578585049261,
-        "r2_std": 0.010683583153605548,
-        "mae": 2.0571138228405754
+        "r2": 0.8691925200419058,
+        "r2_std": 0.025111318670873312,
+        "mae": 2.126723394159693
       },
       "random_rows": {
-        "r2": 0.9556407961008977,
-        "r2_std": 0.008852735871831623,
-        "mae": 1.2556143338216008
+        "r2": 0.9780328239019115,
+        "r2_std": 0.008111498920320622,
+        "mae": 0.7131261083991097
+      },
+      "with_death_rates": {
+        "r2": 0.9564316265539221,
+        "r2_std": 0.011621579584113258,
+        "mae": 1.143277398835039
       },
       "parameters": {
-        "min_samples_leaf": 4,
-        "max_features": 0.5,
+        "min_samples_leaf": 2,
+        "max_features": 0.2,
         "max_depth": 20
       }
     },
     "Gradient boosting": {
       "unseen_countries": {
-        "r2": 0.9036021667444485,
-        "r2_std": 0.011296062992806,
-        "mae": 2.0864306686094407
+        "r2": 0.8657977655869095,
+        "r2_std": 0.022673497620163848,
+        "mae": 2.1898034688718044
       },
       "random_rows": {
-        "r2": 0.9582528141879122,
-        "r2_std": 0.008462772825464001,
-        "mae": 1.2444052443018092
+        "r2": 0.9606750570930359,
+        "r2_std": 0.006343186534145518,
+        "mae": 1.1421509173098148
+      },
+      "with_death_rates": {
+        "r2": 0.9813709016008867,
+        "r2_std": 0.008006964443078793,
+        "mae": 0.7399356503706501
       },
       "parameters": {
         "min_samples_leaf": 40,
-        "max_leaf_nodes": 31,
-        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "max_iter": 100,
         "learning_rate": 0.05,
-        "l2_regularization": 10.0
+        "l2_regularization": 1.0
       }
     }
   },
   "test": {
-    "r2": 0.9247851872796146,
-    "mae": 1.8895860870430972,
-    "rmse": 2.650940722595987,
+    "r2": 0.837121457954779,
+    "mae": 2.5260405815856948,
+    "rmse": 3.5416814602930864,
     "countries": 37,
-    "rows": 592
+    "rows": 888
   },
   "training": {
     "countries": 146,
-    "rows": 2336
+    "rows": 3504
   },
   "typical_error": {
-    "median": 1.4976471519493444,
-    "within_80_percent": 3.1428432785270473
+    "median": 1.5993991071428617,
+    "within_80_percent": 3.5207895238095346
   },
   "importance": {
-    "Adult Mortality": 1.8892,
-    "Income composition of resources": 1.5179,
-    "HIV/AIDS": 1.3754,
-    "Schooling": 0.1761,
-    "thinness 5-9 years": 0.1388,
-    "under-five deaths": 0.1156,
-    "BMI": 0.0933,
-    "infant deaths": 0.0244,
-    "Polio": 0.0228,
-    "Diphtheria": 0.0103,
-    "percentage expenditure": 0.0071,
-    "GDP": 0.0058,
-    "thinness 1-19 years": 0.0043,
-    "Population": 0.0041,
-    "Measles": 0.004,
-    "Total expenditure": 0.004,
-    "Hepatitis B": -0.0003,
-    "Alcohol": -0.0084
+    "Sanitation": 0.6731,
+    "Drinking water": 0.4768,
+    "HIV": 0.2821,
+    "Fertility": 0.2543,
+    "GDP": 0.2465,
+    "Tuberculosis": 0.1885,
+    "Teenage births": 0.1279,
+    "Internet": 0.1269,
+    "Expected schooling": 0.1175,
+    "Diphtheria": 0.0472,
+    "Thinness": 0.0436,
+    "Anaemia": 0.0391,
+    "Population": 0.034,
+    "Measles": 0.0261,
+    "Average schooling": 0.0203,
+    "Health spending": 0.0151,
+    "Government health spending": 0.0118,
+    "Hepatitis B": 0.0115,
+    "Alcohol": 0.0067,
+    "Obesity": -0.0359
   },
   "features": [
-    "Adult Mortality",
-    "infant deaths",
     "Alcohol",
-    "percentage expenditure",
+    "Obesity",
+    "Thinness",
+    "HIV",
     "Hepatitis B",
     "Measles",
-    "BMI",
-    "under-five deaths",
-    "Polio",
-    "Total expenditure",
     "Diphtheria",
-    "HIV/AIDS",
+    "Health spending",
+    "Government health spending",
     "GDP",
     "Population",
-    "thinness 1-19 years",
-    "thinness 5-9 years",
-    "Income composition of resources",
-    "Schooling"
+    "Drinking water",
+    "Sanitation",
+    "Tuberculosis",
+    "Anaemia",
+    "Fertility",
+    "Teenage births",
+    "Internet",
+    "Expected schooling",
+    "Average schooling"
   ],
   "test_countries": [
     "Azerbaijan",
     "Belgium",
     "Belize",
     "Bhutan",
-    "Bolivia (Plurinational State of)",
+    "Bolivia",
     "Bulgaria",
-    "Cameroon",
     "Canada",
+    "Cape Verde",
     "Colombia",
     "Czechia",
-    "Democratic Republic of the Congo",
-    "El Salvador",
+    "Denmark",
+    "Equatorial Guinea",
     "Ethiopia",
     "Fiji",
     "Gambia",
@@ -142,20 +166,20 @@
     "Japan",
     "Madagascar",
     "Malawi",
-    "Myanmar",
-    "Nepal",
-    "Niger",
-    "Norway",
-    "Paraguay",
-    "Peru",
-    "Slovakia",
-    "Slovenia",
+    "Mozambique",
+    "Namibia",
+    "Nicaragua",
+    "Nigeria",
+    "Pakistan",
+    "Panama",
     "Solomon Islands",
-    "South Sudan",
-    "Swaziland",
-    "The former Yugoslav republic of Macedonia",
-    "Togo",
-    "United Republic of Tanzania",
-    "United States of America"
+    "Somalia",
+    "South Africa",
+    "Spain",
+    "Suriname",
+    "Tanzania",
+    "Timor-Leste",
+    "United Kingdom",
+    "United States"
   ]
 }

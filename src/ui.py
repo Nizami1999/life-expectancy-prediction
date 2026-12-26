@@ -6,40 +6,51 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-from src.model import MODEL_DIR, ROOT, TARGET, load_data
+from src.model import MODEL_DIR, TARGET, load_data
 
 # Color-blind-safe series colors, used in this order.
 SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac"]
 BLUES = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
 INK, MUTED, GRID = "#191919", "#666666", "#e7e7e7"
 
+# World Bank income groups, from light to dark blue.
+INCOME_COLORS = {
+    "Low income": "#84b9f3",
+    "Lower middle income": "#338ced",
+    "Upper middle income": "#1b64be",
+    "High income": "#0e3d7e",
+}
+
 LABELS = {
-    "Adult Mortality": "Adult mortality (deaths per 1,000 adults)",
-    "infant deaths": "Infant deaths",
-    "Alcohol": "Alcohol (litres per person)",
-    "percentage expenditure": "Health expenditure indicator",
-    "Hepatitis B": "Hepatitis B vaccination (%)",
-    "Measles": "Measles (reported cases)",
-    "BMI": "Average BMI",
-    "under-five deaths": "Under-five deaths",
-    "Polio": "Polio vaccination (%)",
-    "Total expenditure": "Government health spending (% of its budget)",
-    "Diphtheria": "Diphtheria vaccination (%)",
-    "HIV/AIDS": "HIV/AIDS (child deaths per 1,000 births)",
-    "GDP": "GDP per person (US$)",
-    "Population": "Population",
-    "thinness 1-19 years": "Thinness, older children (%)",
-    "thinness 5-9 years": "Thinness, ages 5-9 (%)",
-    "Income composition of resources": "Income composition of resources (0-1)",
-    "Schooling": "Schooling (years)",
     TARGET: "Life expectancy (years)",
+    "Adult mortality": "Adult mortality (deaths per 1,000 people aged 15-60)",
+    "Under-five mortality": "Under-five mortality (deaths per 1,000 births)",
+    "GDP": "GDP per person (US$, adjusted for prices)",
+    "Health spending": "Health spending (% of GDP)",
+    "Government health spending": "Government health spending (% of its budget)",
+    "Expected schooling": "Expected schooling of children (years)",
+    "Average schooling": "Average schooling of adults (years)",
+    "Drinking water": "Basic drinking water (% of people)",
+    "Sanitation": "Basic sanitation (% of people)",
+    "Tuberculosis": "Tuberculosis (new cases per 100,000 people)",
+    "Anaemia": "Anaemia (% of women aged 15-49)",
+    "Fertility": "Fertility (births per woman)",
+    "Teenage births": "Teenage births (per 1,000 women aged 15-19)",
+    "Internet": "Internet use (% of people)",
+    "Hepatitis B": "Hepatitis B vaccination (%)",
+    "Measles": "Measles vaccination (%)",
+    "Diphtheria": "Diphtheria, tetanus, pertussis vaccination (%)",
+    "HIV": "HIV (% of people aged 15-49)",
+    "Obesity": "Obesity (% of adults)",
+    "Thinness": "Thinness, ages 5-19 (%)",
+    "Alcohol": "Alcohol (litres per person)",
+    "Population": "Population",
 }
 
 
 @st.cache_data
 def get_data():
-    codes = pd.read_csv(ROOT / "data" / "country_codes.csv")
-    return load_data().merge(codes, on="Country", how="left")
+    return load_data()
 
 
 @st.cache_data
