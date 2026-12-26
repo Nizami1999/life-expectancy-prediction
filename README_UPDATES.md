@@ -1,6 +1,16 @@
 # Updates in this version
 
-This document lists every change made on the `use-life-expectancy-v2-data` branch, compared with the `main` branch. The project itself is described in [README.md](README.md).
+This document lists every change made to the original project. The project itself is described in [README.md](README.md).
+
+The work was done in stages:
+
+| Stage | What was added | Pull request |
+| --- | --- | --- |
+| 1 | Notebook repaired so it runs anywhere, evaluation bug fixed | [#1](https://github.com/Nizami1999/life-expectancy-prediction/pull/1) |
+| 2 | Model tested on countries it has not seen | [#2](https://github.com/Nizami1999/life-expectancy-prediction/pull/2) |
+| 3 | Interactive app | [#3](https://github.com/Nizami1999/life-expectancy-prediction/pull/3) |
+
+# Stage 1: Notebook
 
 ## Summary
 
@@ -116,13 +126,59 @@ The full notebook was run from top to bottom with Python 3.9 and the versions in
 
 To repeat the check, follow [Running the project](README.md#running-the-project).
 
-## Remaining limitations
+## Remaining limitations of the notebook
 
-These come from the original design and were not changed:
+These come from the original design and were not changed. Stage 2 deals with them in a separate script:
 
 - **Data leakage:** missing values are filled and outliers limited before the data is split, so the test data influences the preparation of the training data.
 - **Same countries in both sets:** rows are split at random, so a country can appear in training and test data for different years. The scores probably overstate how well the model would do on new countries.
 - **Edited target values:** 10 missing life expectancy values are filled with the mean, and extreme values are limited.
 - **Very small parameter search:** only one parameter combination is tried, so the result does not show whether tuning could help.
 
-Possible next steps are to split the data by country, move the preparation steps after the split, and try more parameter combinations.
+# Stage 2: Testing on unseen countries
+
+The notebook's random split lets the model see other years of the countries it is tested on. `src/model.py` tests it on countries that were left out completely.
+
+| | Notebook | New test |
+| --- | --- | --- |
+| Split | Random rows | Whole countries |
+| Missing values | Filled before the split | Learned from training data only |
+| Missing life expectancy | Filled with the mean | Rows dropped |
+| Outliers | Limited, including the target | Left as recorded |
+| Factors | 8 | 18 |
+| Models | Random forest | Average, linear regression, random forest, gradient boosting |
+| Parameter search | 1 combination | 20 combinations for each of the last two models |
+
+**Result:** random forest had the lowest average error on unseen countries (2.06 years in cross-validation), just ahead of gradient boosting (2.09). In the final test on 37 countries that were kept aside, it reached R² = 0.925 and an average error of 1.89 years.
+
+This error is larger than the notebook's 1.27 years because the test is harder, not because the model is worse. With a random split, the same random forest has an average error of 1.26 years.
+
+The full table is in [Testing on unseen countries](README.md#testing-on-unseen-countries).
+
+# Stage 3: Interactive app
+
+`app.py` starts a Streamlit app with five pages: Overview, Explore, Predict, Model and About. See [Interactive app](README.md#interactive-app) for how to run it.
+
+![Explore page plotting schooling against life expectancy](docs/images/explore.png)
+
+The app is open about the limits of the data and the model:
+
+- It shows source values as published and points out some that look wrong, such as Italy at 89 years in 2004.
+- Each estimate comes with a likely range, based on errors for unseen countries.
+- The Predict page says that estimates are not cause and effect, and that the final model was trained on the countries it shows.
+
+# Files added in stages 2 and 3
+
+| File | Purpose |
+| --- | --- |
+| `src/model.py` | Trains, compares and tests the models |
+| `src/ui.py` | Shared labels, colors and data loading for the app |
+| `app.py`, `views/` | The app and its five pages |
+| `models/` | Saved model, scores and country predictions |
+| `data/country_codes.csv` | Country codes for the map |
+| `tests/` | 16 automated checks for the data, model and app |
+
+# Possible next steps
+
+- Test the model on future years.
+- Compare the suspicious values with the original WHO data and correct them.
