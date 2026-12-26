@@ -18,6 +18,8 @@ Two parts were then added. A [new model test](#testing-on-unseen-countries) meas
 
 See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
 
+**Final guide:** [English](README_FINAL.md) | [Türkçe](README_FINAL_TR.md)
+
 ## Table of contents
 
 - [What was done in this version](#what-was-done-in-this-version)
