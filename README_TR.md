@@ -1,26 +1,33 @@
-# Yaşam Beklentisi Projesi: Son Rehber
+# 🌍 Yaşam Beklentisi Projesi
 
-[English](README_FINAL.md) | **Türkçe**
+🇬🇧 [English](README.md) | 🇹🇷 **Türkçe**
+
+[![Canlı uygulama](https://img.shields.io/badge/Canlı_uygulama-Aç-FF4B4B?logo=streamlit&logoColor=white)](https://life-expectancy-team.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.9-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6-F7931E?logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
 Bu proje, 193 ülkenin 2000-2015 yılları arasındaki yaşam beklentisini inceler. Üç bölümden oluşur: özgün analizi içeren bir not defteri, modelin daha adil bir testi ve etkileşimli bir uygulama.
 
-**Ana sonuç:** Model, daha önce hiç görmediği ülkelerin yaşam beklentisini ortalama **1,89 yıl** hatayla tahmin eder (R² = 0,925).
+> 🏆 **Ana sonuç:** Model, daha önce hiç görmediği ülkelerin yaşam beklentisini ortalama **1,89 yıl** hatayla tahmin eder (R² = 0,925).
 
-**Canlı uygulama:** https://life-expectancy-team.streamlit.app/
+👉 **Canlı uygulamayı deneyin:** https://life-expectancy-team.streamlit.app/
 
-## İçindekiler
+![Canlı uygulamadaki dünya haritası](docs/images/overview.png)
 
-1. [Proje](#bölüm-1-proje)
-2. [Veri](#bölüm-2-veri)
-3. [Not defteri](#bölüm-3-not-defteri)
-4. [Yeni model testi](#bölüm-4-yeni-model-testi)
-5. [Uygulama](#bölüm-5-uygulama)
-6. [Projeyi çalıştırma](#bölüm-6-projeyi-çalıştırma)
-7. [Sınırlamalar ve sonraki adımlar](#bölüm-7-sınırlamalar-ve-sonraki-adımlar)
+## 📑 İçindekiler
+
+1. 🎯 [Proje](#-bölüm-1-proje)
+2. 📊 [Veri](#-bölüm-2-veri)
+3. 📓 [Not defteri](#-bölüm-3-not-defteri)
+4. 🧪 [Yeni model testi](#-bölüm-4-yeni-model-testi)
+5. 💻 [Uygulama](#-bölüm-5-uygulama)
+6. 🚀 [Projeyi çalıştırma](#-bölüm-6-projeyi-çalıştırma)
+7. 🔭 [Sınırlamalar ve sonraki adımlar](#-bölüm-7-sınırlamalar-ve-sonraki-adımlar)
 
 ---
 
-## Bölüm 1: Proje
+## 🎯 Bölüm 1: Proje
 
 Proje üç soruya yanıt arar:
 
@@ -30,26 +37,26 @@ Proje üç soruya yanıt arar:
 
 | Bölüm | Ne yapar? | Nerede? |
 | --- | --- | --- |
-| Not defteri | Veriyi inceler ve ilk modelleri eğitir | `Regression Random Forest Tree Algorithm project.ipynb` |
-| Model testi | Dört modeli görülmemiş ülkelerde karşılaştırır | `src/model.py` |
-| Uygulama | Veriyi ve modeli tarayıcıda gösterir | `app.py`, `views/` |
-| Otomatik kontroller | Veriyi, modeli ve uygulamayı sınar | `tests/` |
+| 📓 Not defteri | Veriyi inceler ve ilk modelleri eğitir | `Regression Random Forest Tree Algorithm project.ipynb` |
+| 🧪 Model testi | Dört modeli görülmemiş ülkelerde karşılaştırır | `src/model.py` |
+| 💻 Uygulama | Veriyi ve modeli tarayıcıda gösterir | `app.py`, `views/` |
+| ✅ Otomatik kontroller | Veriyi, modeli ve uygulamayı sınar | `tests/` |
 
-Özgün not defteri [Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects) deposundan alınmıştır. Not defterinde yapılan tüm değişiklikler [README_UPDATES.md](README_UPDATES.md) dosyasında (İngilizce) listelenmiştir.
+Özgün not defteri [Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects) deposundan alınmıştır. Not defterinde yapılan değişiklikler [Bölüm 3](#-bölüm-3-not-defteri) içinde listelenmiştir.
 
 ---
 
-## Bölüm 2: Veri
+## 📊 Bölüm 2: Veri
 
 `Life Expectancy Data.csv` dosyasında 2.938 satır ve 22 sütun vardır. Her satır, bir ülkenin bir yılını gösterir. Tahmin edilen değer, yıl cinsinden yaşam beklentisidir.
 
 Diğer sütunlar şu konuları kapsar:
 
-- **Sağlık:** yetişkin ölümleri, bebek ve beş yaş altı ölümleri, HIV/AIDS, kızamık, aşılama oranları, beden kitle indeksi (BMI) ve zayıflık
-- **Ekonomi:** kişi başına GSYH, sağlık harcamaları ve kaynakların gelir bileşimi
-- **Toplum:** eğitim süresi, alkol tüketimi ve nüfus
+- 🏥 **Sağlık:** yetişkin ölümleri, bebek ve beş yaş altı ölümleri, HIV/AIDS, kızamık, aşılama oranları, beden kitle indeksi (BMI) ve zayıflık
+- 💰 **Ekonomi:** kişi başına GSYH, sağlık harcamaları ve kaynakların gelir bileşimi
+- 🎓 **Toplum:** eğitim süresi, alkol tüketimi ve nüfus
 
-**Verideki bilinen sorunlar:**
+❗ **Verideki bilinen sorunlar:**
 
 - Bazı değerler eksiktir. En çok eksik değer nüfus, hepatit B aşısı ve GSYH sütunlarındadır.
 - On ülkenin yaşam beklentisi kayıtlı değildir. Bu nedenle model testinde kalan 183 ülke kullanılır.
@@ -57,7 +64,7 @@ Diğer sütunlar şu konuları kapsar:
 
 ---
 
-## Bölüm 3: Not defteri
+## 📓 Bölüm 3: Not defteri
 
 Not defteri şu adımları izler:
 
@@ -74,26 +81,37 @@ Not defteri şu adımları izler:
 | Ayarlanmış rastgele orman, 8 etken | 0,958 | 1,28 yıl |
 | Rastgele orman, 2 etken | 0,892 | 2,28 yıl |
 
-**Neler düzeltildi?** Not defteri artık her bilgisayarda çalışır, güncel kütüphane sürümleriyle uyumludur ve uyarı vermez. Değerlendirme fonksiyonundaki bir hata da giderilmiştir. Bu hata, ayarlanmış model için ilk modelin eğitim puanlarını gösteriyordu.
+### 🔧 Neler düzeltildi?
+
+| Sorun | Çözüm |
+| --- | --- |
+| Veri, tek bir bilgisayardaki klasörden yükleniyordu | Veri dosyası depoya eklendi ve her bilgisayarda yükleniyor |
+| `evaluate()`, ayarlanmış model için ilk modelin eğitim puanlarını kullanıyordu | Artık kendisine verilen modeli kullanıyor. Ayarlanmış modelin eğitim R² değeri 0,993 değil, 0,987 |
+| `corr()`, pandas 2 sürümünde metin sütunlarında hata veriyor | `numeric_only=True` eklendi |
+| `max_features='auto'` scikit-learn kütüphanesinden kaldırıldı | Aynı anlama gelen `1.0` kullanıldı |
+| 14 hücre pandas uyarısı veriyordu | Sütun seçilirken `.copy()` eklendi |
+| Son rapordaki puanlar eskiydi | Yeni sonuçlara göre güncellendi |
+
+Test puanları öncekiyle neredeyse aynıdır (ilk modelin R² değeri önce 0,958, sonra 0,959). Küçük farkın nedeni büyük olasılıkla daha yeni kütüphane sürümleridir.
 
 ---
 
-## Bölüm 4: Yeni model testi
+## 🧪 Bölüm 4: Yeni model testi
 
-### Neden gerekliydi?
+### 🤔 Neden gerekliydi?
 
 Not defteri satırları rastgele böler. Model, Japonya'nın 2010 verisinden öğrenip Japonya'nın 2011 verisiyle test edilebilir. Bu satırlar birbirine çok benzediği için test fazla kolaydır.
 
 Yeni testte ülkeler bütün olarak ayrılır. Bir ülke test için kullanılıyorsa model o ülkenin hiçbir yılını görmemiştir.
 
-### Nasıl çalışır?
+### 🧩 Nasıl çalışır?
 
 1. 37 ülke son test için ayrılır.
 2. Kalan 146 ülkede dört model karşılaştırılır.
 3. Ortalama hatası en düşük olan model seçilir.
 4. Seçilen model, ayrılan 37 ülkede bir kez test edilir.
 
-### Sonuçlar
+### 🏁 Sonuçlar
 
 146 ülkedeki ortalama hata (yıl):
 
@@ -104,9 +122,9 @@ Yeni testte ülkeler bütün olarak ayrılır. Bir ülke test için kullanılıy
 | **Rastgele orman (seçilen)** | **2,06** | 1,26 |
 | Gradyan artırma | 2,09 | 1,24 |
 
-**37 yeni ülkedeki son test: R² = 0,925, ortalama hata 1,89 yıl.**
+🏆 **37 yeni ülkedeki son test: R² = 0,925, ortalama hata 1,89 yıl.**
 
-### Bu ne anlama geliyor?
+### 💡 Bu ne anlama geliyor?
 
 - Hata, not defterindeki 1,27 yıldan büyüktür. Bunun nedeni modelin daha kötü olması değil, testin daha zor olmasıdır.
 - Rastgele orman ile gradyan artırmanın sonuçları neredeyse aynıdır.
@@ -115,15 +133,15 @@ Yeni testte ülkeler bütün olarak ayrılır. Bir ülke test için kullanılıy
 
 ---
 
-## Bölüm 5: Uygulama
+## 💻 Bölüm 5: Uygulama
 
 Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. Streamlit ile hazırlanmıştır. Soldaki menüden beş sayfaya ulaşılır. Uygulamanın dili İngilizcedir; bu nedenle sayfa adları aşağıda İngilizce olarak da verilmiştir.
 
-**Uygulamayı açın:** https://life-expectancy-team.streamlit.app/
+👉 **Uygulamayı açın:** https://life-expectancy-team.streamlit.app/
 
 Ücretsiz barındırma hizmeti, uygulamayı bir süre kullanılmadığında uyku moduna alır. Bu durumda sayfadaki düğmeye tıklayıp uygulamanın açılmasını bekleyin.
 
-### Sayfa 1: Genel bakış (Overview)
+### 🌍 Sayfa 1: Genel bakış (Overview)
 
 ![Dünya haritasını gösteren genel bakış sayfası](docs/images/overview.png)
 
@@ -136,7 +154,7 @@ Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. St
 - **Ülke grupları arasındaki fark:** gelişmiş ve gelişmekte olan ülkelerin 2000-2015 arasındaki değişimi. Fark 12,2 yıldan 11,0 yıla inmiştir.
 - **Ana bulgular (Main findings):** en önemli sonuçların üç cümlelik özeti.
 
-### Sayfa 2: Keşfet (Explore)
+### 🔍 Sayfa 2: Keşfet (Explore)
 
 ![Eğitim süresi ile yaşam beklentisini karşılaştıran sayfa](docs/images/explore.png)
 
@@ -147,7 +165,7 @@ Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. St
 
 İki sekmede de sayılar tablo olarak görülebilir.
 
-### Sayfa 3: Tahmin (Predict)
+### 🔮 Sayfa 3: Tahmin (Predict)
 
 ![Kaydırıcıları ve tahmini gösteren sayfa](docs/images/predict.png)
 
@@ -166,7 +184,7 @@ Sayfada ayrıca şunlar yer alır:
 
 Son model, yaşam beklentisi kayıtlı olan tüm ülkelerle eğitilmiştir. Bu nedenle buradaki tahminler çoğu zaman kayıtlı değerlere çok yakındır. Modelin kalitesini adil biçimde gösteren ölçü, Bölüm 4'teki 1,89 yıllık hatadır.
 
-### Sayfa 4: Model (Model)
+### 📈 Sayfa 4: Model (Model)
 
 ![Dört modeli karşılaştıran sayfa](docs/images/model.png)
 
@@ -178,13 +196,13 @@ Son model, yaşam beklentisi kayıtlı olan tüm ülkelerle eğitilmiştir. Bu n
 - **Tahmin edilen ve kayıtlı değerler:** kesikli çizgiye yakın noktalar iyi tahminlerdir.
 - **En büyük hatalar (Largest errors):** en zayıf on tahmin. Bazıları, 2010 Haiti depremi gibi gerçek olayları yansıtır.
 
-### Sayfa 5: Hakkında (About)
+### 📖 Sayfa 5: Hakkında (About)
 
 **Amaç:** projeyi uygulamanın içinde açıklamak. Veriyi, yöntemi, model ayarlarını, sınırlamaları ve kaynakları içerir.
 
 ---
 
-## Bölüm 6: Projeyi çalıştırma
+## 🚀 Bölüm 6: Projeyi çalıştırma
 
 Python 3.9 gerekir. Kurulum ve harita için internet bağlantısı da gereklidir.
 
@@ -204,25 +222,25 @@ Windows'ta `source` satırı yerine `.venv\Scripts\activate` kullanın.
 
 | Amaç | Komut |
 | --- | --- |
-| Uygulamayı açmak | `streamlit run app.py` |
-| Not defterini açmak | `jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"` |
-| Modelleri yeniden eğitmek (yaklaşık bir dakika) | `python -m src.model` |
-| 16 otomatik kontrolü çalıştırmak | `python -m pytest` |
+| 💻 Uygulamayı açmak | `streamlit run app.py` |
+| 📓 Not defterini açmak | `jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"` |
+| 🧪 Modelleri yeniden eğitmek (yaklaşık bir dakika) | `python -m src.model` |
+| ✅ 16 otomatik kontrolü çalıştırmak | `python -m pytest` |
 
 Uygulama http://localhost:8501 adresinde açılır. Durdurmak için terminalde `Ctrl+C` tuşlarına basın.
 
 ---
 
-## Bölüm 7: Sınırlamalar ve sonraki adımlar
+## 🔭 Bölüm 7: Sınırlamalar ve sonraki adımlar
 
-**Sınırlamalar**
+### 🚧 Sınırlamalar
 
 - Sonuçlar ölçütler arasındaki ilişkileri gösterir, nedenleri göstermez. Gerçek hayatta bir etkeni değiştirmek yaşam beklentisini aynı biçimde değiştirmeyebilir.
 - Model gelecek yıllar için test edilmemiştir.
 - Verideki şüpheli değerler düzeltilmemiştir.
 - Ortalamalarda nüfusu ne olursa olsun her ülke eşit sayılır.
 
-**Olası sonraki adımlar**
+### 🌱 Olası sonraki adımlar
 
 - Modeli gelecek yıllar için test etmek.
 - Şüpheli değerleri özgün WHO (Dünya Sağlık Örgütü) verileriyle karşılaştırıp düzeltmek.

@@ -1,263 +1,246 @@
-# Life Expectancy Prediction using Random Forest Regression
+# 🌍 Life Expectancy Project
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-Random%20Forest-F7931E?logo=scikitlearn&logoColor=white) ![Task](https://img.shields.io/badge/Task-Regression-blue)
+🇬🇧 **English** | 🇹🇷 [Türkçe](README_TR.md)
 
-An applied machine learning project investigating the prediction of country-level life expectancy from demographic, health and economic indicators using Random Forest Regression.
+[![Live app](https://img.shields.io/badge/Live_app-Open-FF4B4B?logo=streamlit&logoColor=white)](https://life-expectancy-team.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.9-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6-F7931E?logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
-**Notebook, random split: R² 0.959, average error 1.27 years | New countries: R² 0.925, average error 1.89 years**
+This project studies life expectancy in 193 countries from 2000 to 2015. It has three parts: a notebook with the original analysis, a fairer test of the model, and an interactive app.
 
-![World map of life expectancy in the interactive app](docs/images/overview.png)
+> 🏆 **Main result:** the model estimates life expectancy with an average error of **1.89 years** for countries it has never seen (R² = 0.925).
 
-[Open the project notebook](Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [Original version of the notebook](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects/blob/main/Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [What changed in this version](README_UPDATES.md)
+👉 **Try the live app:** https://life-expectancy-team.streamlit.app/
 
-## What was done in this version
+![World map in the live app](docs/images/overview.png)
 
-The notebook was updated so that it runs from start to finish on any computer, using the dataset and library versions included in this repository. A bug in the evaluation function was fixed: it had shown the baseline model's training scores for the tuned model, whose correct training R² is 0.9866 instead of 0.9927. Code that no longer worked with current pandas and scikit-learn versions was replaced, and all warnings were resolved. The full notebook was then run again, and the results and final report were updated. The main conclusion did not change: the baseline model with eight features performs best, with a test R² of 0.9586 and an average error of 1.27 years.
+## 📑 Contents
 
-Two parts were then added. A [new model test](#testing-on-unseen-countries) measures how well the model works for countries it has not seen, where the average error is 1.89 years. An [interactive app](#interactive-app) lets anyone explore the data and try the model.
+1. 🎯 [The project](#-part-1-the-project)
+2. 📊 [The data](#-part-2-the-data)
+3. 📓 [The notebook](#-part-3-the-notebook)
+4. 🧪 [The new model test](#-part-4-the-new-model-test)
+5. 💻 [The app](#-part-5-the-app)
+6. 🚀 [How to run everything](#-part-6-how-to-run-everything)
+7. 🔭 [Limitations and next steps](#-part-7-limitations-and-next-steps)
 
-See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
+---
 
-**Live app:** https://life-expectancy-team.streamlit.app/
+## 🎯 Part 1: The project
 
-**Final guide:** [English](README_FINAL.md) | [Türkçe](README_FINAL_TR.md)
+The project answers three questions:
 
-## Table of contents
+1. Can life expectancy be estimated from health, education and economic data?
+2. Which factors matter most to the model?
+3. How well does the model work for a country it has not seen before?
 
-- [What was done in this version](#what-was-done-in-this-version)
-- [Project objectives](#project-objectives)
-- [Dataset](#dataset)
-- [Technologies](#technologies)
-- [Methodology](#methodology)
-- [Experimental results](#experimental-results)
-- [Running the project](#running-the-project)
-- [Testing on unseen countries](#testing-on-unseen-countries)
-- [Interactive app](#interactive-app)
-- [Limitations](#limitations)
-- [Conclusion](#conclusion)
-
-## Project objectives
-
-- Explore relationships between life expectancy and selected socioeconomic and health indicators.
-- Prepare the dataset by handling missing values and examining outliers.
-- Train and evaluate a Random Forest regression model.
-- Investigate hyperparameter tuning and individual predictors' predictive performance.
-- Compare the eight-feature model with a reduced two-feature model.
-
-## Dataset
-
-The notebook uses a WHO-associated life expectancy dataset containing 2,938 country-year observations, 22 original columns, 193 countries and records from 2000 to 2015. The prediction target is `Life expectancy `, measured in years.
-
-The original recorded descriptive statistics show a mean life expectancy of 69.22 years, a median of 72.10 years and a range of 36.30–89.00 years before preprocessing.
-
-### Selected predictors
-
-| Feature | Description | Recorded VIF |
-| --- | --- | ---: |
-| Adult Mortality | Adult mortality indicator | 3.3736 |
-| infant deaths | Infant death count indicator | 1.7230 |
-| Alcohol | Alcohol consumption indicator | 2.7984 |
-| percentage expenditure | Health expenditure indicator | 1.3435 |
-| Measles | Reported measles cases | 1.3944 |
-| BMI | Body mass index indicator | 3.1241 |
-| HIV/AIDS | HIV/AIDS mortality indicator | 1.5434 |
-| thinness 1-19 years | Thinness indicator (dataset column label) | 2.6712 |
-
-Column labels are displayed without surrounding whitespace for readability; the original notebook uses exact CSV headers, including spaces.
-
-## Technologies
-
-| Library | Purpose |
-| --- | --- |
-| NumPy | Numerical operations and outlier clipping |
-| pandas | Data loading, inspection and preprocessing |
-| Matplotlib & Seaborn | Exploratory boxplots |
-| statsmodels | Variance Inflation Factor (VIF) |
-| scikit-learn | Data splitting, regression, tuning and evaluation |
-| Jupyter Notebook | Interactive implementation and recorded outputs |
-
-## Methodology
-
-```mermaid
-flowchart TD
-    A[Load CSV] --> B[Descriptive statistics and correlations]
-    B --> C[Mean imputation]
-    C --> D[VIF analysis and eight-feature selection]
-    D --> E[Boxplots and IQR clipping]
-    E --> F[75% training / 25% testing]
-    F --> G[Random Forest baseline]
-    G --> H[RandomizedSearchCV]
-    H --> I[Single-feature experiments]
-    I --> J[Two-feature Random Forest]
-    J --> K[Performance comparison]
-```
-
-### 1. Exploratory analysis and preprocessing
-
-The notebook inspects column names, data types, descriptive statistics, Pearson correlations and missing-value counts. Missing values in selected numerical columns, including the target, are filled with their respective column means. VIF is calculated for the eight selected predictors to examine multicollinearity.
-
-Boxplots are generated before and after outlier treatment. The interquartile range (IQR) is calculated as Q3 − Q1, with lower and upper bounds of Q1 − 1.5 × IQR and Q3 + 1.5 × IQR. Values outside these bounds are clipped, not removed. This operation is applied to both predictors and the target. A `pd.get_dummies` call follows, although the retained columns are already numerical.
-
-### 2. Baseline Random Forest
-
-Random Forest combines predictions from multiple decision trees by averaging their outputs. The notebook uses a 75/25 random train-test split and a fixed random seed.
-
-Original model code:
-
-```python
-X_train, X_test, y_train, y_test = train_test_split(x, y, test_size = 0.25, random_state = 42)
-reg = RandomForestRegressor(n_estimators = 100, random_state = 42)
-reg.fit(X_train, y_train)
-```
-
-### 3. Hyperparameter search
-
-`RandomizedSearchCV` is configured with three-fold cross-validation, one sampled parameter combination, `random_state=42` and `n_jobs=-1`.
-
-| Parameter | Search space | Recorded selected value |
+| Part | What it does | Where |
 | --- | --- | --- |
-| `n_estimators` | 200 to 2000, step 200 | 1400 |
-| `max_features` | `1.0`, `sqrt` | `1.0` |
-| `max_depth` | 10 to 110, step 10 | 70 |
-| `min_samples_split` | 2, 5, 10 | 5 |
-| `min_samples_leaf` | 1, 2, 4 | 2 |
+| 📓 Notebook | Explores the data and trains the first models | `Regression Random Forest Tree Algorithm project.ipynb` |
+| 🧪 Model test | Compares four models on unseen countries | `src/model.py` |
+| 💻 App | Shows the data and the model in the browser | `app.py`, `views/` |
+| ✅ Automated checks | Test the data, model and app | `tests/` |
 
-Only one combination was evaluated, so these results do not establish an optimal configuration.
+The original notebook comes from [Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects). The changes made to it are listed in [Part 3](#-part-3-the-notebook).
 
-### 4. Individual and reduced-feature experiments
+---
 
-The tuned estimator is refitted separately on each predictor. The notebook ranks the resulting models by test R², then trains a new 100-tree Random Forest using Adult Mortality and HIV/AIDS only.
+## 📊 Part 2: The data
 
-## Experimental results
+The file `Life Expectancy Data.csv` has 2,938 rows and 22 columns. Each row is one country in one year. The value to estimate is life expectancy in years.
 
-The following values come from a full run of the updated notebook with the library versions in `requirements.txt`. [README_UPDATES.md](README_UPDATES.md) compares them with the originally recorded values.
+The other columns cover:
 
-### Test-set comparison
+- 🏥 **Health:** adult mortality, infant and under-five deaths, HIV/AIDS, measles, vaccination rates, BMI and thinness
+- 💰 **Economy:** GDP, health spending and income composition of resources
+- 🎓 **Society:** schooling, alcohol use and population
 
-| Model | MAE (years) ↓ | MSE (years²) ↓ | RMSE (years) ↓ | R² ↑ |
-| --- | ---: | ---: | ---: | ---: |
-| **Baseline — 8 features** | **1.2658** | **3.7199** | **1.9287** | **0.9586** |
-| Tuned — 8 features | 1.2787 | 3.7797 | 1.9442 | 0.9579 |
-| Reduced — 2 features | 2.2781 | 9.6893 | 3.1128 | 0.8921 |
+❗ **Known problems in the data:**
 
-MAE measures average absolute error; MSE measures average squared error; RMSE expresses the square root of MSE in target units. R² measures goodness of fit relative to a mean-prediction reference, not classification accuracy.
+- Some values are missing, especially population, hepatitis B vaccination and GDP.
+- Ten countries have no recorded life expectancy, so the model test uses the other 183.
+- Some values look wrong. For example, Italy is listed at 89 years in 2004, and France and Canada are labelled as developing.
 
-The baseline, tuned and reduced models recorded training R² values of 0.9927, 0.9866 and 0.9423 respectively.
+---
 
-### Single-feature predictive performance
+## 📓 Part 3: The notebook
 
-| Predictor | Train R² | Test R² |
+The notebook works in these steps:
+
+1. Load the data and look at its statistics.
+2. Fill missing values with the column average.
+3. Choose eight factors and check how strongly they overlap.
+4. Limit extreme values.
+5. Split the rows at random: 75% for training and 25% for testing.
+6. Train a random forest, a tuned version, and a version with only two factors.
+
+| Model | Test R² | Average error |
 | --- | ---: | ---: |
-| Adult Mortality | 0.8334 | 0.8291 |
-| HIV/AIDS | 0.6487 | 0.6698 |
-| BMI | 0.6532 | 0.4675 |
-| thinness 1-19 years | 0.5165 | 0.4129 |
-| infant deaths | 0.4156 | 0.3958 |
-| percentage expenditure | 0.5468 | 0.1488 |
-| Alcohol | 0.4393 | 0.0184 |
-| Measles | 0.2829 | 0.0130 |
+| **Random forest, 8 factors** | **0.959** | **1.27 years** |
+| Tuned random forest, 8 factors | 0.958 | 1.28 years |
+| Random forest, 2 factors | 0.892 | 2.28 years |
 
-These are standalone predictive scores, not Random Forest feature-importance values or evidence of causation.
+### 🔧 What was repaired
 
-## Running the project
+| Problem | Fix |
+| --- | --- |
+| The data was loaded from a folder on one computer | The dataset is in the repository and loads on any computer |
+| `evaluate()` used the first model's training scores for the tuned model | It now uses the model passed to it. The tuned model's training R² is 0.987, not 0.993 |
+| `corr()` fails on text columns in pandas 2 | Added `numeric_only=True` |
+| `max_features='auto'` no longer exists in scikit-learn | Replaced with `1.0`, which means the same |
+| 14 cells showed a pandas warning | Added `.copy()` when selecting columns |
+| The final report had old scores | Updated to match the new run |
 
-Clone the repository:
+The test scores are almost the same as before (baseline R² 0.958 before, 0.959 after). The small difference most likely comes from newer library versions.
+
+---
+
+## 🧪 Part 4: The new model test
+
+### 🤔 Why it was needed
+
+The notebook splits rows at random. The model may learn from Japan in 2010 and then be tested on Japan in 2011. These rows are very similar, so the test is too easy.
+
+The new test keeps whole countries apart. If a country is used for testing, the model has not seen any of its years.
+
+### 🧩 How it works
+
+1. 37 countries are set aside for the final test.
+2. Four models are compared on the other 146 countries.
+3. The model with the lowest average error is chosen.
+4. The chosen model is tested once on the 37 countries.
+
+### 🏁 Results
+
+Average error in years on the 146 countries:
+
+| Model | New countries | Random rows |
+| --- | ---: | ---: |
+| Always guess the average | 7.75 | 7.66 |
+| Linear regression | 3.24 | 3.02 |
+| **Random forest (chosen)** | **2.06** | 1.26 |
+| Gradient boosting | 2.09 | 1.24 |
+
+🏆 **Final test on 37 new countries: R² = 0.925, average error 1.89 years.**
+
+### 💡 What this means
+
+- The error is larger than the notebook's 1.27 years because the test is harder, not because the model is worse.
+- Random forest and gradient boosting are almost equal.
+- The most important factors are adult mortality, income composition of resources and HIV/AIDS.
+- Adult mortality is closely tied to how life expectancy is calculated, so its strong effect is expected.
+
+---
+
+## 💻 Part 5: The app
+
+The app shows the data and the model in the browser, with no coding needed. It is built with Streamlit, and the menu on the left opens its five pages.
+
+👉 **Open it here:** https://life-expectancy-team.streamlit.app/
+
+The free hosting puts the app to sleep when nobody uses it for a while. If that happens, click the button on the page and wait a moment for it to start.
+
+### 🌍 Page 1: Overview
+
+![Overview page with a world map](docs/images/overview.png)
+
+**Purpose:** a quick picture of life expectancy around the world.
+
+- **Year slider:** changes the year for the key numbers, the map and the two country lists.
+- **Key numbers:** the average across countries, the gap between the highest and lowest country, the number of countries with data, and the model's average error.
+- **World map:** darker blue means a longer life expectancy. Point at a country to see its value.
+- **Highest and lowest:** the top ten and bottom ten countries for the year.
+- **Gap between country groups:** developed and developing countries from 2000 to 2015. The gap fell from 12.2 to 11.0 years.
+- **Main findings:** the most important results in three sentences.
+
+### 🔍 Page 2: Explore
+
+![Explore page comparing schooling with life expectancy](docs/images/explore.png)
+
+**Purpose:** look for patterns in the data. The page has two tabs.
+
+- **Compare countries:** choose up to five countries and one measure to see how it changed over time.
+- **Compare factors:** choose a factor and a year. Each dot is a country. The page also shows the rank correlation, a number from -1 to +1 that describes how strongly two measures move together.
+
+Both tabs can also show the numbers as a table.
+
+### 🔮 Page 3: Predict
+
+![Predict page with sliders and an estimate](docs/images/predict.png)
+
+**Purpose:** try the model.
+
+1. Choose a country and a starting year. The sliders move to that country's real values.
+2. Change any of the six main factors: adult mortality, income composition of resources, HIV/AIDS, schooling, thinness at ages 5-9, and under-five deaths.
+3. The estimate changes at once.
+
+The page also shows:
+
+- **Likely range:** the estimate plus or minus 3.1 years. For new countries, 8 in 10 estimates were this close.
+- **Recorded value:** the real value, for comparison.
+- **Effect chart:** how the estimate changes when only one factor changes.
+- **Reset button:** returns to the country's real values.
+
+The final model was trained on all countries with a recorded life expectancy, so its estimates here are often very close to the recorded values. The fair measure of quality is the 1.89-year error in Part 4.
+
+### 📈 Page 4: Model
+
+![Model page comparing four models](docs/images/model.png)
+
+**Purpose:** show how good the model is and where it fails.
+
+- **Final test:** average error, R² and the size of the test.
+- **Model comparison:** the error of all four models for new countries and for random rows.
+- **Factor importance:** how much the error grows when one factor is mixed up.
+- **Estimated and recorded values:** dots close to the dashed line are good estimates.
+- **Largest errors:** the ten weakest estimates. Some reflect real events, such as the 2010 earthquake in Haiti.
+
+### 📖 Page 5: About
+
+**Purpose:** explain the project inside the app. It covers the data, the method, the model settings, the limitations and the credits.
+
+---
+
+## 🚀 Part 6: How to run everything
+
+You need Python 3.9 and an internet connection for the installation and the map.
+
+**1. Download and install**
 
 ```bash
 git clone https://github.com/Nizami1999/life-expectancy-prediction.git
 cd life-expectancy-prediction
-```
-
-Create a virtual environment and install the tested library versions (Python 3.9):
-
-```bash
 python3.9 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-On Windows, activate the environment with `.venv\Scripts\activate` instead.
+On Windows, use `.venv\Scripts\activate` instead of the `source` line.
 
-Start the notebook and choose **Run → Run All Cells**:
+**2. Choose what to run**
 
-```bash
-jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"
-```
-
-The dataset, `Life Expectancy Data.csv`, is included in the repository and is loaded by relative path, so no path needs to be edited.
-
-**Compatibility note:** The notebook was updated for current pandas and scikit-learn versions. Exact library versions for the original run were not recorded, so small differences from the original scores are expected.
-
-## Testing on unseen countries
-
-The notebook splits rows at random, so the same country can be in both the training and test data for different years. This makes the task easier than predicting for a new country. `src/model.py` measures the difference:
-
-- 37 of the 183 countries with known life expectancy are set aside as a final test.
-- Models are tuned and compared on the other 146 countries with five-fold cross-validation that keeps each country in one fold.
-- All 18 numeric indicators are used. Missing values are filled using training data only, rows with no life expectancy are dropped, and outliers are not clipped.
-
-Average cross-validation results on the 146 countries:
-
-| Model | R², unseen countries | MAE, unseen countries | R², random rows | MAE, random rows |
-| --- | ---: | ---: | ---: | ---: |
-| Average (reference) | -0.052 | 7.75 | -0.002 | 7.66 |
-| Linear regression | 0.767 | 3.24 | 0.808 | 3.02 |
-| **Random forest** | **0.904** | **2.06** | 0.956 | 1.26 |
-| Gradient boosting | 0.904 | 2.09 | 0.958 | 1.24 |
-
-Random forest was chosen because it had the lowest error on unseen countries, although gradient boosting is almost equal. **On the 37 test countries it reached R² = 0.925 and MAE = 1.89 years.** Its error is therefore larger than the notebook's 1.27 years, but it is a fairer estimate for a country the model has not seen.
-
-The model relies most on adult mortality, income composition of resources and HIV/AIDS. Adult mortality is closely tied to how life expectancy is calculated, so its strong effect is expected and does not show a cause.
-
-Run the training (about one minute) and the automated checks from the project folder:
-
-```bash
-python -m src.model
-python -m pytest
-```
-
-## Interactive app
-
-Open the live app at https://life-expectancy-team.streamlit.app/. If it is asleep, click the button on the page to wake it up.
-
-To run it on your own computer, install the libraries and start it from the project folder:
-
-```bash
-streamlit run app.py
-```
-
-It opens in the browser at http://localhost:8501 and has five pages:
-
-- **Overview:** world map by year, highest and lowest countries, and the main findings
-- **Explore:** countries compared over time, and any factor plotted against life expectancy
-- **Predict:** the model's estimate for a country, updated as you change the main factors
-- **Model:** model comparison, most important factors, and the largest errors
-- **About:** data, method, limitations and credits
-
-| Predict | Model |
+| Goal | Command |
 | --- | --- |
-| ![Predict page with factor sliders and an estimate](docs/images/predict.png) | ![Model page comparing four models](docs/images/model.png) |
+| 💻 Open the app | `streamlit run app.py` |
+| 📓 Open the notebook | `jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"` |
+| 🧪 Train the models again (about one minute) | `python -m src.model` |
+| ✅ Run the 16 automated checks | `python -m pytest` |
 
-The map needs an internet connection to load country shapes.
+The app opens at http://localhost:8501. Press `Ctrl+C` in the terminal to stop it.
 
-## Limitations
+---
 
-The first five points apply to the notebook. [Testing on unseen countries](#testing-on-unseen-countries) addresses them in a separate script, except that prediction for future years is still untested.
+## 🔭 Part 7: Limitations and next steps
 
-- Mean imputation and IQR clipping are performed before splitting, introducing a risk of information leakage.
-- Missing target values are imputed and target outliers are clipped; the reported errors therefore concern the processed target, not untouched observations.
-- Random row splitting can place different years of the same country in both training and test sets. Generalization to unseen countries or future years is not established.
-- The hyperparameter search evaluates only one combination.
-- The test set is reused for feature comparison and reduced-model selection, so it is not an independent final validation set.
-- Some source values look unreliable, such as country-average BMI values above 80 and very small population figures. They were not corrected.
-- Observational predictive relationships do not establish causal effects.
+### 🚧 Limitations
 
-## Conclusion
+- The results show links between measures, not causes. Changing one factor in real life may not change life expectancy in the same way.
+- The model was not tested on future years.
+- Suspicious values in the data were not corrected.
+- Averages count every country equally, whatever its population.
 
-Among the recorded experiments, the baseline eight-feature Random Forest achieved the strongest test performance, with R² = 0.9586 and MAE = 1.2658 years. The limited hyperparameter search did not improve the test scores. Adult Mortality and HIV/AIDS were the strongest standalone predictors, but the reduced two-feature model did not retain the full model's performance.
+### 🌱 Possible next steps
 
-These findings demonstrate predictive potential within the notebook's preprocessing and evaluation setup. They should not be interpreted as independently validated forecasts or causal conclusions.
-
-## Project documentation
-
-The Jupyter notebook contains the implementation, exploratory plots and saved experimental outputs. The accompanying Turkish academic project report and detailed code report provide further methodological and line-by-line explanations.
+- Test the model on future years.
+- Compare suspicious values with the original WHO data and correct them.
