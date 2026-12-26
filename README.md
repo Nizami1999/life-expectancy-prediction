@@ -39,7 +39,7 @@ The project answers three questions:
 | --- | --- | --- |
 | 📓 Notebook | Explores the data and trains the first models | `Regression Random Forest Tree Algorithm project.ipynb` |
 | 🧪 Model test | Compares four models on unseen countries | `src/model.py` |
-| 💻 App | Shows the data and the model in the browser | `app.py`, `views/` |
+| 💻 App | Shows the data and the model in the browser | `app.py`, `views/`, `src/ui.py`, `src/i18n.py` |
 | 📥 Data script | Downloads the official figures | `src/data.py` |
 | ✅ Automated checks | Test the data, model and app | `tests/` |
 
@@ -146,6 +146,8 @@ Average error in years on the 146 countries:
 
 The app shows the data and the model in the browser, with no coding needed. It is built with Streamlit, and the menu on the left opens its five pages.
 
+🌐 **Two languages:** the app opens in English. Use the **English / Türkçe** switch in the menu to change it, or open it directly in Turkish: https://life-expectancy-team.streamlit.app/?lang=tr. Country names stay in English, as in the data.
+
 👉 **Open it here:** https://life-expectancy-team.streamlit.app/
 
 The free hosting puts the app to sleep when nobody uses it for a while. If that happens, click the button on the page and wait a moment for it to start.
@@ -236,7 +238,7 @@ On Windows, use `.venv\Scripts\activate` instead of the `source` line.
 | 📓 Open the notebook | `jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"` |
 | 🧪 Train the models again (about one minute) | `python -m src.model` |
 | 📥 Download the official data again | `python -m src.data` |
-| ✅ Run the 17 automated checks | `python -m pytest` |
+| ✅ Run the 24 automated checks | `python -m pytest` |
 
 The app opens at http://localhost:8501. Press `Ctrl+C` in the terminal to stop it.
 

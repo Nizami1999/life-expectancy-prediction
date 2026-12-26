@@ -13,7 +13,7 @@ Bu proje, 183 ülkenin 2000-2023 yılları arasındaki yaşam beklentisini resm�
 
 👉 **Canlı uygulamayı deneyin:** https://life-expectancy-team.streamlit.app/
 
-![Canlı uygulamadaki dünya haritası](docs/images/overview.png)
+![Canlı uygulamadaki dünya haritası](docs/images/tr/overview.png)
 
 ## 📑 İçindekiler
 
@@ -39,7 +39,7 @@ Proje üç soruya yanıt arar:
 | --- | --- | --- |
 | 📓 Not defteri | Veriyi inceler ve ilk modelleri eğitir | `Regression Random Forest Tree Algorithm project.ipynb` |
 | 🧪 Model testi | Dört modeli görülmemiş ülkelerde karşılaştırır | `src/model.py` |
-| 💻 Uygulama | Veriyi ve modeli tarayıcıda gösterir | `app.py`, `views/` |
+| 💻 Uygulama | Veriyi ve modeli tarayıcıda gösterir | `app.py`, `views/`, `src/ui.py`, `src/i18n.py` |
 | 📥 Veri betiği | Resmî verileri indirir | `src/data.py` |
 | ✅ Otomatik kontroller | Veriyi, modeli ve uygulamayı sınar | `tests/` |
 
@@ -144,7 +144,9 @@ Yaşam beklentisi, ölüm oranlarından hesaplanır. Bu oranları gören bir mod
 
 ## 💻 Bölüm 5: Uygulama
 
-Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. Streamlit ile hazırlanmıştır. Soldaki menüden beş sayfaya ulaşılır. Uygulamanın dili İngilizcedir; bu nedenle sayfa adları aşağıda İngilizce olarak da verilmiştir.
+Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. Streamlit ile hazırlanmıştır. Soldaki menüden beş sayfaya ulaşılır.
+
+🌐 **İki dil:** Uygulama İngilizce açılır. Dili değiştirmek için menüdeki **English / Türkçe** seçeneğini kullanın veya uygulamayı doğrudan Türkçe açın: https://life-expectancy-team.streamlit.app/?lang=tr. Ülke adları, veride olduğu gibi İngilizcedir. Aşağıda parantez içinde İngilizce adlar da verilmiştir.
 
 👉 **Uygulamayı açın:** https://life-expectancy-team.streamlit.app/
 
@@ -152,7 +154,7 @@ Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. St
 
 ### 🌍 Sayfa 1: Genel bakış (Overview)
 
-![Dünya haritasını gösteren genel bakış sayfası](docs/images/overview.png)
+![Dünya haritasını gösteren genel bakış sayfası](docs/images/tr/overview.png)
 
 **Amaç:** dünyadaki yaşam beklentisine hızlı bir bakış sunmak.
 
@@ -165,7 +167,7 @@ Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. St
 
 ### 🔍 Sayfa 2: Keşfet (Explore)
 
-![Eğitim süresi ile yaşam beklentisini karşılaştıran sayfa](docs/images/explore.png)
+![Eğitim süresi ile yaşam beklentisini karşılaştıran sayfa](docs/images/tr/explore.png)
 
 **Amaç:** verideki örüntüleri incelemek. Sayfada iki sekme vardır.
 
@@ -176,7 +178,7 @@ Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. St
 
 ### 🔮 Sayfa 3: Tahmin (Predict)
 
-![Kaydırıcıları ve tahmini gösteren sayfa](docs/images/predict.png)
+![Kaydırıcıları ve tahmini gösteren sayfa](docs/images/tr/predict.png)
 
 **Amaç:** modeli denemek.
 
@@ -195,7 +197,7 @@ Son model tüm ülkelerle eğitilmiştir. Bu nedenle buradaki tahminler çoğu z
 
 ### 📈 Sayfa 4: Model (Model)
 
-![Dört modeli karşılaştıran sayfa](docs/images/model.png)
+![Dört modeli karşılaştıran sayfa](docs/images/tr/model.png)
 
 **Amaç:** modelin ne kadar iyi olduğunu ve nerede yanıldığını göstermek.
 
@@ -236,7 +238,7 @@ Windows'ta `source` satırı yerine `.venv\Scripts\activate` kullanın.
 | 📓 Not defterini açmak | `jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"` |
 | 🧪 Modelleri yeniden eğitmek (yaklaşık bir dakika) | `python -m src.model` |
 | 📥 Resmî verileri yeniden indirmek | `python -m src.data` |
-| ✅ 17 otomatik kontrolü çalıştırmak | `python -m pytest` |
+| ✅ 24 otomatik kontrolü çalıştırmak | `python -m pytest` |
 
 Uygulama http://localhost:8501 adresinde açılır. Durdurmak için terminalde `Ctrl+C` tuşlarına basın.
 
