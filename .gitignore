@@ -1,0 +1,8 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Personal editor settings
+.idea/
+.DS_Store

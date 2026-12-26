@@ -4,12 +4,19 @@
 
 An applied machine learning project investigating the prediction of country-level life expectancy from demographic, health and economic indicators using Random Forest Regression.
 
-**Best recorded test R²: 0.9582 | Test MAE: 1.2711 years | 2,938 observations**
+**Best recorded test R²: 0.9586 | Test MAE: 1.2658 years | 2,938 observations**
 
-[Open the project notebook](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects/blob/main/Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb)
+[Open the project notebook](Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [Original version of the notebook](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects/blob/main/Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [What changed in this version](README_UPDATES.md)
+
+## What was done in this version
+
+The notebook was updated so that it runs from start to finish on any computer, using the dataset and library versions included in this repository. A bug in the evaluation function was fixed: it had shown the baseline model's training scores for the tuned model, whose correct training R² is 0.9866 instead of 0.9927. Code that no longer worked with current pandas and scikit-learn versions was replaced, and all warnings were resolved. The full notebook was then run again, and the results and final report were updated. The main conclusion did not change: the baseline model with eight features performs best, with a test R² of 0.9586 and an average error of 1.27 years.
+
+See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
 
 ## Table of contents
 
+- [What was done in this version](#what-was-done-in-this-version)
 - [Project objectives](#project-objectives)
 - [Dataset](#dataset)
 - [Technologies](#technologies)
@@ -100,7 +107,7 @@ reg.fit(X_train, y_train)
 | Parameter | Search space | Recorded selected value |
 | --- | --- | --- |
 | `n_estimators` | 200 to 2000, step 200 | 1400 |
-| `max_features` | `auto`, `sqrt` | `auto` |
+| `max_features` | `1.0`, `sqrt` | `1.0` |
 | `max_depth` | 10 to 110, step 10 | 70 |
 | `min_samples_split` | 2, 5, 10 | 5 |
 | `min_samples_leaf` | 1, 2, 4 | 2 |
@@ -113,19 +120,19 @@ The tuned estimator is refitted separately on each predictor. The notebook ranks
 
 ## Experimental results
 
-The following values are taken from the saved notebook outputs, not from a new execution.
+The following values come from a full run of the updated notebook with the library versions in `requirements.txt`. [README_UPDATES.md](README_UPDATES.md) compares them with the originally recorded values.
 
 ### Test-set comparison
 
 | Model | MAE (years) ↓ | MSE (years²) ↓ | RMSE (years) ↓ | R² ↑ |
 | --- | ---: | ---: | ---: | ---: |
-| **Baseline — 8 features** | **1.2711** | **3.7517** | **1.9369** | **0.9582** |
-| Tuned — 8 features | 1.2788 | 3.7811 | 1.9445 | 0.9579 |
-| Reduced — 2 features | 2.2781 | 9.6905 | 3.1130 | 0.8921 |
+| **Baseline — 8 features** | **1.2658** | **3.7199** | **1.9287** | **0.9586** |
+| Tuned — 8 features | 1.2787 | 3.7797 | 1.9442 | 0.9579 |
+| Reduced — 2 features | 2.2781 | 9.6893 | 3.1128 | 0.8921 |
 
 MAE measures average absolute error; MSE measures average squared error; RMSE expresses the square root of MSE in target units. R² measures goodness of fit relative to a mean-prediction reference, not classification accuracy.
 
-The baseline and reduced models recorded training R² values of 0.9927 and 0.9423 respectively. The tuned model's reported training metrics are not independently valid because the evaluation function uses the global `reg` object for training predictions instead of the supplied model.
+The baseline, tuned and reduced models recorded training R² values of 0.9927, 0.9866 and 0.9423 respectively.
 
 ### Single-feature predictive performance
 
@@ -147,22 +154,29 @@ These are standalone predictive scores, not Random Forest feature-importance val
 Clone the repository:
 
 ```bash
-git clone https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects.git
-cd Machine-Learning-Data-Science-Projects
+git clone https://github.com/Nizami1999/life-expectancy-prediction.git
+cd life-expectancy-prediction
 ```
 
-Install the required libraries in a compatible Python environment:
+Create a virtual environment and install the tested library versions (Python 3.9):
 
 ```bash
-pip install numpy pandas matplotlib seaborn statsmodels scikit-learn notebook
+python3.9 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-1. Obtain the original `Life Expectancy Data (1).csv` dataset. Its availability in the repository has not been verified.
-2. Open `Regression Random Forest Tree Algorithm project.ipynb` in Jupyter Notebook.
-3. Replace the machine-specific CSV path in the loading cell with the location of your dataset.
-4. Run the notebook cells in order.
+On Windows, activate the environment with `.venv\Scripts\activate` instead.
 
-**Compatibility note:** The original notebook uses an older scikit-learn API (`max_features='auto'`) and older pandas correlation behavior. On modern versions, `max_features=1.0` and `data.corr(numeric_only=True)` may be needed. These are compatibility suggestions, not changes made to the original experiment. Exact original dependency versions were not established; reproduction of identical scores is not guaranteed.
+Start the notebook and choose **Run → Run All Cells**:
+
+```bash
+jupyter notebook "Regression Random Forest Tree Algorithm project.ipynb"
+```
+
+The dataset, `Life Expectancy Data.csv`, is included in the repository and is loaded by relative path, so no path needs to be edited.
+
+**Compatibility note:** The notebook was updated for current pandas and scikit-learn versions. Exact library versions for the original run were not recorded, so small differences from the original scores are expected.
 
 ## Limitations
 
@@ -171,12 +185,11 @@ pip install numpy pandas matplotlib seaborn statsmodels scikit-learn notebook
 - Random row splitting can place different years of the same country in both training and test sets. Generalization to unseen countries or future years is not established.
 - The hyperparameter search evaluates only one combination.
 - The test set is reused for feature comparison and reduced-model selection, so it is not an independent final validation set.
-- The evaluation function's training-prediction bug affects the reported tuned training metrics.
 - Observational predictive relationships do not establish causal effects.
 
 ## Conclusion
 
-Among the recorded experiments, the original eight-feature Random Forest achieved the strongest test performance, with R² = 0.9582 and MAE = 1.2711 years. The limited hyperparameter search did not improve the test scores. Adult Mortality and HIV/AIDS were the strongest standalone predictors, but the reduced two-feature model did not retain the full model's performance.
+Among the recorded experiments, the baseline eight-feature Random Forest achieved the strongest test performance, with R² = 0.9586 and MAE = 1.2658 years. The limited hyperparameter search did not improve the test scores. Adult Mortality and HIV/AIDS were the strongest standalone predictors, but the reduced two-feature model did not retain the full model's performance.
 
 These findings demonstrate predictive potential within the notebook's preprocessing and evaluation setup. They should not be interpreted as independently validated forecasts or causal conclusions.
 
