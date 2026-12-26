@@ -18,6 +18,8 @@ Two parts were then added. A [new model test](#testing-on-unseen-countries) meas
 
 See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
 
+**Live app:** https://life-expectancy-team.streamlit.app/
+
 **Final guide:** [English](README_FINAL.md) | [Türkçe](README_FINAL_TR.md)
 
 ## Table of contents
@@ -216,7 +218,9 @@ python -m pytest
 
 ## Interactive app
 
-After installing the libraries, start the app from the project folder:
+Open the live app at https://life-expectancy-team.streamlit.app/. If it is asleep, click the button on the page to wake it up.
+
+To run it on your own computer, install the libraries and start it from the project folder:
 
 ```bash
 streamlit run app.py

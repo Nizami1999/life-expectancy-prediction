@@ -6,6 +6,8 @@ This project studies life expectancy in 193 countries from 2000 to 2015. It has 
 
 **Main result:** the model estimates life expectancy with an average error of **1.89 years** for countries it has never seen (R² = 0.925).
 
+**Live app:** https://life-expectancy-team.streamlit.app/
+
 ## Contents
 
 1. [The project](#part-1-the-project)
@@ -116,6 +118,10 @@ Average error in years on the 146 countries:
 ## Part 5: The app
 
 The app shows the data and the model in the browser, with no coding needed. It is built with Streamlit, and the menu on the left opens its five pages.
+
+**Open it here:** https://life-expectancy-team.streamlit.app/
+
+The free hosting puts the app to sleep when nobody uses it for a while. If that happens, click the button on the page and wait a moment for it to start.
 
 ### Page 1: Overview
 

@@ -6,6 +6,8 @@ Bu proje, 193 ülkenin 2000-2015 yılları arasındaki yaşam beklentisini incel
 
 **Ana sonuç:** Model, daha önce hiç görmediği ülkelerin yaşam beklentisini ortalama **1,89 yıl** hatayla tahmin eder (R² = 0,925).
 
+**Canlı uygulama:** https://life-expectancy-team.streamlit.app/
+
 ## İçindekiler
 
 1. [Proje](#bölüm-1-proje)
@@ -116,6 +118,10 @@ Yeni testte ülkeler bütün olarak ayrılır. Bir ülke test için kullanılıy
 ## Bölüm 5: Uygulama
 
 Uygulama, veriyi ve modeli kod yazmaya gerek kalmadan tarayıcıda gösterir. Streamlit ile hazırlanmıştır. Soldaki menüden beş sayfaya ulaşılır. Uygulamanın dili İngilizcedir; bu nedenle sayfa adları aşağıda İngilizce olarak da verilmiştir.
+
+**Uygulamayı açın:** https://life-expectancy-team.streamlit.app/
+
+Ücretsiz barındırma hizmeti, uygulamayı bir süre kullanılmadığında uyku moduna alır. Bu durumda sayfadaki düğmeye tıklayıp uygulamanın açılmasını bekleyin.
 
 ### Sayfa 1: Genel bakış (Overview)
 
