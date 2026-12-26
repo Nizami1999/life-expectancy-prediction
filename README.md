@@ -8,8 +8,15 @@ An applied machine learning project investigating the prediction of country-leve
 
 [Open the project notebook](Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [Original version of the notebook](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects/blob/main/Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [What changed in this version](README_UPDATES.md)
 
+## What was done in this version
+
+The notebook was updated so that it runs from start to finish on any computer, using the dataset and library versions included in this repository. A bug in the evaluation function was fixed: it had shown the baseline model's training scores for the tuned model, whose correct training R² is 0.9866 instead of 0.9927. Code that no longer worked with current pandas and scikit-learn versions was replaced, and all warnings were resolved. The full notebook was then run again, and the results and final report were updated. The main conclusion did not change: the baseline model with eight features performs best, with a test R² of 0.9586 and an average error of 1.27 years.
+
+See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
+
 ## Table of contents
 
+- [What was done in this version](#what-was-done-in-this-version)
 - [Project objectives](#project-objectives)
 - [Dataset](#dataset)
 - [Technologies](#technologies)
