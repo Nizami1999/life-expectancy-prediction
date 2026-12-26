@@ -23,6 +23,7 @@ See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
 - [Methodology](#methodology)
 - [Experimental results](#experimental-results)
 - [Running the project](#running-the-project)
+- [Testing on unseen countries](#testing-on-unseen-countries)
 - [Limitations](#limitations)
 - [Conclusion](#conclusion)
 
@@ -178,13 +179,44 @@ The dataset, `Life Expectancy Data.csv`, is included in the repository and is lo
 
 **Compatibility note:** The notebook was updated for current pandas and scikit-learn versions. Exact library versions for the original run were not recorded, so small differences from the original scores are expected.
 
+## Testing on unseen countries
+
+The notebook splits rows at random, so the same country can be in both the training and test data for different years. This makes the task easier than predicting for a new country. `src/model.py` measures the difference:
+
+- 37 of the 183 countries with known life expectancy are set aside as a final test.
+- Models are tuned and compared on the other 146 countries with five-fold cross-validation that keeps each country in one fold.
+- All 18 numeric indicators are used. Missing values are filled using training data only, rows with no life expectancy are dropped, and outliers are not clipped.
+
+Average cross-validation results on the 146 countries:
+
+| Model | R², unseen countries | MAE, unseen countries | R², random rows | MAE, random rows |
+| --- | ---: | ---: | ---: | ---: |
+| Average (reference) | -0.052 | 7.75 | -0.002 | 7.66 |
+| Linear regression | 0.767 | 3.24 | 0.808 | 3.02 |
+| **Random forest** | **0.904** | **2.06** | 0.956 | 1.26 |
+| Gradient boosting | 0.904 | 2.09 | 0.958 | 1.24 |
+
+Random forest was chosen because it had the lowest error on unseen countries, although gradient boosting is almost equal. **On the 37 test countries it reached R² = 0.925 and MAE = 1.89 years.** Its error is therefore larger than the notebook's 1.27 years, but it is a fairer estimate for a country the model has not seen.
+
+The model relies most on adult mortality, income composition of resources and HIV/AIDS. Adult mortality is closely tied to how life expectancy is calculated, so its strong effect is expected and does not show a cause.
+
+Run the training (about one minute) and the automated checks from the project folder:
+
+```bash
+python -m src.model
+python -m pytest
+```
+
 ## Limitations
+
+The first five points apply to the notebook. [Testing on unseen countries](#testing-on-unseen-countries) addresses them in a separate script, except that prediction for future years is still untested.
 
 - Mean imputation and IQR clipping are performed before splitting, introducing a risk of information leakage.
 - Missing target values are imputed and target outliers are clipped; the reported errors therefore concern the processed target, not untouched observations.
 - Random row splitting can place different years of the same country in both training and test sets. Generalization to unseen countries or future years is not established.
 - The hyperparameter search evaluates only one combination.
 - The test set is reused for feature comparison and reduced-model selection, so it is not an independent final validation set.
+- Some source values look unreliable, such as country-average BMI values above 80 and very small population figures. They were not corrected.
 - Observational predictive relationships do not establish causal effects.
 
 ## Conclusion
