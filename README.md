@@ -4,13 +4,17 @@
 
 An applied machine learning project investigating the prediction of country-level life expectancy from demographic, health and economic indicators using Random Forest Regression.
 
-**Best recorded test R²: 0.9586 | Test MAE: 1.2658 years | 2,938 observations**
+**Notebook, random split: R² 0.959, average error 1.27 years | New countries: R² 0.925, average error 1.89 years**
+
+![World map of life expectancy in the interactive app](docs/images/overview.png)
 
 [Open the project notebook](Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [Original version of the notebook](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects/blob/main/Regression%20Random%20Forest%20Tree%20Algorithm%20project.ipynb) | [What changed in this version](README_UPDATES.md)
 
 ## What was done in this version
 
 The notebook was updated so that it runs from start to finish on any computer, using the dataset and library versions included in this repository. A bug in the evaluation function was fixed: it had shown the baseline model's training scores for the tuned model, whose correct training R² is 0.9866 instead of 0.9927. Code that no longer worked with current pandas and scikit-learn versions was replaced, and all warnings were resolved. The full notebook was then run again, and the results and final report were updated. The main conclusion did not change: the baseline model with eight features performs best, with a test R² of 0.9586 and an average error of 1.27 years.
+
+Two parts were then added. A [new model test](#testing-on-unseen-countries) measures how well the model works for countries it has not seen, where the average error is 1.89 years. An [interactive app](#interactive-app) lets anyone explore the data and try the model.
 
 See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
 
@@ -223,6 +227,10 @@ It opens in the browser at http://localhost:8501 and has five pages:
 - **Predict:** the model's estimate for a country, updated as you change the main factors
 - **Model:** model comparison, most important factors, and the largest errors
 - **About:** data, method, limitations and credits
+
+| Predict | Model |
+| --- | --- |
+| ![Predict page with factor sliders and an estimate](docs/images/predict.png) | ![Model page comparing four models](docs/images/model.png) |
 
 The map needs an internet connection to load country shapes.
 
