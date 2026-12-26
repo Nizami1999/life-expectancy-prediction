@@ -1,0 +1,2929 @@
+Country,Year,Status,Life expectancy,Predicted
+Afghanistan,2015,Developing,65.0,62.49
+Afghanistan,2014,Developing,59.9,60.87
+Afghanistan,2013,Developing,59.9,61.13
+Afghanistan,2012,Developing,59.5,60.58
+Afghanistan,2011,Developing,59.2,60.47
+Afghanistan,2010,Developing,58.8,59.81
+Afghanistan,2009,Developing,58.6,59.45
+Afghanistan,2008,Developing,58.1,59.46
+Afghanistan,2007,Developing,57.5,59.6
+Afghanistan,2006,Developing,57.3,59.31
+Afghanistan,2005,Developing,57.3,59.05
+Afghanistan,2004,Developing,57.0,58.93
+Afghanistan,2003,Developing,56.7,58.74
+Afghanistan,2002,Developing,56.2,63.49
+Afghanistan,2001,Developing,55.3,58.32
+Afghanistan,2000,Developing,54.8,58.12
+Albania,2015,Developing,77.8,76.84
+Albania,2014,Developing,77.5,76.25
+Albania,2013,Developing,77.2,76.74
+Albania,2012,Developing,76.9,76.41
+Albania,2011,Developing,76.6,76.58
+Albania,2010,Developing,76.2,76.51
+Albania,2009,Developing,76.1,76.58
+Albania,2008,Developing,75.3,76.02
+Albania,2007,Developing,75.9,75.34
+Albania,2006,Developing,74.2,75.25
+Albania,2005,Developing,73.5,74.36
+Albania,2004,Developing,73.0,74.13
+Albania,2003,Developing,72.8,73.53
+Albania,2002,Developing,73.3,73.3
+Albania,2001,Developing,73.6,73.01
+Albania,2000,Developing,72.6,72.78
+Algeria,2015,Developing,75.6,74.55
+Algeria,2014,Developing,75.4,73.92
+Algeria,2013,Developing,75.3,73.79
+Algeria,2012,Developing,75.1,73.79
+Algeria,2011,Developing,74.9,73.58
+Algeria,2010,Developing,74.7,73.22
+Algeria,2009,Developing,74.4,73.16
+Algeria,2008,Developing,74.1,72.95
+Algeria,2007,Developing,73.8,72.82
+Algeria,2006,Developing,73.4,72.78
+Algeria,2005,Developing,72.9,72.54
+Algeria,2004,Developing,72.3,72.19
+Algeria,2003,Developing,71.7,71.88
+Algeria,2002,Developing,71.6,72.44
+Algeria,2001,Developing,71.4,71.83
+Algeria,2000,Developing,71.3,71.3
+Angola,2015,Developing,52.4,56.02
+Angola,2014,Developing,51.7,56.51
+Angola,2013,Developing,51.1,56.59
+Angola,2012,Developing,56.0,56.37
+Angola,2011,Developing,51.0,55.66
+Angola,2010,Developing,49.6,55.63
+Angola,2009,Developing,49.1,54.47
+Angola,2008,Developing,48.7,54.67
+Angola,2007,Developing,48.2,54.71
+Angola,2006,Developing,47.7,53.07
+Angola,2005,Developing,47.4,53.23
+Angola,2004,Developing,47.1,53.13
+Angola,2003,Developing,46.8,52.99
+Angola,2002,Developing,46.5,52.68
+Angola,2001,Developing,45.7,56.15
+Angola,2000,Developing,45.3,55.04
+Antigua and Barbuda,2015,Developing,76.4,73.96
+Antigua and Barbuda,2014,Developing,76.2,73.76
+Antigua and Barbuda,2013,Developing,76.1,73.71
+Antigua and Barbuda,2012,Developing,75.9,73.72
+Antigua and Barbuda,2011,Developing,75.7,74.01
+Antigua and Barbuda,2010,Developing,75.6,73.98
+Antigua and Barbuda,2009,Developing,75.4,73.84
+Antigua and Barbuda,2008,Developing,75.2,73.9
+Antigua and Barbuda,2007,Developing,75.0,73.82
+Antigua and Barbuda,2006,Developing,74.8,73.69
+Antigua and Barbuda,2005,Developing,74.6,70.42
+Antigua and Barbuda,2004,Developing,74.4,69.69
+Antigua and Barbuda,2003,Developing,74.2,69.88
+Antigua and Barbuda,2002,Developing,74.0,70.23
+Antigua and Barbuda,2001,Developing,73.8,70.1
+Antigua and Barbuda,2000,Developing,73.6,70.1
+Argentina,2015,Developing,76.3,78.87
+Argentina,2014,Developing,76.2,78.82
+Argentina,2013,Developing,76.0,78.92
+Argentina,2012,Developing,75.9,79.18
+Argentina,2011,Developing,75.7,78.66
+Argentina,2010,Developing,75.5,78.2
+Argentina,2009,Developing,75.6,77.82
+Argentina,2008,Developing,75.4,77.43
+Argentina,2007,Developing,74.8,77.03
+Argentina,2006,Developing,75.2,77.13
+Argentina,2005,Developing,74.9,77.12
+Argentina,2004,Developing,74.7,77.74
+Argentina,2003,Developing,74.1,76.81
+Argentina,2002,Developing,74.1,76.75
+Argentina,2001,Developing,74.0,74.96
+Argentina,2000,Developing,74.1,75.03
+Armenia,2015,Developing,74.8,74.73
+Armenia,2014,Developing,74.6,73.97
+Armenia,2013,Developing,74.4,74.34
+Armenia,2012,Developing,74.4,74.51
+Armenia,2011,Developing,73.9,74.34
+Armenia,2010,Developing,73.5,74.19
+Armenia,2009,Developing,73.3,74.02
+Armenia,2008,Developing,73.2,73.88
+Armenia,2007,Developing,73.5,73.55
+Armenia,2006,Developing,72.9,73.16
+Armenia,2005,Developing,73.0,73.15
+Armenia,2004,Developing,73.0,73.32
+Armenia,2003,Developing,72.7,73.22
+Armenia,2002,Developing,72.6,72.94
+Armenia,2001,Developing,72.6,72.88
+Armenia,2000,Developing,72.0,72.53
+Australia,2015,Developed,82.8,82.64
+Australia,2014,Developed,82.7,82.3
+Australia,2013,Developed,82.5,82.23
+Australia,2012,Developed,82.3,82.48
+Australia,2011,Developed,82.0,82.44
+Australia,2010,Developed,81.9,82.26
+Australia,2009,Developed,81.7,82.27
+Australia,2008,Developed,81.3,82.3
+Australia,2007,Developed,81.3,81.71
+Australia,2006,Developed,81.2,82.29
+Australia,2005,Developed,81.0,81.87
+Australia,2004,Developed,86.0,81.8
+Australia,2003,Developed,83.0,82.01
+Australia,2002,Developed,79.9,83.03
+Australia,2001,Developed,79.9,82.37
+Australia,2000,Developed,79.5,80.89
+Austria,2015,Developed,81.5,82.15
+Austria,2014,Developed,81.4,81.69
+Austria,2013,Developed,81.1,82.06
+Austria,2012,Developed,88.0,80.93
+Austria,2011,Developed,88.0,80.79
+Austria,2010,Developed,84.0,79.93
+Austria,2009,Developed,82.0,79.85
+Austria,2008,Developed,84.0,79.69
+Austria,2007,Developed,81.0,79.28
+Austria,2006,Developed,79.8,78.55
+Austria,2005,Developed,79.4,78.39
+Austria,2004,Developed,79.3,78.24
+Austria,2003,Developed,78.8,77.31
+Austria,2002,Developed,78.7,77.98
+Austria,2001,Developed,78.6,78.08
+Austria,2000,Developed,78.1,77.85
+Azerbaijan,2015,Developing,72.7,73.98
+Azerbaijan,2014,Developing,72.5,73.24
+Azerbaijan,2013,Developing,72.2,73.15
+Azerbaijan,2012,Developing,71.9,73.11
+Azerbaijan,2011,Developing,71.6,73.31
+Azerbaijan,2010,Developing,71.1,73.26
+Azerbaijan,2009,Developing,78.0,73.12
+Azerbaijan,2008,Developing,73.0,72.97
+Azerbaijan,2007,Developing,73.0,73.04
+Azerbaijan,2006,Developing,69.2,72.44
+Azerbaijan,2005,Developing,68.4,71.28
+Azerbaijan,2004,Developing,68.4,72.13
+Azerbaijan,2003,Developing,67.8,71.78
+Azerbaijan,2002,Developing,67.8,71.58
+Azerbaijan,2001,Developing,67.5,71.69
+Azerbaijan,2000,Developing,66.6,71.02
+Bahamas,2015,Developing,76.1,74.17
+Bahamas,2014,Developing,75.4,74.4
+Bahamas,2013,Developing,74.8,73.65
+Bahamas,2012,Developing,74.9,73.42
+Bahamas,2011,Developing,75.0,73.6
+Bahamas,2010,Developing,75.0,73.55
+Bahamas,2009,Developing,74.6,73.72
+Bahamas,2008,Developing,74.5,73.52
+Bahamas,2007,Developing,74.4,73.33
+Bahamas,2006,Developing,74.2,73.36
+Bahamas,2005,Developing,74.1,73.39
+Bahamas,2004,Developing,73.8,73.68
+Bahamas,2003,Developing,73.2,72.66
+Bahamas,2002,Developing,73.1,73.71
+Bahamas,2001,Developing,72.9,72.11
+Bahamas,2000,Developing,72.6,71.23
+Bahrain,2015,Developing,76.9,76.15
+Bahrain,2014,Developing,76.8,75.58
+Bahrain,2013,Developing,76.7,75.11
+Bahrain,2012,Developing,76.5,75.8
+Bahrain,2011,Developing,76.1,75.39
+Bahrain,2010,Developing,76.1,75.34
+Bahrain,2009,Developing,76.0,75.82
+Bahrain,2008,Developing,75.8,75.93
+Bahrain,2007,Developing,75.6,75.73
+Bahrain,2006,Developing,75.5,75.31
+Bahrain,2005,Developing,75.3,75.45
+Bahrain,2004,Developing,75.2,75.15
+Bahrain,2003,Developing,75.0,74.87
+Bahrain,2002,Developing,74.9,74.51
+Bahrain,2001,Developing,74.7,73.99
+Bahrain,2000,Developing,74.5,74.55
+Bangladesh,2015,Developing,71.8,70.36
+Bangladesh,2014,Developing,71.4,68.88
+Bangladesh,2013,Developing,71.0,68.26
+Bangladesh,2012,Developing,77.0,67.48
+Bangladesh,2011,Developing,73.0,66.4
+Bangladesh,2010,Developing,69.9,66.29
+Bangladesh,2009,Developing,69.5,66.04
+Bangladesh,2008,Developing,69.1,65.91
+Bangladesh,2007,Developing,68.6,65.93
+Bangladesh,2006,Developing,68.2,65.69
+Bangladesh,2005,Developing,67.8,65.45
+Bangladesh,2004,Developing,67.3,65.35
+Bangladesh,2003,Developing,66.8,64.98
+Bangladesh,2002,Developing,66.3,64.39
+Bangladesh,2001,Developing,65.8,64.35
+Bangladesh,2000,Developing,65.3,64.2
+Barbados,2015,Developing,75.5,75.85
+Barbados,2014,Developing,75.4,74.77
+Barbados,2013,Developing,75.2,74.92
+Barbados,2012,Developing,75.1,75.1
+Barbados,2011,Developing,74.9,74.6
+Barbados,2010,Developing,74.7,74.45
+Barbados,2009,Developing,74.6,74.38
+Barbados,2008,Developing,74.4,75.0
+Barbados,2007,Developing,74.2,75.2
+Barbados,2006,Developing,74.1,75.05
+Barbados,2005,Developing,73.9,74.93
+Barbados,2004,Developing,73.8,74.43
+Barbados,2003,Developing,73.7,74.12
+Barbados,2002,Developing,73.5,71.91
+Barbados,2001,Developing,73.4,72.64
+Barbados,2000,Developing,73.3,71.46
+Belarus,2015,Developing,72.3,73.73
+Belarus,2014,Developing,72.0,73.6
+Belarus,2013,Developing,71.7,75.81
+Belarus,2012,Developing,71.9,73.08
+Belarus,2011,Developing,72.0,71.78
+Belarus,2010,Developing,73.0,72.77
+Belarus,2009,Developing,70.0,72.4
+Belarus,2008,Developing,70.0,71.82
+Belarus,2007,Developing,69.8,71.0
+Belarus,2006,Developing,68.9,69.22
+Belarus,2005,Developing,68.1,69.03
+Belarus,2004,Developing,68.2,68.92
+Belarus,2003,Developing,67.7,68.03
+Belarus,2002,Developing,67.2,68.45
+Belarus,2001,Developing,67.7,68.25
+Belarus,2000,Developing,68.0,68.23
+Belgium,2015,Developed,81.1,82.67
+Belgium,2014,Developed,89.0,82.87
+Belgium,2013,Developed,87.0,82.38
+Belgium,2012,Developed,83.0,82.43
+Belgium,2011,Developed,83.0,81.47
+Belgium,2010,Developed,80.0,81.64
+Belgium,2009,Developed,79.8,81.28
+Belgium,2008,Developed,79.5,81.74
+Belgium,2007,Developed,79.5,80.65
+Belgium,2006,Developed,79.4,80.36
+Belgium,2005,Developed,78.9,79.88
+Belgium,2004,Developed,78.8,80.78
+Belgium,2003,Developed,78.3,80.11
+Belgium,2002,Developed,78.0,80.05
+Belgium,2001,Developed,78.0,80.95
+Belgium,2000,Developed,77.6,80.02
+Belize,2015,Developing,71.0,72.68
+Belize,2014,Developing,70.0,72.63
+Belize,2013,Developing,69.8,73.67
+Belize,2012,Developing,69.4,71.97
+Belize,2011,Developing,69.4,71.83
+Belize,2010,Developing,69.5,72.37
+Belize,2009,Developing,69.5,72.11
+Belize,2008,Developing,69.6,72.46
+Belize,2007,Developing,69.6,72.26
+Belize,2006,Developing,69.4,72.12
+Belize,2005,Developing,69.0,71.55
+Belize,2004,Developing,68.7,70.65
+Belize,2003,Developing,68.4,71.25
+Belize,2002,Developing,68.5,70.46
+Belize,2001,Developing,68.2,72.49
+Belize,2000,Developing,68.3,70.53
+Benin,2015,Developing,60.0,62.12
+Benin,2014,Developing,59.7,62.1
+Benin,2013,Developing,59.5,62.18
+Benin,2012,Developing,59.3,61.82
+Benin,2011,Developing,59.1,61.75
+Benin,2010,Developing,58.7,61.68
+Benin,2009,Developing,58.4,61.53
+Benin,2008,Developing,57.6,59.07
+Benin,2007,Developing,57.1,58.88
+Benin,2006,Developing,56.8,58.85
+Benin,2005,Developing,56.5,58.45
+Benin,2004,Developing,56.1,58.42
+Benin,2003,Developing,55.8,58.18
+Benin,2002,Developing,55.6,58.14
+Benin,2001,Developing,55.5,57.55
+Benin,2000,Developing,55.4,57.18
+Bhutan,2015,Developing,69.8,69.24
+Bhutan,2014,Developing,69.4,68.62
+Bhutan,2013,Developing,69.1,68.3
+Bhutan,2012,Developing,68.7,67.87
+Bhutan,2011,Developing,68.3,67.24
+Bhutan,2010,Developing,67.9,66.74
+Bhutan,2009,Developing,67.4,65.46
+Bhutan,2008,Developing,67.0,65.08
+Bhutan,2007,Developing,66.5,64.99
+Bhutan,2006,Developing,65.8,64.42
+Bhutan,2005,Developing,65.0,64.14
+Bhutan,2004,Developing,64.2,62.67
+Bhutan,2003,Developing,63.3,62.83
+Bhutan,2002,Developing,62.5,61.59
+Bhutan,2001,Developing,61.7,67.2
+Bhutan,2000,Developing,62.0,61.68
+Bolivia (Plurinational State of),2015,Developing,77.0,72.43
+Bolivia (Plurinational State of),2014,Developing,74.0,72.09
+Bolivia (Plurinational State of),2013,Developing,71.0,71.94
+Bolivia (Plurinational State of),2012,Developing,69.8,71.69
+Bolivia (Plurinational State of),2011,Developing,69.3,71.63
+Bolivia (Plurinational State of),2010,Developing,68.7,74.09
+Bolivia (Plurinational State of),2009,Developing,68.0,73.44
+Bolivia (Plurinational State of),2008,Developing,67.4,70.13
+Bolivia (Plurinational State of),2007,Developing,66.8,69.94
+Bolivia (Plurinational State of),2006,Developing,66.2,69.78
+Bolivia (Plurinational State of),2005,Developing,65.7,69.69
+Bolivia (Plurinational State of),2004,Developing,65.1,69.51
+Bolivia (Plurinational State of),2003,Developing,64.5,72.45
+Bolivia (Plurinational State of),2002,Developing,63.9,68.76
+Bolivia (Plurinational State of),2001,Developing,63.3,68.42
+Bolivia (Plurinational State of),2000,Developing,62.6,67.91
+Bosnia and Herzegovina,2015,Developing,77.4,75.09
+Bosnia and Herzegovina,2014,Developing,77.2,75.27
+Bosnia and Herzegovina,2013,Developing,77.0,74.96
+Bosnia and Herzegovina,2012,Developing,76.8,75.05
+Bosnia and Herzegovina,2011,Developing,76.9,75.04
+Bosnia and Herzegovina,2010,Developing,76.4,74.84
+Bosnia and Herzegovina,2009,Developing,76.1,74.9
+Bosnia and Herzegovina,2008,Developing,76.0,74.61
+Bosnia and Herzegovina,2007,Developing,75.4,73.67
+Bosnia and Herzegovina,2006,Developing,75.7,74.05
+Bosnia and Herzegovina,2005,Developing,75.0,72.68
+Bosnia and Herzegovina,2004,Developing,75.5,73.0
+Bosnia and Herzegovina,2003,Developing,75.2,72.87
+Bosnia and Herzegovina,2002,Developing,75.4,71.85
+Bosnia and Herzegovina,2001,Developing,74.9,73.32
+Bosnia and Herzegovina,2000,Developing,74.6,71.77
+Botswana,2015,Developing,65.7,66.29
+Botswana,2014,Developing,65.1,66.41
+Botswana,2013,Developing,64.2,65.04
+Botswana,2012,Developing,63.4,65.34
+Botswana,2011,Developing,62.2,62.92
+Botswana,2010,Developing,61.1,61.22
+Botswana,2009,Developing,59.2,60.11
+Botswana,2008,Developing,57.5,59.68
+Botswana,2007,Developing,56.9,59.51
+Botswana,2006,Developing,54.8,58.25
+Botswana,2005,Developing,51.7,57.44
+Botswana,2004,Developing,48.1,56.32
+Botswana,2003,Developing,46.4,55.22
+Botswana,2002,Developing,46.0,52.74
+Botswana,2001,Developing,46.7,52.54
+Botswana,2000,Developing,47.8,52.05
+Brazil,2015,Developing,75.0,74.67
+Brazil,2014,Developing,74.8,73.96
+Brazil,2013,Developing,74.7,74.5
+Brazil,2012,Developing,74.5,74.43
+Brazil,2011,Developing,74.1,74.52
+Brazil,2010,Developing,73.8,74.35
+Brazil,2009,Developing,73.6,74.17
+Brazil,2008,Developing,73.4,74.1
+Brazil,2007,Developing,73.3,74.03
+Brazil,2006,Developing,73.0,73.66
+Brazil,2005,Developing,72.7,73.1
+Brazil,2004,Developing,72.0,74.52
+Brazil,2003,Developing,71.8,72.59
+Brazil,2002,Developing,71.4,72.07
+Brazil,2001,Developing,71.0,71.3
+Brazil,2000,Developing,75.0,70.62
+Brunei Darussalam,2015,Developing,77.7,78.93
+Brunei Darussalam,2014,Developing,77.6,78.63
+Brunei Darussalam,2013,Developing,77.1,77.85
+Brunei Darussalam,2012,Developing,78.3,78.45
+Brunei Darussalam,2011,Developing,77.4,78.33
+Brunei Darussalam,2010,Developing,76.9,78.39
+Brunei Darussalam,2009,Developing,76.8,77.6
+Brunei Darussalam,2008,Developing,77.2,77.62
+Brunei Darussalam,2007,Developing,76.0,78.41
+Brunei Darussalam,2006,Developing,76.3,77.18
+Brunei Darussalam,2005,Developing,76.2,76.59
+Brunei Darussalam,2004,Developing,76.4,76.5
+Brunei Darussalam,2003,Developing,76.0,76.31
+Brunei Darussalam,2002,Developing,74.8,76.23
+Brunei Darussalam,2001,Developing,74.7,76.51
+Brunei Darussalam,2000,Developing,74.4,76.39
+Bulgaria,2015,Developed,74.5,75.09
+Bulgaria,2014,Developed,74.3,74.99
+Bulgaria,2013,Developed,74.1,76.31
+Bulgaria,2012,Developed,73.9,74.83
+Bulgaria,2011,Developed,73.7,74.6
+Bulgaria,2010,Developed,73.4,74.7
+Bulgaria,2009,Developed,73.2,74.11
+Bulgaria,2008,Developed,72.9,73.94
+Bulgaria,2007,Developed,72.6,73.67
+Bulgaria,2006,Developed,72.2,73.74
+Bulgaria,2005,Developed,72.1,73.94
+Bulgaria,2004,Developed,72.2,73.65
+Bulgaria,2003,Developed,72.0,73.68
+Bulgaria,2002,Developed,71.8,73.58
+Bulgaria,2001,Developed,71.6,73.73
+Bulgaria,2000,Developed,71.1,73.5
+Burkina Faso,2015,Developing,59.9,64.4
+Burkina Faso,2014,Developing,59.3,61.05
+Burkina Faso,2013,Developing,59.0,63.7
+Burkina Faso,2012,Developing,58.6,59.51
+Burkina Faso,2011,Developing,58.1,59.48
+Burkina Faso,2010,Developing,57.5,57.77
+Burkina Faso,2009,Developing,56.9,57.86
+Burkina Faso,2008,Developing,56.1,56.8
+Burkina Faso,2007,Developing,55.3,56.14
+Burkina Faso,2006,Developing,54.3,53.27
+Burkina Faso,2005,Developing,53.3,55.27
+Burkina Faso,2004,Developing,52.4,55.08
+Burkina Faso,2003,Developing,51.6,54.5
+Burkina Faso,2002,Developing,51.0,53.86
+Burkina Faso,2001,Developing,56.0,53.51
+Burkina Faso,2000,Developing,51.0,53.25
+Burundi,2015,Developing,59.6,60.78
+Burundi,2014,Developing,59.1,60.85
+Burundi,2013,Developing,58.6,61.19
+Burundi,2012,Developing,58.0,59.59
+Burundi,2011,Developing,57.4,58.08
+Burundi,2010,Developing,56.8,56.15
+Burundi,2009,Developing,56.2,55.9
+Burundi,2008,Developing,55.3,54.88
+Burundi,2007,Developing,54.8,55.65
+Burundi,2006,Developing,54.1,54.6
+Burundi,2005,Developing,53.4,54.9
+Burundi,2004,Developing,52.6,53.91
+Burundi,2003,Developing,51.9,52.98
+Burundi,2002,Developing,51.5,52.77
+Burundi,2001,Developing,51.3,52.52
+Burundi,2000,Developing,58.0,51.96
+Côte d'Ivoire,2015,Developing,53.3,57.33
+Côte d'Ivoire,2014,Developing,52.8,62.05
+Côte d'Ivoire,2013,Developing,52.3,56.18
+Côte d'Ivoire,2012,Developing,52.0,57.33
+Côte d'Ivoire,2011,Developing,51.7,55.93
+Côte d'Ivoire,2010,Developing,51.5,57.31
+Côte d'Ivoire,2009,Developing,51.0,57.05
+Côte d'Ivoire,2008,Developing,54.0,56.21
+Côte d'Ivoire,2007,Developing,49.9,56.01
+Côte d'Ivoire,2006,Developing,49.4,55.8
+Côte d'Ivoire,2005,Developing,48.7,55.47
+Côte d'Ivoire,2004,Developing,48.2,55.01
+Côte d'Ivoire,2003,Developing,48.0,54.53
+Côte d'Ivoire,2002,Developing,47.7,54.36
+Côte d'Ivoire,2001,Developing,47.8,54.65
+Côte d'Ivoire,2000,Developing,47.9,54.3
+Cabo Verde,2015,Developing,73.3,72.12
+Cabo Verde,2014,Developing,73.0,71.05
+Cabo Verde,2013,Developing,72.8,70.41
+Cabo Verde,2012,Developing,72.7,70.86
+Cabo Verde,2011,Developing,72.6,69.76
+Cabo Verde,2010,Developing,72.5,71.67
+Cabo Verde,2009,Developing,72.4,71.55
+Cabo Verde,2008,Developing,72.4,71.63
+Cabo Verde,2007,Developing,72.3,71.12
+Cabo Verde,2006,Developing,72.1,71.07
+Cabo Verde,2005,Developing,71.8,69.96
+Cabo Verde,2004,Developing,71.4,68.96
+Cabo Verde,2003,Developing,71.1,69.29
+Cabo Verde,2002,Developing,77.0,69.88
+Cabo Verde,2001,Developing,73.0,68.94
+Cabo Verde,2000,Developing,69.9,66.89
+Cambodia,2015,Developing,68.7,69.65
+Cambodia,2014,Developing,68.3,66.91
+Cambodia,2013,Developing,67.8,66.23
+Cambodia,2012,Developing,67.4,66.21
+Cambodia,2011,Developing,67.0,68.09
+Cambodia,2010,Developing,66.6,66.63
+Cambodia,2009,Developing,66.1,67.33
+Cambodia,2008,Developing,65.6,65.78
+Cambodia,2007,Developing,65.0,63.39
+Cambodia,2006,Developing,64.1,61.49
+Cambodia,2005,Developing,62.9,60.96
+Cambodia,2004,Developing,61.5,59.01
+Cambodia,2003,Developing,63.0,57.31
+Cambodia,2002,Developing,59.3,56.23
+Cambodia,2001,Developing,58.5,55.66
+Cambodia,2000,Developing,57.7,55.52
+Cameroon,2015,Developing,57.3,58.33
+Cameroon,2014,Developing,56.7,57.78
+Cameroon,2013,Developing,56.4,57.8
+Cameroon,2012,Developing,55.9,57.05
+Cameroon,2011,Developing,55.6,55.89
+Cameroon,2010,Developing,55.3,58.92
+Cameroon,2009,Developing,54.8,55.12
+Cameroon,2008,Developing,54.2,55.0
+Cameroon,2007,Developing,53.6,53.49
+Cameroon,2006,Developing,53.3,53.49
+Cameroon,2005,Developing,52.8,55.88
+Cameroon,2004,Developing,52.1,52.59
+Cameroon,2003,Developing,51.8,52.93
+Cameroon,2002,Developing,51.6,54.09
+Cameroon,2001,Developing,51.5,52.84
+Cameroon,2000,Developing,51.4,51.66
+Canada,2015,Developing,82.2,82.28
+Canada,2014,Developing,82.0,82.7
+Canada,2013,Developing,81.8,82.64
+Canada,2012,Developing,81.6,83.46
+Canada,2011,Developing,81.5,82.47
+Canada,2010,Developing,81.2,82.38
+Canada,2009,Developing,81.0,82.79
+Canada,2008,Developing,87.0,82.76
+Canada,2007,Developing,85.0,82.88
+Canada,2006,Developing,85.0,82.96
+Canada,2005,Developing,81.0,82.88
+Canada,2004,Developing,80.0,81.6
+Canada,2003,Developing,79.7,81.32
+Canada,2002,Developing,79.5,80.83
+Canada,2001,Developing,79.4,81.01
+Canada,2000,Developing,79.1,79.96
+Central African Republic,2015,Developing,52.5,54.07
+Central African Republic,2014,Developing,58.0,53.07
+Central African Republic,2013,Developing,49.9,52.35
+Central African Republic,2012,Developing,53.0,52.78
+Central African Republic,2011,Developing,49.8,52.47
+Central African Republic,2010,Developing,49.2,52.61
+Central African Republic,2009,Developing,48.6,52.77
+Central African Republic,2008,Developing,47.6,52.0
+Central African Republic,2007,Developing,46.8,51.28
+Central African Republic,2006,Developing,46.3,52.47
+Central African Republic,2005,Developing,45.9,50.79
+Central African Republic,2004,Developing,45.7,50.75
+Central African Republic,2003,Developing,45.7,52.69
+Central African Republic,2002,Developing,45.6,52.37
+Central African Republic,2001,Developing,45.6,52.44
+Central African Republic,2000,Developing,46.0,52.38
+Chad,2015,Developing,53.1,54.57
+Chad,2014,Developing,52.6,54.91
+Chad,2013,Developing,52.2,54.86
+Chad,2012,Developing,51.8,55.27
+Chad,2011,Developing,51.6,54.53
+Chad,2010,Developing,51.2,54.91
+Chad,2009,Developing,57.0,54.81
+Chad,2008,Developing,49.6,52.13
+Chad,2007,Developing,49.4,51.38
+Chad,2006,Developing,48.5,51.7
+Chad,2005,Developing,48.6,51.47
+Chad,2004,Developing,48.5,50.95
+Chad,2003,Developing,48.4,51.24
+Chad,2002,Developing,48.1,51.65
+Chad,2001,Developing,48.0,52.46
+Chad,2000,Developing,47.6,51.67
+Chile,2015,Developing,85.0,80.88
+Chile,2014,Developing,83.0,80.52
+Chile,2013,Developing,81.0,79.89
+Chile,2012,Developing,79.9,79.57
+Chile,2011,Developing,79.8,79.97
+Chile,2010,Developing,79.1,79.04
+Chile,2009,Developing,79.3,79.7
+Chile,2008,Developing,79.6,79.56
+Chile,2007,Developing,78.9,78.84
+Chile,2006,Developing,78.9,79.25
+Chile,2005,Developing,78.4,78.58
+Chile,2004,Developing,78.0,78.46
+Chile,2003,Developing,77.9,78.61
+Chile,2002,Developing,77.8,78.49
+Chile,2001,Developing,77.3,78.58
+Chile,2000,Developing,77.3,76.46
+China,2015,Developing,76.1,72.13
+China,2014,Developing,75.8,71.79
+China,2013,Developing,75.6,70.81
+China,2012,Developing,75.4,70.4
+China,2011,Developing,75.2,71.01
+China,2010,Developing,75.0,70.62
+China,2009,Developing,74.9,70.91
+China,2008,Developing,74.5,70.83
+China,2007,Developing,74.4,70.64
+China,2006,Developing,74.2,70.37
+China,2005,Developing,73.9,70.23
+China,2004,Developing,73.5,68.56
+China,2003,Developing,73.1,69.01
+China,2002,Developing,72.7,68.75
+China,2001,Developing,72.2,68.38
+China,2000,Developing,71.7,69.01
+Colombia,2015,Developing,74.8,74.56
+Colombia,2014,Developing,74.6,74.58
+Colombia,2013,Developing,74.4,74.57
+Colombia,2012,Developing,74.3,74.57
+Colombia,2011,Developing,74.2,74.37
+Colombia,2010,Developing,73.6,75.64
+Colombia,2009,Developing,73.6,75.77
+Colombia,2008,Developing,73.5,73.76
+Colombia,2007,Developing,73.5,73.41
+Colombia,2006,Developing,73.1,73.33
+Colombia,2005,Developing,73.1,72.88
+Colombia,2004,Developing,72.8,72.91
+Colombia,2003,Developing,72.4,73.49
+Colombia,2002,Developing,71.8,71.93
+Colombia,2001,Developing,71.5,71.55
+Colombia,2000,Developing,71.4,71.73
+Comoros,2015,Developing,63.5,64.9
+Comoros,2014,Developing,63.2,65.98
+Comoros,2013,Developing,62.9,64.71
+Comoros,2012,Developing,62.5,64.33
+Comoros,2011,Developing,62.2,64.88
+Comoros,2010,Developing,61.8,64.67
+Comoros,2009,Developing,61.3,64.21
+Comoros,2008,Developing,61.0,64.13
+Comoros,2007,Developing,66.0,64.11
+Comoros,2006,Developing,63.0,63.66
+Comoros,2005,Developing,60.0,63.37
+Comoros,2004,Developing,59.8,62.45
+Comoros,2003,Developing,59.6,62.14
+Comoros,2002,Developing,59.5,63.06
+Comoros,2001,Developing,59.5,62.16
+Comoros,2000,Developing,59.5,62.21
+Congo,2015,Developing,64.7,61.53
+Congo,2014,Developing,64.2,60.58
+Congo,2013,Developing,63.9,60.93
+Congo,2012,Developing,63.7,59.91
+Congo,2011,Developing,62.9,59.4
+Congo,2010,Developing,62.0,59.07
+Congo,2009,Developing,68.0,58.97
+Congo,2008,Developing,59.4,57.33
+Congo,2007,Developing,58.2,56.43
+Congo,2006,Developing,56.9,55.68
+Congo,2005,Developing,55.3,54.96
+Congo,2004,Developing,54.1,54.73
+Congo,2003,Developing,53.2,54.33
+Congo,2002,Developing,52.6,54.32
+Congo,2001,Developing,52.7,54.37
+Congo,2000,Developing,52.9,54.36
+Costa Rica,2015,Developing,79.6,75.93
+Costa Rica,2014,Developing,79.5,75.88
+Costa Rica,2013,Developing,79.4,75.74
+Costa Rica,2012,Developing,79.2,75.72
+Costa Rica,2011,Developing,79.0,75.69
+Costa Rica,2010,Developing,78.1,75.66
+Costa Rica,2009,Developing,79.2,76.0
+Costa Rica,2008,Developing,78.9,75.77
+Costa Rica,2007,Developing,78.9,75.86
+Costa Rica,2006,Developing,78.0,74.96
+Costa Rica,2005,Developing,78.6,75.25
+Costa Rica,2004,Developing,77.7,74.82
+Costa Rica,2003,Developing,78.0,74.79
+Costa Rica,2002,Developing,78.3,74.46
+Costa Rica,2001,Developing,77.5,74.08
+Costa Rica,2000,Developing,77.6,74.39
+Croatia,2015,Developed,78.0,77.77
+Croatia,2014,Developed,77.8,77.43
+Croatia,2013,Developed,77.7,77.42
+Croatia,2012,Developed,77.1,76.7
+Croatia,2011,Developed,77.0,76.49
+Croatia,2010,Developed,76.6,76.2
+Croatia,2009,Developed,76.3,76.62
+Croatia,2008,Developed,76.0,76.39
+Croatia,2007,Developed,75.8,76.52
+Croatia,2006,Developed,75.9,76.42
+Croatia,2005,Developed,75.2,76.22
+Croatia,2004,Developed,75.4,76.24
+Croatia,2003,Developed,74.7,75.86
+Croatia,2002,Developed,74.8,75.27
+Croatia,2001,Developed,74.9,75.29
+Croatia,2000,Developed,74.7,74.94
+Cuba,2015,Developing,79.1,74.64
+Cuba,2014,Developing,79.0,74.8
+Cuba,2013,Developing,78.7,74.61
+Cuba,2012,Developing,78.7,74.59
+Cuba,2011,Developing,78.8,74.13
+Cuba,2010,Developing,78.0,74.16
+Cuba,2009,Developing,78.1,74.6
+Cuba,2008,Developing,77.9,73.87
+Cuba,2007,Developing,78.1,73.79
+Cuba,2006,Developing,78.0,74.67
+Cuba,2005,Developing,77.2,74.59
+Cuba,2004,Developing,77.3,73.91
+Cuba,2003,Developing,77.4,73.31
+Cuba,2002,Developing,77.7,73.36
+Cuba,2001,Developing,76.7,73.44
+Cuba,2000,Developing,76.9,73.37
+Cyprus,2015,Developed,85.0,80.82
+Cyprus,2014,Developed,83.0,80.75
+Cyprus,2013,Developed,81.0,80.63
+Cyprus,2012,Developed,80.0,80.64
+Cyprus,2011,Developed,79.7,80.74
+Cyprus,2010,Developed,79.5,80.86
+Cyprus,2009,Developed,79.3,79.68
+Cyprus,2008,Developed,79.1,80.45
+Cyprus,2007,Developed,78.9,80.01
+Cyprus,2006,Developed,78.8,79.9
+Cyprus,2005,Developed,78.7,79.83
+Cyprus,2004,Developed,78.6,79.43
+Cyprus,2003,Developed,78.5,79.42
+Cyprus,2002,Developed,78.4,79.06
+Cyprus,2001,Developed,78.2,79.14
+Cyprus,2000,Developed,78.1,78.57
+Czechia,2015,Developed,78.8,77.34
+Czechia,2014,Developed,78.6,77.26
+Czechia,2013,Developed,78.2,76.9
+Czechia,2012,Developed,78.0,77.12
+Czechia,2011,Developed,77.8,76.99
+Czechia,2010,Developed,77.5,76.62
+Czechia,2009,Developed,77.1,76.39
+Czechia,2008,Developed,77.0,76.14
+Czechia,2007,Developed,76.8,74.28
+Czechia,2006,Developed,76.5,74.33
+Czechia,2005,Developed,75.9,74.65
+Czechia,2004,Developed,75.8,74.46
+Czechia,2003,Developed,75.2,74.26
+Czechia,2002,Developed,75.3,73.88
+Czechia,2001,Developed,75.1,73.73
+Czechia,2000,Developed,74.7,73.75
+Democratic People's Republic of Korea,2015,Developing,76.0,73.76
+Democratic People's Republic of Korea,2014,Developing,73.0,73.39
+Democratic People's Republic of Korea,2013,Developing,71.0,73.74
+Democratic People's Republic of Korea,2012,Developing,69.8,73.7
+Democratic People's Republic of Korea,2011,Developing,69.4,73.65
+Democratic People's Republic of Korea,2010,Developing,69.0,73.5
+Democratic People's Republic of Korea,2009,Developing,68.7,73.21
+Democratic People's Republic of Korea,2008,Developing,68.6,72.91
+Democratic People's Republic of Korea,2007,Developing,68.5,72.96
+Democratic People's Republic of Korea,2006,Developing,68.5,72.88
+Democratic People's Republic of Korea,2005,Developing,68.5,72.61
+Democratic People's Republic of Korea,2004,Developing,68.4,72.82
+Democratic People's Republic of Korea,2003,Developing,68.1,72.64
+Democratic People's Republic of Korea,2002,Developing,67.6,72.67
+Democratic People's Republic of Korea,2001,Developing,66.6,72.32
+Democratic People's Republic of Korea,2000,Developing,65.4,69.78
+Democratic Republic of the Congo,2015,Developing,59.8,58.84
+Democratic Republic of the Congo,2014,Developing,59.3,57.51
+Democratic Republic of the Congo,2013,Developing,58.8,56.57
+Democratic Republic of the Congo,2012,Developing,58.3,57.06
+Democratic Republic of the Congo,2011,Developing,57.9,58.25
+Democratic Republic of the Congo,2010,Developing,57.4,57.75
+Democratic Republic of the Congo,2009,Developing,56.7,58.07
+Democratic Republic of the Congo,2008,Developing,56.3,57.43
+Democratic Republic of the Congo,2007,Developing,55.7,56.57
+Democratic Republic of the Congo,2006,Developing,55.0,57.26
+Democratic Republic of the Congo,2005,Developing,54.3,54.26
+Democratic Republic of the Congo,2004,Developing,53.5,53.66
+Democratic Republic of the Congo,2003,Developing,52.8,51.68
+Democratic Republic of the Congo,2002,Developing,52.1,51.39
+Democratic Republic of the Congo,2001,Developing,51.8,57.4
+Democratic Republic of the Congo,2000,Developing,51.3,51.35
+Denmark,2015,Developed,86.0,82.38
+Denmark,2014,Developed,84.0,82.72
+Denmark,2013,Developed,81.0,83.01
+Denmark,2012,Developed,80.0,83.16
+Denmark,2011,Developed,79.7,81.57
+Denmark,2010,Developed,79.2,80.33
+Denmark,2009,Developed,78.9,80.74
+Denmark,2008,Developed,78.8,80.9
+Denmark,2007,Developed,78.4,80.85
+Denmark,2006,Developed,78.1,80.17
+Denmark,2005,Developed,78.1,81.0
+Denmark,2004,Developed,77.7,80.15
+Denmark,2003,Developed,77.3,81.27
+Denmark,2002,Developed,77.0,80.73
+Denmark,2001,Developed,77.0,79.73
+Denmark,2000,Developed,76.9,79.83
+Djibouti,2015,Developing,63.5,62.19
+Djibouti,2014,Developing,63.0,61.64
+Djibouti,2013,Developing,62.7,61.96
+Djibouti,2012,Developing,62.2,61.93
+Djibouti,2011,Developing,61.8,60.92
+Djibouti,2010,Developing,61.3,60.56
+Djibouti,2009,Developing,69.0,60.08
+Djibouti,2008,Developing,62.0,59.79
+Djibouti,2007,Developing,59.8,59.06
+Djibouti,2006,Developing,59.1,55.9
+Djibouti,2005,Developing,58.6,56.82
+Djibouti,2004,Developing,58.1,57.66
+Djibouti,2003,Developing,58.0,57.42
+Djibouti,2002,Developing,57.9,57.3
+Djibouti,2001,Developing,57.7,57.14
+Djibouti,2000,Developing,57.4,57.02
+Dominican Republic,2015,Developing,73.9,72.88
+Dominican Republic,2014,Developing,73.6,72.47
+Dominican Republic,2013,Developing,73.4,72.5
+Dominican Republic,2012,Developing,72.1,72.14
+Dominican Republic,2011,Developing,73.1,69.55
+Dominican Republic,2010,Developing,72.7,69.14
+Dominican Republic,2009,Developing,73.6,68.71
+Dominican Republic,2008,Developing,73.3,68.16
+Dominican Republic,2007,Developing,72.9,66.17
+Dominican Republic,2006,Developing,72.3,67.59
+Dominican Republic,2005,Developing,69.7,65.95
+Dominican Republic,2004,Developing,69.3,64.73
+Dominican Republic,2003,Developing,73.0,64.71
+Dominican Republic,2002,Developing,71.4,64.36
+Dominican Republic,2001,Developing,71.2,64.12
+Dominican Republic,2000,Developing,72.0,63.93
+Ecuador,2015,Developing,76.2,75.76
+Ecuador,2014,Developing,76.0,75.96
+Ecuador,2013,Developing,76.0,75.66
+Ecuador,2012,Developing,75.5,74.55
+Ecuador,2011,Developing,75.3,74.41
+Ecuador,2010,Developing,75.0,73.81
+Ecuador,2009,Developing,75.1,73.62
+Ecuador,2008,Developing,74.6,73.81
+Ecuador,2007,Developing,74.7,73.92
+Ecuador,2006,Developing,74.4,73.51
+Ecuador,2005,Developing,74.2,72.9
+Ecuador,2004,Developing,74.4,72.99
+Ecuador,2003,Developing,74.4,72.73
+Ecuador,2002,Developing,73.6,72.25
+Ecuador,2001,Developing,73.4,71.85
+Ecuador,2000,Developing,72.8,71.41
+Egypt,2015,Developing,79.0,72.84
+Egypt,2014,Developing,78.0,71.45
+Egypt,2013,Developing,79.0,72.3
+Egypt,2012,Developing,72.0,71.76
+Egypt,2011,Developing,74.0,72.07
+Egypt,2010,Developing,70.0,72.36
+Egypt,2009,Developing,69.9,72.16
+Egypt,2008,Developing,69.8,72.05
+Egypt,2007,Developing,69.7,71.76
+Egypt,2006,Developing,69.5,71.24
+Egypt,2005,Developing,69.4,71.21
+Egypt,2004,Developing,69.0,70.78
+Egypt,2003,Developing,68.6,70.84
+Egypt,2002,Developing,68.7,70.62
+Egypt,2001,Developing,68.6,70.51
+Egypt,2000,Developing,68.8,70.06
+El Salvador,2015,Developing,73.5,72.84
+El Salvador,2014,Developing,73.3,72.29
+El Salvador,2013,Developing,73.0,72.2
+El Salvador,2012,Developing,73.0,72.28
+El Salvador,2011,Developing,72.0,71.57
+El Salvador,2010,Developing,72.0,71.75
+El Salvador,2009,Developing,71.4,74.5
+El Salvador,2008,Developing,71.7,71.45
+El Salvador,2007,Developing,71.2,74.03
+El Salvador,2006,Developing,75.0,70.17
+El Salvador,2005,Developing,71.0,70.23
+El Salvador,2004,Developing,70.0,69.69
+El Salvador,2003,Developing,69.9,73.44
+El Salvador,2002,Developing,73.0,72.05
+El Salvador,2001,Developing,68.9,69.13
+El Salvador,2000,Developing,69.0,69.04
+Equatorial Guinea,2015,Developing,58.2,59.5
+Equatorial Guinea,2014,Developing,57.9,59.94
+Equatorial Guinea,2013,Developing,57.4,59.15
+Equatorial Guinea,2012,Developing,56.7,57.83
+Equatorial Guinea,2011,Developing,56.2,57.8
+Equatorial Guinea,2010,Developing,56.1,57.96
+Equatorial Guinea,2009,Developing,55.7,59.07
+Equatorial Guinea,2008,Developing,55.4,57.97
+Equatorial Guinea,2007,Developing,55.0,58.03
+Equatorial Guinea,2006,Developing,54.8,57.97
+Equatorial Guinea,2005,Developing,54.4,57.5
+Equatorial Guinea,2004,Developing,54.1,57.63
+Equatorial Guinea,2003,Developing,53.8,57.7
+Equatorial Guinea,2002,Developing,53.5,57.41
+Equatorial Guinea,2001,Developing,53.1,57.5
+Equatorial Guinea,2000,Developing,52.7,55.48
+Eritrea,2015,Developing,64.7,62.48
+Eritrea,2014,Developing,64.4,62.29
+Eritrea,2013,Developing,64.0,61.88
+Eritrea,2012,Developing,63.6,60.38
+Eritrea,2011,Developing,62.9,58.85
+Eritrea,2010,Developing,62.1,58.09
+Eritrea,2009,Developing,61.4,58.24
+Eritrea,2008,Developing,67.0,58.26
+Eritrea,2007,Developing,62.0,57.49
+Eritrea,2006,Developing,59.7,57.17
+Eritrea,2005,Developing,59.4,58.76
+Eritrea,2004,Developing,59.1,55.57
+Eritrea,2003,Developing,58.8,55.33
+Eritrea,2002,Developing,58.5,55.18
+Eritrea,2001,Developing,58.1,55.05
+Eritrea,2000,Developing,45.3,52.07
+Estonia,2015,Developing,77.6,77.62
+Estonia,2014,Developing,77.3,77.29
+Estonia,2013,Developing,76.9,77.39
+Estonia,2012,Developing,76.3,76.96
+Estonia,2011,Developing,76.1,76.24
+Estonia,2010,Developing,75.6,75.65
+Estonia,2009,Developing,74.9,75.65
+Estonia,2008,Developing,74.2,74.66
+Estonia,2007,Developing,73.0,74.28
+Estonia,2006,Developing,73.0,73.9
+Estonia,2005,Developing,72.8,73.97
+Estonia,2004,Developing,72.3,73.69
+Estonia,2003,Developing,71.9,73.54
+Estonia,2002,Developing,71.2,73.28
+Estonia,2001,Developing,78.0,72.05
+Estonia,2000,Developing,78.0,70.01
+Ethiopia,2015,Developing,64.8,62.11
+Ethiopia,2014,Developing,64.2,61.8
+Ethiopia,2013,Developing,63.7,57.57
+Ethiopia,2012,Developing,63.3,57.6
+Ethiopia,2011,Developing,62.6,56.76
+Ethiopia,2010,Developing,61.8,55.34
+Ethiopia,2009,Developing,68.0,54.46
+Ethiopia,2008,Developing,59.8,53.81
+Ethiopia,2007,Developing,58.5,51.97
+Ethiopia,2006,Developing,57.2,52.7
+Ethiopia,2005,Developing,56.0,51.89
+Ethiopia,2004,Developing,55.0,51.74
+Ethiopia,2003,Developing,54.0,51.48
+Ethiopia,2002,Developing,53.2,50.94
+Ethiopia,2001,Developing,52.5,50.94
+Ethiopia,2000,Developing,51.2,50.69
+Fiji,2015,Developing,69.9,72.58
+Fiji,2014,Developing,69.7,74.09
+Fiji,2013,Developing,69.6,72.07
+Fiji,2012,Developing,69.4,71.63
+Fiji,2011,Developing,69.2,71.56
+Fiji,2010,Developing,69.1,74.7
+Fiji,2009,Developing,68.9,74.39
+Fiji,2008,Developing,68.7,74.49
+Fiji,2007,Developing,68.6,74.42
+Fiji,2006,Developing,68.5,71.04
+Fiji,2005,Developing,68.3,71.13
+Fiji,2004,Developing,68.1,70.73
+Fiji,2003,Developing,68.0,73.65
+Fiji,2002,Developing,67.9,73.56
+Fiji,2001,Developing,67.8,70.7
+Fiji,2000,Developing,67.7,70.56
+Finland,2015,Developing,81.1,82.74
+Finland,2014,Developing,89.0,81.52
+Finland,2013,Developing,87.0,80.74
+Finland,2012,Developing,84.0,80.03
+Finland,2011,Developing,83.0,79.65
+Finland,2010,Developing,79.9,79.22
+Finland,2009,Developing,79.7,79.16
+Finland,2008,Developing,79.6,78.85
+Finland,2007,Developing,79.3,78.75
+Finland,2006,Developing,79.2,78.69
+Finland,2005,Developing,78.9,79.88
+Finland,2004,Developing,78.7,79.84
+Finland,2003,Developing,78.4,78.7
+Finland,2002,Developing,78.1,78.63
+Finland,2001,Developing,78.0,81.0
+Finland,2000,Developing,77.5,80.5
+France,2015,Developing,82.4,81.17
+France,2014,Developing,82.2,81.05
+France,2013,Developing,82.0,80.63
+France,2012,Developing,81.5,80.2
+France,2011,Developing,81.7,79.86
+France,2010,Developing,81.3,79.73
+France,2009,Developing,81.1,79.36
+France,2008,Developing,89.0,79.3
+France,2007,Developing,89.0,79.0
+France,2006,Developing,86.0,79.01
+France,2005,Developing,81.0,78.92
+France,2004,Developing,82.0,78.47
+France,2003,Developing,79.3,78.3
+France,2002,Developing,79.2,79.31
+France,2001,Developing,79.0,79.58
+France,2000,Developing,78.8,79.56
+Gabon,2015,Developing,66.0,65.59
+Gabon,2014,Developing,65.5,65.01
+Gabon,2013,Developing,64.6,64.57
+Gabon,2012,Developing,63.5,62.79
+Gabon,2011,Developing,62.8,62.31
+Gabon,2010,Developing,62.3,61.56
+Gabon,2009,Developing,61.7,61.75
+Gabon,2008,Developing,61.6,60.98
+Gabon,2007,Developing,61.6,61.02
+Gabon,2006,Developing,61.4,60.39
+Gabon,2005,Developing,65.0,59.86
+Gabon,2004,Developing,59.7,58.51
+Gabon,2003,Developing,59.7,60.11
+Gabon,2002,Developing,59.7,59.13
+Gabon,2001,Developing,59.8,59.49
+Gabon,2000,Developing,61.0,59.71
+Gambia,2015,Developing,61.1,63.29
+Gambia,2014,Developing,68.0,63.37
+Gambia,2013,Developing,66.0,63.27
+Gambia,2012,Developing,62.0,63.3
+Gambia,2011,Developing,59.8,62.51
+Gambia,2010,Developing,59.3,62.24
+Gambia,2009,Developing,59.0,61.61
+Gambia,2008,Developing,58.7,61.14
+Gambia,2007,Developing,58.5,60.82
+Gambia,2006,Developing,58.2,60.59
+Gambia,2005,Developing,57.7,60.28
+Gambia,2004,Developing,57.3,59.65
+Gambia,2003,Developing,57.0,59.25
+Gambia,2002,Developing,56.6,59.12
+Gambia,2001,Developing,56.3,59.17
+Gambia,2000,Developing,55.9,57.88
+Georgia,2015,Developing,74.4,74.7
+Georgia,2014,Developing,74.5,74.64
+Georgia,2013,Developing,74.5,74.56
+Georgia,2012,Developing,74.2,74.74
+Georgia,2011,Developing,73.9,74.77
+Georgia,2010,Developing,73.8,73.83
+Georgia,2009,Developing,73.2,73.72
+Georgia,2008,Developing,73.9,74.67
+Georgia,2007,Developing,74.4,74.59
+Georgia,2006,Developing,73.9,74.69
+Georgia,2005,Developing,73.9,74.61
+Georgia,2004,Developing,72.3,73.68
+Georgia,2003,Developing,72.7,73.66
+Georgia,2002,Developing,71.7,73.21
+Georgia,2001,Developing,73.0,74.21
+Georgia,2000,Developing,71.8,70.02
+Germany,2015,Developed,81.0,83.01
+Germany,2014,Developed,89.0,82.82
+Germany,2013,Developed,86.0,83.17
+Germany,2012,Developed,86.0,82.05
+Germany,2011,Developed,85.0,81.96
+Germany,2010,Developed,81.0,83.07
+Germany,2009,Developed,80.0,82.47
+Germany,2008,Developed,79.9,83.07
+Germany,2007,Developed,79.8,82.71
+Germany,2006,Developed,79.6,82.21
+Germany,2005,Developed,79.2,81.82
+Germany,2004,Developed,79.1,81.23
+Germany,2003,Developed,78.5,80.19
+Germany,2002,Developed,78.4,80.71
+Germany,2001,Developed,78.3,80.58
+Germany,2000,Developed,78.0,79.33
+Ghana,2015,Developing,62.4,62.77
+Ghana,2014,Developing,62.1,62.19
+Ghana,2013,Developing,61.9,60.35
+Ghana,2012,Developing,61.6,61.17
+Ghana,2011,Developing,61.2,61.26
+Ghana,2010,Developing,69.0,60.89
+Ghana,2009,Developing,66.0,60.04
+Ghana,2008,Developing,63.0,60.2
+Ghana,2007,Developing,59.9,58.7
+Ghana,2006,Developing,59.4,59.76
+Ghana,2005,Developing,58.9,58.83
+Ghana,2004,Developing,58.3,58.05
+Ghana,2003,Developing,57.9,56.62
+Ghana,2002,Developing,57.6,56.05
+Ghana,2001,Developing,57.4,56.26
+Ghana,2000,Developing,57.2,56.31
+Greece,2015,Developing,81.0,82.68
+Greece,2014,Developing,88.0,82.44
+Greece,2013,Developing,86.0,82.77
+Greece,2012,Developing,84.0,82.77
+Greece,2011,Developing,85.0,82.45
+Greece,2010,Developing,83.0,82.38
+Greece,2009,Developing,80.0,82.51
+Greece,2008,Developing,79.9,82.19
+Greece,2007,Developing,79.4,80.56
+Greece,2006,Developing,79.7,82.2
+Greece,2005,Developing,79.3,80.52
+Greece,2004,Developing,79.2,80.58
+Greece,2003,Developing,79.1,80.26
+Greece,2002,Developing,79.0,79.42
+Greece,2001,Developing,78.7,78.68
+Greece,2000,Developing,78.2,78.47
+Grenada,2015,Developing,73.6,74.47
+Grenada,2014,Developing,73.5,74.08
+Grenada,2013,Developing,73.3,73.94
+Grenada,2012,Developing,73.1,73.82
+Grenada,2011,Developing,72.9,74.11
+Grenada,2010,Developing,72.6,73.59
+Grenada,2009,Developing,72.4,73.36
+Grenada,2008,Developing,72.1,72.9
+Grenada,2007,Developing,71.9,72.84
+Grenada,2006,Developing,71.7,72.75
+Grenada,2005,Developing,71.5,72.81
+Grenada,2004,Developing,73.0,72.15
+Grenada,2003,Developing,71.1,72.69
+Grenada,2002,Developing,79.0,72.61
+Grenada,2001,Developing,77.0,72.23
+Grenada,2000,Developing,74.0,72.22
+Guatemala,2015,Developing,71.9,69.63
+Guatemala,2014,Developing,71.7,70.11
+Guatemala,2013,Developing,71.4,70.18
+Guatemala,2012,Developing,71.3,70.14
+Guatemala,2011,Developing,71.1,69.78
+Guatemala,2010,Developing,77.0,69.8
+Guatemala,2009,Developing,76.0,69.49
+Guatemala,2008,Developing,79.0,71.3
+Guatemala,2007,Developing,75.0,69.51
+Guatemala,2006,Developing,69.7,69.61
+Guatemala,2005,Developing,69.2,69.13
+Guatemala,2004,Developing,69.6,69.58
+Guatemala,2003,Developing,69.4,68.63
+Guatemala,2002,Developing,69.3,67.62
+Guatemala,2001,Developing,68.4,66.05
+Guatemala,2000,Developing,67.7,64.7
+Guinea,2015,Developing,59.0,58.52
+Guinea,2014,Developing,58.1,58.12
+Guinea,2013,Developing,58.8,57.71
+Guinea,2012,Developing,58.4,56.28
+Guinea,2011,Developing,58.1,54.21
+Guinea,2010,Developing,57.8,54.61
+Guinea,2009,Developing,57.3,54.68
+Guinea,2008,Developing,56.8,53.22
+Guinea,2007,Developing,56.4,53.28
+Guinea,2006,Developing,55.6,53.91
+Guinea,2005,Developing,54.7,53.99
+Guinea,2004,Developing,54.0,52.98
+Guinea,2003,Developing,53.3,53.34
+Guinea,2002,Developing,52.9,53.38
+Guinea,2001,Developing,52.5,53.17
+Guinea,2000,Developing,52.5,53.76
+Guinea-Bissau,2015,Developing,58.9,61.38
+Guinea-Bissau,2014,Developing,58.4,61.39
+Guinea-Bissau,2013,Developing,58.1,60.74
+Guinea-Bissau,2012,Developing,57.6,59.97
+Guinea-Bissau,2011,Developing,57.1,59.31
+Guinea-Bissau,2010,Developing,56.7,58.76
+Guinea-Bissau,2009,Developing,56.3,57.66
+Guinea-Bissau,2008,Developing,55.6,57.36
+Guinea-Bissau,2007,Developing,55.0,56.91
+Guinea-Bissau,2006,Developing,54.4,56.66
+Guinea-Bissau,2005,Developing,53.9,55.24
+Guinea-Bissau,2004,Developing,53.5,54.54
+Guinea-Bissau,2003,Developing,53.0,54.27
+Guinea-Bissau,2002,Developing,52.8,54.75
+Guinea-Bissau,2001,Developing,52.5,55.84
+Guinea-Bissau,2000,Developing,52.1,55.8
+Guyana,2015,Developing,66.2,67.54
+Guyana,2014,Developing,66.0,67.98
+Guyana,2013,Developing,65.9,67.8
+Guyana,2012,Developing,65.8,71.8
+Guyana,2011,Developing,65.6,67.17
+Guyana,2010,Developing,65.9,67.64
+Guyana,2009,Developing,66.1,67.92
+Guyana,2008,Developing,66.3,67.65
+Guyana,2007,Developing,65.7,66.63
+Guyana,2006,Developing,65.2,70.21
+Guyana,2005,Developing,65.0,67.02
+Guyana,2004,Developing,65.1,66.81
+Guyana,2003,Developing,65.3,66.52
+Guyana,2002,Developing,65.3,66.41
+Guyana,2001,Developing,65.4,65.75
+Guyana,2000,Developing,65.4,65.81
+Haiti,2015,Developing,63.5,66.7
+Haiti,2014,Developing,63.1,63.97
+Haiti,2013,Developing,62.7,63.66
+Haiti,2012,Developing,62.3,62.6
+Haiti,2011,Developing,62.3,62.67
+Haiti,2010,Developing,36.3,51.57
+Haiti,2009,Developing,62.5,61.33
+Haiti,2008,Developing,62.1,61.0
+Haiti,2007,Developing,61.8,58.52
+Haiti,2006,Developing,61.1,58.93
+Haiti,2005,Developing,65.0,58.67
+Haiti,2004,Developing,58.7,58.6
+Haiti,2003,Developing,59.7,58.35
+Haiti,2002,Developing,59.3,58.05
+Haiti,2001,Developing,58.9,57.17
+Haiti,2000,Developing,58.6,56.56
+Honduras,2015,Developing,74.6,71.65
+Honduras,2014,Developing,74.5,71.29
+Honduras,2013,Developing,74.3,71.58
+Honduras,2012,Developing,74.1,71.99
+Honduras,2011,Developing,73.9,71.91
+Honduras,2010,Developing,73.6,72.0
+Honduras,2009,Developing,73.4,71.7
+Honduras,2008,Developing,73.2,70.35
+Honduras,2007,Developing,73.0,68.13
+Honduras,2006,Developing,72.8,67.87
+Honduras,2005,Developing,72.5,67.57
+Honduras,2004,Developing,72.2,66.58
+Honduras,2003,Developing,71.9,65.71
+Honduras,2002,Developing,71.6,65.34
+Honduras,2001,Developing,71.3,64.75
+Honduras,2000,Developing,71.0,63.62
+Hungary,2015,Developed,75.8,76.1
+Hungary,2014,Developed,75.6,75.66
+Hungary,2013,Developed,75.5,75.4
+Hungary,2012,Developed,75.0,75.16
+Hungary,2011,Developed,74.8,76.48
+Hungary,2010,Developed,74.5,74.58
+Hungary,2009,Developed,74.2,73.97
+Hungary,2008,Developed,74.1,73.45
+Hungary,2007,Developed,73.5,73.42
+Hungary,2006,Developed,73.4,73.1
+Hungary,2005,Developed,72.9,72.94
+Hungary,2004,Developed,72.9,75.32
+Hungary,2003,Developed,72.5,72.85
+Hungary,2002,Developed,72.5,72.75
+Hungary,2001,Developed,72.3,72.63
+Hungary,2000,Developed,71.7,72.17
+Iceland,2015,Developed,82.7,81.88
+Iceland,2014,Developed,82.5,81.42
+Iceland,2013,Developed,82.4,80.8
+Iceland,2012,Developed,82.5,81.89
+Iceland,2011,Developed,82.1,83.3
+Iceland,2010,Developed,81.8,83.0
+Iceland,2009,Developed,81.6,82.45
+Iceland,2008,Developed,81.4,82.62
+Iceland,2007,Developed,81.3,82.36
+Iceland,2006,Developed,81.1,81.85
+Iceland,2005,Developed,81.0,81.27
+Iceland,2004,Developed,88.0,81.23
+Iceland,2003,Developed,87.0,80.65
+Iceland,2002,Developed,84.0,79.58
+Iceland,2001,Developed,80.0,79.93
+Iceland,2000,Developed,79.7,80.82
+India,2015,Developing,68.3,69.2
+India,2014,Developing,68.0,69.34
+India,2013,Developing,67.6,68.77
+India,2012,Developing,67.3,69.6
+India,2011,Developing,66.8,67.61
+India,2010,Developing,66.4,67.17
+India,2009,Developing,66.0,68.59
+India,2008,Developing,65.5,67.48
+India,2007,Developing,65.2,66.54
+India,2006,Developing,64.8,66.31
+India,2005,Developing,64.4,65.28
+India,2004,Developing,64.0,65.36
+India,2003,Developing,63.7,64.89
+India,2002,Developing,63.3,64.52
+India,2001,Developing,62.9,64.31
+India,2000,Developing,62.5,63.74
+Indonesia,2015,Developing,69.1,72.48
+Indonesia,2014,Developing,68.9,71.94
+Indonesia,2013,Developing,68.7,71.76
+Indonesia,2012,Developing,68.5,71.25
+Indonesia,2011,Developing,68.3,70.81
+Indonesia,2010,Developing,68.1,70.47
+Indonesia,2009,Developing,67.9,69.68
+Indonesia,2008,Developing,67.7,69.07
+Indonesia,2007,Developing,67.5,70.04
+Indonesia,2006,Developing,67.3,68.69
+Indonesia,2005,Developing,67.2,69.71
+Indonesia,2004,Developing,65.3,67.87
+Indonesia,2003,Developing,66.9,67.08
+Indonesia,2002,Developing,66.7,66.94
+Indonesia,2001,Developing,66.5,67.05
+Indonesia,2000,Developing,66.3,67.0
+Iran (Islamic Republic of),2015,Developing,75.5,75.38
+Iran (Islamic Republic of),2014,Developing,75.4,74.28
+Iran (Islamic Republic of),2013,Developing,75.3,74.05
+Iran (Islamic Republic of),2012,Developing,75.1,74.46
+Iran (Islamic Republic of),2011,Developing,74.7,74.28
+Iran (Islamic Republic of),2010,Developing,74.1,74.31
+Iran (Islamic Republic of),2009,Developing,73.3,74.12
+Iran (Islamic Republic of),2008,Developing,72.7,73.75
+Iran (Islamic Republic of),2007,Developing,72.4,73.71
+Iran (Islamic Republic of),2006,Developing,72.2,73.28
+Iran (Islamic Republic of),2005,Developing,72.0,73.15
+Iran (Islamic Republic of),2004,Developing,71.8,73.64
+Iran (Islamic Republic of),2003,Developing,75.0,72.3
+Iran (Islamic Republic of),2002,Developing,71.2,73.18
+Iran (Islamic Republic of),2001,Developing,78.0,72.87
+Iran (Islamic Republic of),2000,Developing,73.0,72.9
+Iraq,2015,Developing,68.9,69.43
+Iraq,2014,Developing,67.9,68.38
+Iraq,2013,Developing,69.5,70.8
+Iraq,2012,Developing,76.0,70.58
+Iraq,2011,Developing,77.0,70.31
+Iraq,2010,Developing,76.0,69.76
+Iraq,2009,Developing,74.0,69.81
+Iraq,2008,Developing,69.3,69.09
+Iraq,2007,Developing,65.9,66.82
+Iraq,2006,Developing,64.7,65.02
+Iraq,2005,Developing,66.8,68.52
+Iraq,2004,Developing,67.2,68.61
+Iraq,2003,Developing,66.5,66.81
+Iraq,2002,Developing,74.0,67.81
+Iraq,2001,Developing,72.0,67.86
+Iraq,2000,Developing,70.0,69.95
+Ireland,2015,Developed,81.4,82.54
+Ireland,2014,Developed,81.2,82.79
+Ireland,2013,Developed,81.0,82.78
+Ireland,2012,Developed,85.0,83.5
+Ireland,2011,Developed,84.0,82.28
+Ireland,2010,Developed,86.0,83.27
+Ireland,2009,Developed,79.7,82.52
+Ireland,2008,Developed,79.8,83.06
+Ireland,2007,Developed,79.5,83.1
+Ireland,2006,Developed,79.0,82.39
+Ireland,2005,Developed,78.7,81.7
+Ireland,2004,Developed,78.3,82.29
+Ireland,2003,Developed,78.0,80.89
+Ireland,2002,Developed,77.4,80.45
+Ireland,2001,Developed,77.0,80.26
+Ireland,2000,Developed,76.4,79.81
+Israel,2015,Developing,82.5,82.98
+Israel,2014,Developing,82.2,82.32
+Israel,2013,Developing,82.1,82.94
+Israel,2012,Developing,81.8,82.55
+Israel,2011,Developing,81.8,82.46
+Israel,2010,Developing,81.7,82.26
+Israel,2009,Developing,81.5,82.08
+Israel,2008,Developing,81.0,82.57
+Israel,2007,Developing,84.0,82.54
+Israel,2006,Developing,84.0,82.4
+Israel,2005,Developing,80.0,82.52
+Israel,2004,Developing,81.0,82.86
+Israel,2003,Developing,79.7,82.03
+Israel,2002,Developing,79.3,81.53
+Israel,2001,Developing,79.3,81.86
+Israel,2000,Developing,78.9,81.94
+Italy,2015,Developed,82.7,82.23
+Italy,2014,Developed,82.5,82.02
+Italy,2013,Developed,82.3,82.42
+Italy,2012,Developed,82.0,81.99
+Italy,2011,Developed,82.0,82.08
+Italy,2010,Developed,81.8,82.08
+Italy,2009,Developed,81.6,82.08
+Italy,2008,Developed,81.5,82.89
+Italy,2007,Developed,81.3,82.27
+Italy,2006,Developed,81.2,82.43
+Italy,2005,Developed,88.0,81.8
+Italy,2004,Developed,89.0,81.7
+Italy,2003,Developed,79.9,81.72
+Italy,2002,Developed,80.0,81.39
+Italy,2001,Developed,79.8,80.97
+Italy,2000,Developed,79.4,81.18
+Jamaica,2015,Developing,76.2,74.91
+Jamaica,2014,Developing,75.8,73.98
+Jamaica,2013,Developing,75.6,73.83
+Jamaica,2012,Developing,75.3,73.96
+Jamaica,2011,Developing,75.2,73.64
+Jamaica,2010,Developing,75.0,73.78
+Jamaica,2009,Developing,74.7,73.27
+Jamaica,2008,Developing,74.5,73.89
+Jamaica,2007,Developing,74.2,72.55
+Jamaica,2006,Developing,74.0,70.72
+Jamaica,2005,Developing,73.5,69.84
+Jamaica,2004,Developing,73.3,69.28
+Jamaica,2003,Developing,73.1,69.78
+Jamaica,2002,Developing,73.0,69.79
+Jamaica,2001,Developing,72.7,68.77
+Jamaica,2000,Developing,72.6,69.61
+Japan,2015,Developed,83.7,82.05
+Japan,2014,Developed,83.5,81.61
+Japan,2013,Developed,83.5,81.61
+Japan,2012,Developed,83.3,81.51
+Japan,2011,Developed,82.5,82.51
+Japan,2010,Developed,83.0,81.23
+Japan,2009,Developed,83.0,81.63
+Japan,2008,Developed,82.7,82.49
+Japan,2007,Developed,82.6,81.7
+Japan,2006,Developed,82.4,81.88
+Japan,2005,Developed,82.0,81.66
+Japan,2004,Developed,82.1,81.73
+Japan,2003,Developed,81.9,79.88
+Japan,2002,Developed,81.8,80.52
+Japan,2001,Developed,81.5,80.61
+Japan,2000,Developed,81.1,80.76
+Jordan,2015,Developing,74.1,74.32
+Jordan,2014,Developing,74.0,74.43
+Jordan,2013,Developing,73.9,74.36
+Jordan,2012,Developing,73.7,74.52
+Jordan,2011,Developing,73.6,74.72
+Jordan,2010,Developing,73.4,74.69
+Jordan,2009,Developing,73.3,74.98
+Jordan,2008,Developing,73.1,74.63
+Jordan,2007,Developing,73.0,74.7
+Jordan,2006,Developing,72.8,74.57
+Jordan,2005,Developing,72.4,74.34
+Jordan,2004,Developing,72.5,74.55
+Jordan,2003,Developing,72.3,74.34
+Jordan,2002,Developing,72.1,74.24
+Jordan,2001,Developing,71.9,74.21
+Jordan,2000,Developing,71.7,73.48
+Kazakhstan,2015,Developing,72.0,72.91
+Kazakhstan,2014,Developing,69.9,73.95
+Kazakhstan,2013,Developing,69.5,74.04
+Kazakhstan,2012,Developing,69.1,71.69
+Kazakhstan,2011,Developing,68.5,70.89
+Kazakhstan,2010,Developing,67.8,69.43
+Kazakhstan,2009,Developing,67.8,69.27
+Kazakhstan,2008,Developing,66.6,68.29
+Kazakhstan,2007,Developing,65.3,67.37
+Kazakhstan,2006,Developing,65.0,67.11
+Kazakhstan,2005,Developing,64.6,66.58
+Kazakhstan,2004,Developing,64.7,66.33
+Kazakhstan,2003,Developing,64.4,66.47
+Kazakhstan,2002,Developing,64.7,66.27
+Kazakhstan,2001,Developing,64.4,65.73
+Kazakhstan,2000,Developing,63.9,65.29
+Kenya,2015,Developing,63.4,60.7
+Kenya,2014,Developing,62.9,60.88
+Kenya,2013,Developing,62.6,60.88
+Kenya,2012,Developing,62.1,61.27
+Kenya,2011,Developing,61.2,60.28
+Kenya,2010,Developing,63.0,56.7
+Kenya,2009,Developing,59.1,57.32
+Kenya,2008,Developing,57.9,56.7
+Kenya,2007,Developing,56.8,55.31
+Kenya,2006,Developing,55.3,53.26
+Kenya,2005,Developing,54.1,52.7
+Kenya,2004,Developing,53.0,52.29
+Kenya,2003,Developing,52.4,52.04
+Kenya,2002,Developing,52.1,52.81
+Kenya,2001,Developing,51.9,51.23
+Kenya,2000,Developing,51.9,50.8
+Kiribati,2015,Developing,66.3,70.25
+Kiribati,2014,Developing,66.1,70.15
+Kiribati,2013,Developing,65.8,70.89
+Kiribati,2012,Developing,65.7,70.96
+Kiribati,2011,Developing,65.5,71.38
+Kiribati,2010,Developing,65.3,71.05
+Kiribati,2009,Developing,65.2,71.32
+Kiribati,2008,Developing,65.1,70.87
+Kiribati,2007,Developing,65.0,70.02
+Kiribati,2006,Developing,65.0,69.38
+Kiribati,2005,Developing,64.9,69.22
+Kiribati,2004,Developing,64.8,68.85
+Kiribati,2003,Developing,64.7,67.78
+Kiribati,2002,Developing,64.6,68.97
+Kiribati,2001,Developing,64.3,68.05
+Kiribati,2000,Developing,64.1,66.96
+Kuwait,2015,Developing,74.7,76.48
+Kuwait,2014,Developing,74.6,75.27
+Kuwait,2013,Developing,74.5,76.02
+Kuwait,2012,Developing,74.3,75.74
+Kuwait,2011,Developing,74.2,75.74
+Kuwait,2010,Developing,74.0,75.57
+Kuwait,2009,Developing,73.9,76.15
+Kuwait,2008,Developing,73.8,76.16
+Kuwait,2007,Developing,73.7,76.1
+Kuwait,2006,Developing,73.6,76.08
+Kuwait,2005,Developing,73.6,75.04
+Kuwait,2004,Developing,73.5,75.48
+Kuwait,2003,Developing,73.4,75.7
+Kuwait,2002,Developing,73.3,75.75
+Kuwait,2001,Developing,73.2,75.56
+Kuwait,2000,Developing,73.2,75.24
+Kyrgyzstan,2015,Developing,71.1,72.17
+Kyrgyzstan,2014,Developing,78.0,72.69
+Kyrgyzstan,2013,Developing,77.0,71.51
+Kyrgyzstan,2012,Developing,69.9,71.67
+Kyrgyzstan,2011,Developing,69.4,69.72
+Kyrgyzstan,2010,Developing,68.8,68.93
+Kyrgyzstan,2009,Developing,68.5,72.05
+Kyrgyzstan,2008,Developing,67.6,68.21
+Kyrgyzstan,2007,Developing,67.2,67.37
+Kyrgyzstan,2006,Developing,66.7,66.54
+Kyrgyzstan,2005,Developing,66.9,67.75
+Kyrgyzstan,2004,Developing,67.1,68.48
+Kyrgyzstan,2003,Developing,66.6,68.25
+Kyrgyzstan,2002,Developing,66.7,68.36
+Kyrgyzstan,2001,Developing,67.2,68.08
+Kyrgyzstan,2000,Developing,66.6,67.04
+Lao People's Democratic Republic,2015,Developing,65.7,69.42
+Lao People's Democratic Republic,2014,Developing,65.3,67.64
+Lao People's Democratic Republic,2013,Developing,64.9,68.45
+Lao People's Democratic Republic,2012,Developing,64.4,67.5
+Lao People's Democratic Republic,2011,Developing,64.0,66.2
+Lao People's Democratic Republic,2010,Developing,63.6,65.7
+Lao People's Democratic Republic,2009,Developing,63.1,65.19
+Lao People's Democratic Republic,2008,Developing,62.6,64.78
+Lao People's Democratic Republic,2007,Developing,62.1,63.87
+Lao People's Democratic Republic,2006,Developing,61.5,66.23
+Lao People's Democratic Republic,2005,Developing,61.0,63.74
+Lao People's Democratic Republic,2004,Developing,64.0,63.37
+Lao People's Democratic Republic,2003,Developing,59.8,63.27
+Lao People's Democratic Republic,2002,Developing,59.3,62.82
+Lao People's Democratic Republic,2001,Developing,58.7,61.44
+Lao People's Democratic Republic,2000,Developing,58.1,61.11
+Latvia,2015,Developed,74.6,74.93
+Latvia,2014,Developed,74.4,74.51
+Latvia,2013,Developed,74.1,74.02
+Latvia,2012,Developed,73.8,74.04
+Latvia,2011,Developed,73.6,74.03
+Latvia,2010,Developed,72.8,75.02
+Latvia,2009,Developed,72.6,73.85
+Latvia,2008,Developed,71.9,73.59
+Latvia,2007,Developed,78.0,73.68
+Latvia,2006,Developed,75.0,73.07
+Latvia,2005,Developed,76.0,72.6
+Latvia,2004,Developed,71.0,74.54
+Latvia,2003,Developed,78.0,73.72
+Latvia,2002,Developed,73.0,69.78
+Latvia,2001,Developed,69.9,69.34
+Latvia,2000,Developed,71.0,69.58
+Lebanon,2015,Developing,74.9,75.57
+Lebanon,2014,Developing,74.8,74.71
+Lebanon,2013,Developing,74.9,74.73
+Lebanon,2012,Developing,75.0,74.93
+Lebanon,2011,Developing,75.0,75.48
+Lebanon,2010,Developing,74.9,75.47
+Lebanon,2009,Developing,74.7,75.66
+Lebanon,2008,Developing,74.5,75.67
+Lebanon,2007,Developing,74.4,75.59
+Lebanon,2006,Developing,74.1,75.25
+Lebanon,2005,Developing,73.9,71.71
+Lebanon,2004,Developing,73.7,71.73
+Lebanon,2003,Developing,73.5,71.85
+Lebanon,2002,Developing,73.2,70.45
+Lebanon,2001,Developing,73.0,70.04
+Lebanon,2000,Developing,72.7,71.2
+Lesotho,2015,Developing,53.7,53.84
+Lesotho,2014,Developing,52.1,52.57
+Lesotho,2013,Developing,52.1,52.43
+Lesotho,2012,Developing,52.2,51.99
+Lesotho,2011,Developing,52.3,56.32
+Lesotho,2010,Developing,51.1,51.39
+Lesotho,2009,Developing,49.4,50.76
+Lesotho,2008,Developing,47.8,49.91
+Lesotho,2007,Developing,46.2,49.67
+Lesotho,2006,Developing,45.3,49.58
+Lesotho,2005,Developing,44.5,49.5
+Lesotho,2004,Developing,44.8,49.46
+Lesotho,2003,Developing,45.5,49.34
+Lesotho,2002,Developing,46.4,49.52
+Lesotho,2001,Developing,47.8,49.52
+Lesotho,2000,Developing,49.3,49.67
+Liberia,2015,Developing,61.4,60.95
+Liberia,2014,Developing,58.1,60.21
+Liberia,2013,Developing,61.1,61.12
+Liberia,2012,Developing,67.0,60.91
+Liberia,2011,Developing,62.0,60.23
+Liberia,2010,Developing,59.7,58.99
+Liberia,2009,Developing,59.2,58.24
+Liberia,2008,Developing,58.6,57.57
+Liberia,2007,Developing,57.9,56.87
+Liberia,2006,Developing,56.7,55.33
+Liberia,2005,Developing,55.3,56.39
+Liberia,2004,Developing,54.0,55.69
+Liberia,2003,Developing,50.0,54.77
+Liberia,2002,Developing,56.0,54.1
+Liberia,2001,Developing,51.5,55.12
+Liberia,2000,Developing,51.9,53.17
+Libya,2015,Developing,72.7,74.21
+Libya,2014,Developing,72.4,74.0
+Libya,2013,Developing,72.9,73.99
+Libya,2012,Developing,72.9,73.69
+Libya,2011,Developing,71.3,73.6
+Libya,2010,Developing,72.8,74.22
+Libya,2009,Developing,72.7,74.26
+Libya,2008,Developing,72.6,74.23
+Libya,2007,Developing,72.5,74.24
+Libya,2006,Developing,72.2,74.19
+Libya,2005,Developing,71.9,74.15
+Libya,2004,Developing,71.5,74.08
+Libya,2003,Developing,71.3,73.85
+Libya,2002,Developing,71.1,73.77
+Libya,2001,Developing,71.0,73.8
+Libya,2000,Developing,78.0,73.7
+Lithuania,2015,Developed,73.6,75.56
+Lithuania,2014,Developed,73.4,75.29
+Lithuania,2013,Developed,73.0,74.14
+Lithuania,2012,Developed,73.0,74.47
+Lithuania,2011,Developed,72.8,76.47
+Lithuania,2010,Developed,72.4,74.01
+Lithuania,2009,Developed,72.2,73.8
+Lithuania,2008,Developed,71.1,73.33
+Lithuania,2007,Developed,72.0,74.47
+Lithuania,2006,Developed,76.0,72.69
+Lithuania,2005,Developed,78.0,72.8
+Lithuania,2004,Developed,71.6,73.31
+Lithuania,2003,Developed,71.6,73.57
+Lithuania,2002,Developed,71.4,73.78
+Lithuania,2001,Developed,71.2,73.25
+Lithuania,2000,Developed,71.6,73.97
+Luxembourg,2015,Developed,82.0,81.83
+Luxembourg,2014,Developed,81.7,82.69
+Luxembourg,2013,Developed,81.4,82.72
+Luxembourg,2012,Developed,81.1,81.39
+Luxembourg,2011,Developed,88.0,82.35
+Luxembourg,2010,Developed,86.0,82.07
+Luxembourg,2009,Developed,83.0,81.99
+Luxembourg,2008,Developed,80.0,81.48
+Luxembourg,2007,Developed,79.7,80.44
+Luxembourg,2006,Developed,79.4,81.28
+Luxembourg,2005,Developed,78.8,80.17
+Luxembourg,2004,Developed,78.7,80.58
+Luxembourg,2003,Developed,78.6,80.6
+Luxembourg,2002,Developed,78.3,79.0
+Luxembourg,2001,Developed,78.0,79.75
+Luxembourg,2000,Developed,77.8,79.62
+Madagascar,2015,Developing,65.5,65.0
+Madagascar,2014,Developing,65.1,64.19
+Madagascar,2013,Developing,64.7,65.05
+Madagascar,2012,Developing,64.3,63.07
+Madagascar,2011,Developing,63.8,63.15
+Madagascar,2010,Developing,63.3,62.25
+Madagascar,2009,Developing,62.8,62.08
+Madagascar,2008,Developing,62.3,62.32
+Madagascar,2007,Developing,61.9,62.07
+Madagascar,2006,Developing,61.4,61.72
+Madagascar,2005,Developing,69.0,60.72
+Madagascar,2004,Developing,64.0,59.79
+Madagascar,2003,Developing,59.9,58.79
+Madagascar,2002,Developing,59.3,58.84
+Madagascar,2001,Developing,58.7,58.73
+Madagascar,2000,Developing,57.9,57.36
+Malawi,2015,Developing,58.3,57.95
+Malawi,2014,Developing,57.6,56.12
+Malawi,2013,Developing,56.7,55.15
+Malawi,2012,Developing,55.3,58.15
+Malawi,2011,Developing,54.1,52.82
+Malawi,2010,Developing,52.9,51.16
+Malawi,2009,Developing,51.5,51.09
+Malawi,2008,Developing,50.0,49.83
+Malawi,2007,Developing,48.5,47.96
+Malawi,2006,Developing,47.1,48.01
+Malawi,2005,Developing,46.0,51.97
+Malawi,2004,Developing,45.1,47.55
+Malawi,2003,Developing,44.6,47.44
+Malawi,2002,Developing,44.0,51.4
+Malawi,2001,Developing,43.5,47.51
+Malawi,2000,Developing,43.1,47.9
+Malaysia,2015,Developing,75.0,74.56
+Malaysia,2014,Developing,74.8,73.83
+Malaysia,2013,Developing,74.6,73.71
+Malaysia,2012,Developing,74.5,73.63
+Malaysia,2011,Developing,74.3,73.67
+Malaysia,2010,Developing,74.1,73.63
+Malaysia,2009,Developing,74.0,73.65
+Malaysia,2008,Developing,73.8,73.43
+Malaysia,2007,Developing,73.7,73.45
+Malaysia,2006,Developing,73.6,73.58
+Malaysia,2005,Developing,73.4,73.53
+Malaysia,2004,Developing,73.2,73.53
+Malaysia,2003,Developing,73.1,73.46
+Malaysia,2002,Developing,72.9,73.63
+Malaysia,2001,Developing,72.7,73.56
+Malaysia,2000,Developing,72.4,73.22
+Maldives,2015,Developing,78.5,73.45
+Maldives,2014,Developing,78.2,72.69
+Maldives,2013,Developing,77.9,72.78
+Maldives,2012,Developing,77.6,72.53
+Maldives,2011,Developing,77.3,72.66
+Maldives,2010,Developing,76.7,72.63
+Maldives,2009,Developing,76.3,72.44
+Maldives,2008,Developing,75.9,72.35
+Maldives,2007,Developing,75.4,72.14
+Maldives,2006,Developing,75.0,72.9
+Maldives,2005,Developing,74.3,73.06
+Maldives,2004,Developing,73.4,72.39
+Maldives,2003,Developing,72.7,72.59
+Maldives,2002,Developing,71.8,72.3
+Maldives,2001,Developing,78.0,72.15
+Maldives,2000,Developing,69.6,72.62
+Mali,2015,Developing,58.2,58.85
+Mali,2014,Developing,57.8,59.06
+Mali,2013,Developing,57.3,58.79
+Mali,2012,Developing,57.2,59.45
+Mali,2011,Developing,56.8,58.81
+Mali,2010,Developing,56.5,57.8
+Mali,2009,Developing,56.0,57.4
+Mali,2008,Developing,55.5,57.02
+Mali,2007,Developing,55.0,56.9
+Mali,2006,Developing,54.3,56.77
+Mali,2005,Developing,53.6,54.18
+Mali,2004,Developing,52.8,55.36
+Mali,2003,Developing,52.0,55.61
+Mali,2002,Developing,51.2,53.18
+Mali,2001,Developing,55.0,52.78
+Mali,2000,Developing,49.8,53.12
+Malta,2015,Developed,81.7,82.13
+Malta,2014,Developed,81.4,81.7
+Malta,2013,Developed,81.1,80.18
+Malta,2012,Developed,81.0,79.42
+Malta,2011,Developed,87.0,80.22
+Malta,2010,Developed,83.0,78.82
+Malta,2009,Developed,82.0,78.74
+Malta,2008,Developed,80.0,79.3
+Malta,2007,Developed,79.6,79.09
+Malta,2006,Developed,79.3,79.07
+Malta,2005,Developed,79.0,78.95
+Malta,2004,Developed,78.7,78.39
+Malta,2003,Developed,78.5,78.27
+Malta,2002,Developed,78.2,78.16
+Malta,2001,Developed,77.8,78.08
+Malta,2000,Developed,77.5,77.31
+Mauritania,2015,Developing,63.1,63.06
+Mauritania,2014,Developing,63.0,63.21
+Mauritania,2013,Developing,62.7,62.53
+Mauritania,2012,Developing,62.5,62.49
+Mauritania,2011,Developing,62.2,62.62
+Mauritania,2010,Developing,62.0,62.5
+Mauritania,2009,Developing,61.7,62.49
+Mauritania,2008,Developing,61.4,62.17
+Mauritania,2007,Developing,61.2,62.0
+Mauritania,2006,Developing,69.0,62.19
+Mauritania,2005,Developing,66.0,62.08
+Mauritania,2004,Developing,64.0,62.0
+Mauritania,2003,Developing,63.0,62.11
+Mauritania,2002,Developing,62.0,62.48
+Mauritania,2001,Developing,61.0,62.33
+Mauritania,2000,Developing,60.0,61.88
+Mauritius,2015,Developing,74.6,74.31
+Mauritius,2014,Developing,74.2,73.28
+Mauritius,2013,Developing,74.1,73.68
+Mauritius,2012,Developing,73.9,73.3
+Mauritius,2011,Developing,73.6,73.37
+Mauritius,2010,Developing,73.3,72.8
+Mauritius,2009,Developing,72.8,72.5
+Mauritius,2008,Developing,72.7,72.4
+Mauritius,2007,Developing,72.9,72.8
+Mauritius,2006,Developing,71.8,72.64
+Mauritius,2005,Developing,72.1,72.34
+Mauritius,2004,Developing,71.9,72.3
+Mauritius,2003,Developing,71.5,72.3
+Mauritius,2002,Developing,71.5,71.54
+Mauritius,2001,Developing,71.5,72.14
+Mauritius,2000,Developing,71.0,71.86
+Mexico,2015,Developing,76.7,75.15
+Mexico,2014,Developing,76.6,75.06
+Mexico,2013,Developing,76.6,74.66
+Mexico,2012,Developing,76.3,74.89
+Mexico,2011,Developing,76.1,74.87
+Mexico,2010,Developing,75.6,74.47
+Mexico,2009,Developing,75.7,74.64
+Mexico,2008,Developing,75.6,74.65
+Mexico,2007,Developing,76.0,74.47
+Mexico,2006,Developing,75.8,74.7
+Mexico,2005,Developing,75.3,74.5
+Mexico,2004,Developing,75.4,74.27
+Mexico,2003,Developing,75.0,74.23
+Mexico,2002,Developing,75.0,73.96
+Mexico,2001,Developing,75.0,73.78
+Mexico,2000,Developing,74.8,73.51
+Micronesia (Federated States of),2015,Developing,69.4,71.51
+Micronesia (Federated States of),2014,Developing,69.4,71.63
+Micronesia (Federated States of),2013,Developing,69.2,71.9
+Micronesia (Federated States of),2012,Developing,69.0,72.05
+Micronesia (Federated States of),2011,Developing,68.9,71.8
+Micronesia (Federated States of),2010,Developing,68.7,71.84
+Micronesia (Federated States of),2009,Developing,68.5,71.6
+Micronesia (Federated States of),2008,Developing,68.4,71.7
+Micronesia (Federated States of),2007,Developing,68.2,71.01
+Micronesia (Federated States of),2006,Developing,68.0,71.06
+Micronesia (Federated States of),2005,Developing,67.9,71.38
+Micronesia (Federated States of),2004,Developing,67.7,69.87
+Micronesia (Federated States of),2003,Developing,67.5,71.47
+Micronesia (Federated States of),2002,Developing,66.2,70.8
+Micronesia (Federated States of),2001,Developing,67.2,70.69
+Micronesia (Federated States of),2000,Developing,67.0,70.28
+Mongolia,2015,Developing,68.8,70.47
+Mongolia,2014,Developing,68.4,70.06
+Mongolia,2013,Developing,68.1,69.79
+Mongolia,2012,Developing,67.8,69.46
+Mongolia,2011,Developing,67.3,68.95
+Mongolia,2010,Developing,66.3,73.53
+Mongolia,2009,Developing,66.9,68.44
+Mongolia,2008,Developing,67.4,69.11
+Mongolia,2007,Developing,65.9,72.88
+Mongolia,2006,Developing,65.0,66.78
+Mongolia,2005,Developing,64.5,65.92
+Mongolia,2004,Developing,64.0,64.97
+Mongolia,2003,Developing,64.0,63.97
+Mongolia,2002,Developing,63.8,65.21
+Mongolia,2001,Developing,63.2,64.86
+Mongolia,2000,Developing,62.8,64.04
+Montenegro,2015,Developing,76.1,76.21
+Montenegro,2014,Developing,75.9,75.62
+Montenegro,2013,Developing,75.8,75.1
+Montenegro,2012,Developing,75.6,75.05
+Montenegro,2011,Developing,75.4,75.35
+Montenegro,2010,Developing,75.3,75.06
+Montenegro,2009,Developing,75.0,75.15
+Montenegro,2008,Developing,74.6,75.07
+Montenegro,2007,Developing,74.2,74.99
+Montenegro,2006,Developing,73.8,75.12
+Montenegro,2005,Developing,73.6,74.4
+Montenegro,2004,Developing,73.5,73.71
+Montenegro,2003,Developing,73.5,70.72
+Montenegro,2002,Developing,73.4,68.89
+Montenegro,2001,Developing,73.3,68.92
+Montenegro,2000,Developing,73.0,69.83
+Morocco,2015,Developing,74.3,74.07
+Morocco,2014,Developing,74.1,72.4
+Morocco,2013,Developing,73.9,72.02
+Morocco,2012,Developing,73.6,71.66
+Morocco,2011,Developing,73.3,70.98
+Morocco,2010,Developing,72.8,71.35
+Morocco,2009,Developing,72.3,71.81
+Morocco,2008,Developing,71.8,71.24
+Morocco,2007,Developing,71.4,70.52
+Morocco,2006,Developing,71.0,70.15
+Morocco,2005,Developing,77.0,69.39
+Morocco,2004,Developing,72.0,69.14
+Morocco,2003,Developing,69.9,67.92
+Morocco,2002,Developing,69.5,66.91
+Morocco,2001,Developing,69.0,66.9
+Morocco,2000,Developing,68.6,65.77
+Mozambique,2015,Developing,57.6,55.07
+Mozambique,2014,Developing,56.7,55.03
+Mozambique,2013,Developing,55.3,53.95
+Mozambique,2012,Developing,54.8,53.2
+Mozambique,2011,Developing,54.3,52.37
+Mozambique,2010,Developing,54.0,51.03
+Mozambique,2009,Developing,53.8,52.25
+Mozambique,2008,Developing,53.2,49.97
+Mozambique,2007,Developing,52.1,50.85
+Mozambique,2006,Developing,51.2,50.6
+Mozambique,2005,Developing,58.0,50.3
+Mozambique,2004,Developing,54.0,50.43
+Mozambique,2003,Developing,51.0,50.16
+Mozambique,2002,Developing,49.8,50.2
+Mozambique,2001,Developing,49.5,48.45
+Mozambique,2000,Developing,49.0,48.65
+Myanmar,2015,Developing,66.6,66.28
+Myanmar,2014,Developing,66.4,66.72
+Myanmar,2013,Developing,66.2,65.28
+Myanmar,2012,Developing,65.9,65.76
+Myanmar,2011,Developing,65.6,64.35
+Myanmar,2010,Developing,65.4,63.16
+Myanmar,2009,Developing,65.2,62.97
+Myanmar,2008,Developing,59.2,59.83
+Myanmar,2007,Developing,64.5,63.81
+Myanmar,2006,Developing,64.2,63.31
+Myanmar,2005,Developing,63.9,63.66
+Myanmar,2004,Developing,63.5,63.41
+Myanmar,2003,Developing,63.2,63.19
+Myanmar,2002,Developing,62.8,62.79
+Myanmar,2001,Developing,62.5,62.61
+Myanmar,2000,Developing,62.1,62.23
+Namibia,2015,Developing,65.8,64.06
+Namibia,2014,Developing,65.9,63.58
+Namibia,2013,Developing,66.1,63.74
+Namibia,2012,Developing,65.8,62.21
+Namibia,2011,Developing,64.3,61.27
+Namibia,2010,Developing,63.0,62.19
+Namibia,2009,Developing,62.4,62.24
+Namibia,2008,Developing,61.7,57.54
+Namibia,2007,Developing,60.0,55.33
+Namibia,2006,Developing,57.0,53.84
+Namibia,2005,Developing,55.1,51.65
+Namibia,2004,Developing,54.7,51.17
+Namibia,2003,Developing,55.0,51.26
+Namibia,2002,Developing,55.7,52.03
+Namibia,2001,Developing,56.5,53.29
+Namibia,2000,Developing,57.4,53.66
+Nepal,2015,Developing,69.2,68.6
+Nepal,2014,Developing,69.6,70.11
+Nepal,2013,Developing,69.3,69.24
+Nepal,2012,Developing,68.9,66.85
+Nepal,2011,Developing,68.4,68.68
+Nepal,2010,Developing,68.0,66.47
+Nepal,2009,Developing,67.5,66.6
+Nepal,2008,Developing,67.0,65.5
+Nepal,2007,Developing,66.6,65.29
+Nepal,2006,Developing,66.0,65.65
+Nepal,2005,Developing,65.4,64.2
+Nepal,2004,Developing,64.7,62.8
+Nepal,2003,Developing,64.3,64.02
+Nepal,2002,Developing,63.1,62.53
+Nepal,2001,Developing,63.2,63.63
+Nepal,2000,Developing,62.5,62.49
+Netherlands,2015,Developed,81.9,82.3
+Netherlands,2014,Developed,81.7,82.43
+Netherlands,2013,Developed,81.4,82.38
+Netherlands,2012,Developed,81.1,82.64
+Netherlands,2011,Developed,81.1,82.27
+Netherlands,2010,Developed,88.0,82.83
+Netherlands,2009,Developed,86.0,83.36
+Netherlands,2008,Developed,83.0,82.72
+Netherlands,2007,Developed,82.0,82.59
+Netherlands,2006,Developed,79.8,83.07
+Netherlands,2005,Developed,79.4,82.58
+Netherlands,2004,Developed,79.2,82.15
+Netherlands,2003,Developed,78.7,81.46
+Netherlands,2002,Developed,78.4,80.78
+Netherlands,2001,Developed,78.3,80.22
+Netherlands,2000,Developed,78.1,79.94
+New Zealand,2015,Developed,81.6,82.29
+New Zealand,2014,Developed,81.5,82.79
+New Zealand,2013,Developed,81.3,82.44
+New Zealand,2012,Developed,81.1,82.32
+New Zealand,2011,Developed,86.0,83.0
+New Zealand,2010,Developed,89.0,82.29
+New Zealand,2009,Developed,85.0,82.68
+New Zealand,2008,Developed,81.0,82.23
+New Zealand,2007,Developed,81.0,82.09
+New Zealand,2006,Developed,79.9,82.12
+New Zealand,2005,Developed,79.9,81.47
+New Zealand,2004,Developed,79.2,81.27
+New Zealand,2003,Developed,79.1,80.43
+New Zealand,2002,Developed,78.7,80.05
+New Zealand,2001,Developed,78.5,80.38
+New Zealand,2000,Developed,78.6,80.33
+Nicaragua,2015,Developing,74.8,73.2
+Nicaragua,2014,Developing,74.5,72.93
+Nicaragua,2013,Developing,73.9,72.73
+Nicaragua,2012,Developing,73.9,72.77
+Nicaragua,2011,Developing,74.5,72.23
+Nicaragua,2010,Developing,73.2,71.84
+Nicaragua,2009,Developing,73.2,71.77
+Nicaragua,2008,Developing,72.5,71.59
+Nicaragua,2007,Developing,72.5,71.44
+Nicaragua,2006,Developing,73.0,71.23
+Nicaragua,2005,Developing,71.2,69.79
+Nicaragua,2004,Developing,71.0,69.29
+Nicaragua,2003,Developing,76.0,68.53
+Nicaragua,2002,Developing,75.0,68.57
+Nicaragua,2001,Developing,73.0,68.79
+Nicaragua,2000,Developing,73.0,68.45
+Niger,2015,Developing,61.8,60.76
+Niger,2014,Developing,61.4,61.75
+Niger,2013,Developing,69.0,60.62
+Niger,2012,Developing,63.0,58.79
+Niger,2011,Developing,59.4,57.95
+Niger,2010,Developing,58.2,55.59
+Niger,2009,Developing,57.1,55.83
+Niger,2008,Developing,56.0,55.36
+Niger,2007,Developing,55.2,55.26
+Niger,2006,Developing,54.5,54.76
+Niger,2005,Developing,53.7,54.08
+Niger,2004,Developing,52.9,53.77
+Niger,2003,Developing,52.1,53.24
+Niger,2002,Developing,51.4,53.59
+Niger,2001,Developing,56.0,53.72
+Niger,2000,Developing,50.0,54.25
+Nigeria,2015,Developing,54.5,55.67
+Nigeria,2014,Developing,53.6,56.16
+Nigeria,2013,Developing,53.2,55.54
+Nigeria,2012,Developing,52.7,54.38
+Nigeria,2011,Developing,52.3,53.42
+Nigeria,2010,Developing,52.0,53.27
+Nigeria,2009,Developing,51.6,52.75
+Nigeria,2008,Developing,59.0,52.78
+Nigeria,2007,Developing,55.0,52.78
+Nigeria,2006,Developing,49.8,52.38
+Nigeria,2005,Developing,49.2,56.18
+Nigeria,2004,Developing,48.5,53.95
+Nigeria,2003,Developing,48.1,52.88
+Nigeria,2002,Developing,47.7,50.75
+Nigeria,2001,Developing,47.4,51.88
+Nigeria,2000,Developing,47.1,51.49
+Norway,2015,Developed,81.8,82.36
+Norway,2014,Developed,81.6,82.75
+Norway,2013,Developed,81.5,82.73
+Norway,2012,Developed,81.3,82.26
+Norway,2011,Developed,81.1,82.8
+Norway,2010,Developed,81.0,82.83
+Norway,2009,Developed,89.0,82.83
+Norway,2008,Developed,86.0,82.43
+Norway,2007,Developed,85.0,82.6
+Norway,2006,Developed,84.0,82.34
+Norway,2005,Developed,81.0,82.4
+Norway,2004,Developed,79.8,81.38
+Norway,2003,Developed,79.4,81.63
+Norway,2002,Developed,78.9,80.8
+Norway,2001,Developed,78.8,79.95
+Norway,2000,Developed,78.5,79.79
+Oman,2015,Developing,76.6,75.54
+Oman,2014,Developing,76.4,73.96
+Oman,2013,Developing,76.2,74.17
+Oman,2012,Developing,76.0,74.25
+Oman,2011,Developing,75.8,74.17
+Oman,2010,Developing,75.6,74.14
+Oman,2009,Developing,75.4,73.98
+Oman,2008,Developing,75.2,73.09
+Oman,2007,Developing,74.9,73.03
+Oman,2006,Developing,74.7,73.22
+Oman,2005,Developing,74.3,73.14
+Oman,2004,Developing,74.0,72.88
+Oman,2003,Developing,73.6,72.71
+Oman,2002,Developing,73.3,72.46
+Oman,2001,Developing,72.9,72.71
+Oman,2000,Developing,72.6,69.67
+Pakistan,2015,Developing,66.4,67.62
+Pakistan,2014,Developing,66.2,67.28
+Pakistan,2013,Developing,66.0,67.13
+Pakistan,2012,Developing,65.7,66.97
+Pakistan,2011,Developing,65.5,67.34
+Pakistan,2010,Developing,65.1,66.56
+Pakistan,2009,Developing,64.8,66.11
+Pakistan,2008,Developing,64.6,65.84
+Pakistan,2007,Developing,64.4,65.93
+Pakistan,2006,Developing,64.2,66.07
+Pakistan,2005,Developing,62.9,65.27
+Pakistan,2004,Developing,63.7,64.59
+Pakistan,2003,Developing,63.5,64.69
+Pakistan,2002,Developing,63.2,64.72
+Pakistan,2001,Developing,63.0,63.71
+Pakistan,2000,Developing,62.8,62.65
+Panama,2015,Developing,77.8,75.51
+Panama,2014,Developing,77.6,75.34
+Panama,2013,Developing,77.5,75.19
+Panama,2012,Developing,77.2,75.06
+Panama,2011,Developing,77.3,74.7
+Panama,2010,Developing,76.5,74.38
+Panama,2009,Developing,76.8,74.41
+Panama,2008,Developing,76.5,74.34
+Panama,2007,Developing,76.4,74.36
+Panama,2006,Developing,76.2,74.54
+Panama,2005,Developing,75.8,74.46
+Panama,2004,Developing,75.8,74.38
+Panama,2003,Developing,75.5,74.32
+Panama,2002,Developing,75.7,74.6
+Panama,2001,Developing,75.5,74.28
+Panama,2000,Developing,75.7,74.09
+Papua New Guinea,2015,Developing,62.9,63.09
+Papua New Guinea,2014,Developing,62.7,62.71
+Papua New Guinea,2013,Developing,62.4,62.03
+Papua New Guinea,2012,Developing,62.2,61.96
+Papua New Guinea,2011,Developing,62.0,61.71
+Papua New Guinea,2010,Developing,61.8,61.73
+Papua New Guinea,2009,Developing,61.6,61.56
+Papua New Guinea,2008,Developing,61.4,64.63
+Papua New Guinea,2007,Developing,61.1,61.12
+Papua New Guinea,2006,Developing,68.0,60.58
+Papua New Guinea,2005,Developing,64.0,62.77
+Papua New Guinea,2004,Developing,59.9,58.64
+Papua New Guinea,2003,Developing,59.6,59.33
+Papua New Guinea,2002,Developing,59.3,59.0
+Papua New Guinea,2001,Developing,59.1,57.4
+Papua New Guinea,2000,Developing,58.9,57.49
+Paraguay,2015,Developing,74.0,74.16
+Paraguay,2014,Developing,73.9,73.83
+Paraguay,2013,Developing,73.8,72.92
+Paraguay,2012,Developing,73.6,72.84
+Paraguay,2011,Developing,73.4,75.18
+Paraguay,2010,Developing,73.2,74.09
+Paraguay,2009,Developing,73.0,73.68
+Paraguay,2008,Developing,72.7,73.63
+Paraguay,2007,Developing,72.5,73.35
+Paraguay,2006,Developing,72.3,73.02
+Paraguay,2005,Developing,72.1,72.98
+Paraguay,2004,Developing,71.9,72.14
+Paraguay,2003,Developing,71.7,72.14
+Paraguay,2002,Developing,71.5,71.81
+Paraguay,2001,Developing,71.2,72.46
+Paraguay,2000,Developing,79.0,71.94
+Peru,2015,Developing,75.5,75.77
+Peru,2014,Developing,75.3,75.16
+Peru,2013,Developing,75.3,75.49
+Peru,2012,Developing,74.9,75.07
+Peru,2011,Developing,74.5,74.85
+Peru,2010,Developing,73.7,75.77
+Peru,2009,Developing,73.8,75.72
+Peru,2008,Developing,73.9,74.3
+Peru,2007,Developing,74.0,74.53
+Peru,2006,Developing,74.2,74.48
+Peru,2005,Developing,72.8,73.98
+Peru,2004,Developing,72.2,73.89
+Peru,2003,Developing,72.1,73.9
+Peru,2002,Developing,72.6,74.03
+Peru,2001,Developing,72.4,73.36
+Peru,2000,Developing,71.4,73.56
+Philippines,2015,Developing,68.5,68.73
+Philippines,2014,Developing,68.4,68.85
+Philippines,2013,Developing,68.1,68.84
+Philippines,2012,Developing,68.1,68.94
+Philippines,2011,Developing,68.0,68.84
+Philippines,2010,Developing,67.9,68.44
+Philippines,2009,Developing,68.0,68.45
+Philippines,2008,Developing,67.5,68.1
+Philippines,2007,Developing,67.5,67.98
+Philippines,2006,Developing,67.3,67.95
+Philippines,2005,Developing,67.0,67.39
+Philippines,2004,Developing,67.3,67.5
+Philippines,2003,Developing,67.2,67.32
+Philippines,2002,Developing,66.8,66.81
+Philippines,2001,Developing,66.8,67.05
+Philippines,2000,Developing,66.8,67.03
+Poland,2015,Developed,77.5,77.59
+Poland,2014,Developed,77.3,78.46
+Poland,2013,Developed,77.1,76.19
+Poland,2012,Developed,76.8,75.3
+Poland,2011,Developed,76.7,75.09
+Poland,2010,Developed,76.3,74.94
+Poland,2009,Developed,75.7,74.45
+Poland,2008,Developed,75.5,74.4
+Poland,2007,Developed,75.3,74.2
+Poland,2006,Developed,75.2,73.98
+Poland,2005,Developed,75.0,74.04
+Poland,2004,Developed,74.9,73.97
+Poland,2003,Developed,74.7,73.92
+Poland,2002,Developed,74.5,73.85
+Poland,2001,Developed,74.2,73.79
+Poland,2000,Developed,73.7,73.51
+Portugal,2015,Developed,81.1,81.09
+Portugal,2014,Developed,89.0,80.52
+Portugal,2013,Developed,86.0,80.24
+Portugal,2012,Developed,83.0,80.06
+Portugal,2011,Developed,82.0,79.36
+Portugal,2010,Developed,79.6,78.99
+Portugal,2009,Developed,79.3,78.74
+Portugal,2008,Developed,79.0,79.59
+Portugal,2007,Developed,78.7,79.24
+Portugal,2006,Developed,78.5,79.07
+Portugal,2005,Developed,77.7,78.95
+Portugal,2004,Developed,78.0,78.69
+Portugal,2003,Developed,77.3,79.07
+Portugal,2002,Developed,77.2,78.71
+Portugal,2001,Developed,76.9,78.85
+Portugal,2000,Developed,76.6,78.91
+Qatar,2015,Developing,78.2,78.88
+Qatar,2014,Developing,78.1,78.89
+Qatar,2013,Developing,77.9,77.58
+Qatar,2012,Developing,77.8,77.45
+Qatar,2011,Developing,77.5,76.24
+Qatar,2010,Developing,77.3,75.62
+Qatar,2009,Developing,77.0,76.16
+Qatar,2008,Developing,76.8,75.71
+Qatar,2007,Developing,76.7,75.91
+Qatar,2006,Developing,76.6,76.26
+Qatar,2005,Developing,76.6,76.18
+Qatar,2004,Developing,76.6,76.13
+Qatar,2003,Developing,76.5,75.59
+Qatar,2002,Developing,76.4,75.1
+Qatar,2001,Developing,76.3,75.19
+Qatar,2000,Developing,76.2,75.21
+Republic of Korea,2015,Developing,82.3,76.66
+Republic of Korea,2014,Developing,82.0,75.94
+Republic of Korea,2013,Developing,81.7,77.09
+Republic of Korea,2012,Developing,81.2,77.03
+Republic of Korea,2011,Developing,81.1,76.92
+Republic of Korea,2010,Developing,87.0,76.9
+Republic of Korea,2009,Developing,86.0,76.85
+Republic of Korea,2008,Developing,83.0,76.64
+Republic of Korea,2007,Developing,79.8,76.46
+Republic of Korea,2006,Developing,79.4,76.45
+Republic of Korea,2005,Developing,78.7,76.27
+Republic of Korea,2004,Developing,78.2,75.6
+Republic of Korea,2003,Developing,77.6,76.03
+Republic of Korea,2002,Developing,77.1,75.85
+Republic of Korea,2001,Developing,76.7,75.1
+Republic of Korea,2000,Developing,76.0,75.22
+Republic of Moldova,2015,Developing,72.1,72.92
+Republic of Moldova,2014,Developing,71.8,72.67
+Republic of Moldova,2013,Developing,71.7,72.46
+Republic of Moldova,2012,Developing,79.0,72.97
+Republic of Moldova,2011,Developing,77.0,72.09
+Republic of Moldova,2010,Developing,68.8,70.74
+Republic of Moldova,2009,Developing,69.0,70.9
+Republic of Moldova,2008,Developing,68.9,70.24
+Republic of Moldova,2007,Developing,68.3,67.49
+Republic of Moldova,2006,Developing,68.0,67.06
+Republic of Moldova,2005,Developing,67.3,67.65
+Republic of Moldova,2004,Developing,68.0,70.35
+Republic of Moldova,2003,Developing,67.6,70.08
+Republic of Moldova,2002,Developing,67.5,69.82
+Republic of Moldova,2001,Developing,67.6,69.77
+Republic of Moldova,2000,Developing,67.1,67.84
+Romania,2015,Developed,75.0,74.71
+Romania,2014,Developed,74.8,73.83
+Romania,2013,Developed,74.6,74.17
+Romania,2012,Developed,74.4,74.22
+Romania,2011,Developed,74.3,74.05
+Romania,2010,Developed,73.4,73.84
+Romania,2009,Developed,73.1,73.39
+Romania,2008,Developed,73.1,73.26
+Romania,2007,Developed,72.9,73.51
+Romania,2006,Developed,72.5,73.33
+Romania,2005,Developed,71.9,72.7
+Romania,2004,Developed,71.7,72.34
+Romania,2003,Developed,71.1,72.41
+Romania,2002,Developed,77.0,71.67
+Romania,2001,Developed,78.0,71.45
+Romania,2000,Developed,77.0,71.64
+Russian Federation,2015,Developing,75.0,71.35
+Russian Federation,2014,Developing,73.0,71.62
+Russian Federation,2013,Developing,70.0,70.98
+Russian Federation,2012,Developing,69.6,70.04
+Russian Federation,2011,Developing,69.4,69.56
+Russian Federation,2010,Developing,68.4,68.91
+Russian Federation,2009,Developing,68.2,69.19
+Russian Federation,2008,Developing,67.5,67.96
+Russian Federation,2007,Developing,67.3,66.72
+Russian Federation,2006,Developing,66.4,73.73
+Russian Federation,2005,Developing,65.0,65.45
+Russian Federation,2004,Developing,64.9,65.24
+Russian Federation,2003,Developing,64.6,65.41
+Russian Federation,2002,Developing,64.8,65.34
+Russian Federation,2001,Developing,65.1,73.24
+Russian Federation,2000,Developing,65.0,73.03
+Rwanda,2015,Developing,66.1,64.9
+Rwanda,2014,Developing,65.7,67.4
+Rwanda,2013,Developing,65.2,64.33
+Rwanda,2012,Developing,64.6,62.67
+Rwanda,2011,Developing,63.8,62.4
+Rwanda,2010,Developing,62.8,59.96
+Rwanda,2009,Developing,61.0,59.16
+Rwanda,2008,Developing,68.0,58.95
+Rwanda,2007,Developing,59.6,57.28
+Rwanda,2006,Developing,57.6,55.95
+Rwanda,2005,Developing,55.3,54.06
+Rwanda,2004,Developing,53.4,53.11
+Rwanda,2003,Developing,52.0,51.51
+Rwanda,2002,Developing,57.0,52.22
+Rwanda,2001,Developing,48.6,51.84
+Rwanda,2000,Developing,48.3,50.36
+Saint Lucia,2015,Developing,75.2,73.81
+Saint Lucia,2014,Developing,75.0,73.58
+Saint Lucia,2013,Developing,74.8,73.7
+Saint Lucia,2012,Developing,74.7,73.64
+Saint Lucia,2011,Developing,74.6,73.65
+Saint Lucia,2010,Developing,74.2,73.39
+Saint Lucia,2009,Developing,74.3,73.34
+Saint Lucia,2008,Developing,74.1,73.3
+Saint Lucia,2007,Developing,73.9,73.33
+Saint Lucia,2006,Developing,73.5,73.08
+Saint Lucia,2005,Developing,73.1,72.76
+Saint Lucia,2004,Developing,72.6,72.81
+Saint Lucia,2003,Developing,72.2,72.96
+Saint Lucia,2002,Developing,72.0,72.92
+Saint Lucia,2001,Developing,71.8,72.73
+Saint Lucia,2000,Developing,71.6,69.75
+Saint Vincent and the Grenadines,2015,Developing,73.2,73.19
+Saint Vincent and the Grenadines,2014,Developing,73.1,73.16
+Saint Vincent and the Grenadines,2013,Developing,72.7,72.76
+Saint Vincent and the Grenadines,2012,Developing,72.8,73.14
+Saint Vincent and the Grenadines,2011,Developing,72.7,73.28
+Saint Vincent and the Grenadines,2010,Developing,72.5,72.61
+Saint Vincent and the Grenadines,2009,Developing,72.3,72.27
+Saint Vincent and the Grenadines,2008,Developing,72.1,72.08
+Saint Vincent and the Grenadines,2007,Developing,71.9,71.25
+Saint Vincent and the Grenadines,2006,Developing,71.7,72.18
+Saint Vincent and the Grenadines,2005,Developing,71.4,72.17
+Saint Vincent and the Grenadines,2004,Developing,71.2,70.64
+Saint Vincent and the Grenadines,2003,Developing,71.0,70.24
+Saint Vincent and the Grenadines,2002,Developing,79.0,70.26
+Saint Vincent and the Grenadines,2001,Developing,79.0,70.12
+Saint Vincent and the Grenadines,2000,Developing,79.0,69.08
+Samoa,2015,Developing,74.0,76.84
+Samoa,2014,Developing,73.8,76.07
+Samoa,2013,Developing,73.6,76.05
+Samoa,2012,Developing,73.2,75.99
+Samoa,2011,Developing,73.0,76.03
+Samoa,2010,Developing,72.6,75.82
+Samoa,2009,Developing,76.0,73.85
+Samoa,2008,Developing,72.5,75.98
+Samoa,2007,Developing,72.2,75.21
+Samoa,2006,Developing,72.0,74.82
+Samoa,2005,Developing,71.6,77.75
+Samoa,2004,Developing,71.4,72.96
+Samoa,2003,Developing,79.0,72.12
+Samoa,2002,Developing,76.0,71.35
+Samoa,2001,Developing,75.0,70.21
+Samoa,2000,Developing,72.0,70.9
+Sao Tome and Principe,2015,Developing,67.5,70.59
+Sao Tome and Principe,2014,Developing,67.3,68.69
+Sao Tome and Principe,2013,Developing,67.1,68.35
+Sao Tome and Principe,2012,Developing,66.9,67.58
+Sao Tome and Principe,2011,Developing,66.6,67.97
+Sao Tome and Principe,2010,Developing,66.2,68.86
+Sao Tome and Principe,2009,Developing,65.8,67.47
+Sao Tome and Principe,2008,Developing,65.4,66.74
+Sao Tome and Principe,2007,Developing,65.1,65.83
+Sao Tome and Principe,2006,Developing,64.7,65.74
+Sao Tome and Principe,2005,Developing,64.3,64.3
+Sao Tome and Principe,2004,Developing,63.8,64.32
+Sao Tome and Principe,2003,Developing,63.4,64.03
+Sao Tome and Principe,2002,Developing,63.1,64.04
+Sao Tome and Principe,2001,Developing,62.8,62.53
+Sao Tome and Principe,2000,Developing,62.6,63.25
+Saudi Arabia,2015,Developing,74.5,78.24
+Saudi Arabia,2014,Developing,74.4,78.02
+Saudi Arabia,2013,Developing,74.3,76.81
+Saudi Arabia,2012,Developing,74.1,76.39
+Saudi Arabia,2011,Developing,73.9,75.53
+Saudi Arabia,2010,Developing,73.7,74.78
+Saudi Arabia,2009,Developing,73.4,74.66
+Saudi Arabia,2008,Developing,73.3,74.52
+Saudi Arabia,2007,Developing,73.2,74.49
+Saudi Arabia,2006,Developing,73.2,74.39
+Saudi Arabia,2005,Developing,73.1,74.29
+Saudi Arabia,2004,Developing,73.1,74.38
+Saudi Arabia,2003,Developing,73.0,74.3
+Saudi Arabia,2002,Developing,72.9,74.23
+Saudi Arabia,2001,Developing,72.8,74.13
+Saudi Arabia,2000,Developing,72.6,74.09
+Senegal,2015,Developing,66.7,65.25
+Senegal,2014,Developing,66.4,64.68
+Senegal,2013,Developing,66.0,64.93
+Senegal,2012,Developing,65.6,65.46
+Senegal,2011,Developing,64.9,65.88
+Senegal,2010,Developing,64.3,64.84
+Senegal,2009,Developing,63.5,64.35
+Senegal,2008,Developing,62.8,64.25
+Senegal,2007,Developing,62.1,63.89
+Senegal,2006,Developing,61.3,62.47
+Senegal,2005,Developing,65.0,62.06
+Senegal,2004,Developing,59.7,62.15
+Senegal,2003,Developing,59.0,60.69
+Senegal,2002,Developing,58.4,60.23
+Senegal,2001,Developing,57.9,60.99
+Senegal,2000,Developing,57.5,62.15
+Serbia,2015,Developing,75.6,75.87
+Serbia,2014,Developing,75.4,74.64
+Serbia,2013,Developing,75.3,74.59
+Serbia,2012,Developing,74.9,75.28
+Serbia,2011,Developing,74.6,74.84
+Serbia,2010,Developing,74.4,73.9
+Serbia,2009,Developing,74.1,73.96
+Serbia,2008,Developing,74.0,73.52
+Serbia,2007,Developing,73.8,73.7
+Serbia,2006,Developing,73.6,73.97
+Serbia,2005,Developing,73.0,73.81
+Serbia,2004,Developing,73.0,74.1
+Serbia,2003,Developing,73.0,74.18
+Serbia,2002,Developing,72.9,73.84
+Serbia,2001,Developing,73.1,73.61
+Serbia,2000,Developing,72.6,73.43
+Seychelles,2015,Developing,73.2,73.19
+Seychelles,2014,Developing,73.0,73.99
+Seychelles,2013,Developing,72.9,73.0
+Seychelles,2012,Developing,72.7,72.89
+Seychelles,2011,Developing,72.6,73.16
+Seychelles,2010,Developing,72.4,73.54
+Seychelles,2009,Developing,72.3,71.26
+Seychelles,2008,Developing,72.2,71.13
+Seychelles,2007,Developing,72.2,71.27
+Seychelles,2006,Developing,72.2,70.86
+Seychelles,2005,Developing,72.2,70.35
+Seychelles,2004,Developing,72.1,70.33
+Seychelles,2003,Developing,72.1,70.71
+Seychelles,2002,Developing,72.1,70.73
+Seychelles,2001,Developing,72.0,70.59
+Seychelles,2000,Developing,71.8,70.44
+Sierra Leone,2015,Developing,51.0,58.82
+Sierra Leone,2014,Developing,48.1,57.81
+Sierra Leone,2013,Developing,54.0,60.67
+Sierra Leone,2012,Developing,49.7,56.65
+Sierra Leone,2011,Developing,48.9,56.52
+Sierra Leone,2010,Developing,48.1,55.71
+Sierra Leone,2009,Developing,47.1,55.4
+Sierra Leone,2008,Developing,46.2,54.47
+Sierra Leone,2007,Developing,45.3,56.42
+Sierra Leone,2006,Developing,44.3,53.29
+Sierra Leone,2005,Developing,43.3,55.48
+Sierra Leone,2004,Developing,42.3,52.41
+Sierra Leone,2003,Developing,41.5,55.41
+Sierra Leone,2002,Developing,48.0,52.02
+Sierra Leone,2001,Developing,41.0,52.09
+Sierra Leone,2000,Developing,39.0,52.86
+Singapore,2015,Developed,83.1,80.7
+Singapore,2014,Developed,82.9,80.76
+Singapore,2013,Developed,82.7,80.4
+Singapore,2012,Developed,82.5,80.87
+Singapore,2011,Developed,82.2,80.72
+Singapore,2010,Developed,82.0,80.5
+Singapore,2009,Developed,81.7,79.92
+Singapore,2008,Developed,81.4,79.88
+Singapore,2007,Developed,81.1,79.79
+Singapore,2006,Developed,87.0,77.28
+Singapore,2005,Developed,82.0,76.39
+Singapore,2004,Developed,79.7,76.17
+Singapore,2003,Developed,79.3,76.29
+Singapore,2002,Developed,79.0,76.07
+Singapore,2001,Developed,78.7,76.34
+Singapore,2000,Developed,78.3,75.68
+Slovakia,2015,Developed,76.7,80.4
+Slovakia,2014,Developed,76.4,78.33
+Slovakia,2013,Developed,76.1,78.13
+Slovakia,2012,Developed,75.8,77.62
+Slovakia,2011,Developed,75.6,77.47
+Slovakia,2010,Developed,75.1,76.86
+Slovakia,2009,Developed,75.0,76.28
+Slovakia,2008,Developed,74.7,75.76
+Slovakia,2007,Developed,74.4,77.37
+Slovakia,2006,Developed,74.3,75.17
+Slovakia,2005,Developed,74.0,75.09
+Slovakia,2004,Developed,74.1,75.15
+Slovakia,2003,Developed,73.8,75.05
+Slovakia,2002,Developed,73.7,74.96
+Slovakia,2001,Developed,73.3,74.98
+Slovakia,2000,Developed,73.0,74.64
+Slovenia,2015,Developed,88.0,82.35
+Slovenia,2014,Developed,87.0,81.35
+Slovenia,2013,Developed,85.0,80.42
+Slovenia,2012,Developed,82.0,79.45
+Slovenia,2011,Developed,79.8,79.59
+Slovenia,2010,Developed,79.5,79.4
+Slovenia,2009,Developed,79.1,79.85
+Slovenia,2008,Developed,78.9,78.91
+Slovenia,2007,Developed,78.3,78.75
+Slovenia,2006,Developed,78.1,78.53
+Slovenia,2005,Developed,77.5,78.36
+Slovenia,2004,Developed,77.2,77.15
+Slovenia,2003,Developed,76.5,76.78
+Slovenia,2002,Developed,76.6,75.85
+Slovenia,2001,Developed,76.2,75.46
+Slovenia,2000,Developed,76.0,74.81
+Solomon Islands,2015,Developing,69.2,69.2
+Solomon Islands,2014,Developing,68.8,68.14
+Solomon Islands,2013,Developing,68.8,68.83
+Solomon Islands,2012,Developing,68.7,68.93
+Solomon Islands,2011,Developing,68.5,69.07
+Solomon Islands,2010,Developing,68.3,67.82
+Solomon Islands,2009,Developing,68.1,68.08
+Solomon Islands,2008,Developing,68.0,67.67
+Solomon Islands,2007,Developing,67.6,68.42
+Solomon Islands,2006,Developing,67.6,70.27
+Solomon Islands,2005,Developing,67.4,68.0
+Solomon Islands,2004,Developing,67.1,68.8
+Solomon Islands,2003,Developing,66.8,65.42
+Solomon Islands,2002,Developing,66.5,68.6
+Solomon Islands,2001,Developing,66.2,65.26
+Solomon Islands,2000,Developing,65.8,64.54
+Somalia,2015,Developing,55.0,62.78
+Somalia,2014,Developing,54.3,62.49
+Somalia,2013,Developing,54.2,62.41
+Somalia,2012,Developing,53.1,61.42
+Somalia,2011,Developing,53.1,62.07
+Somalia,2010,Developing,52.4,61.5
+Somalia,2009,Developing,52.2,61.55
+Somalia,2008,Developing,51.9,60.32
+Somalia,2007,Developing,51.5,67.69
+Somalia,2006,Developing,51.5,60.59
+Somalia,2005,Developing,51.6,60.65
+Somalia,2004,Developing,51.2,60.28
+Somalia,2003,Developing,51.1,60.38
+Somalia,2002,Developing,58.0,60.35
+Somalia,2001,Developing,57.0,61.57
+Somalia,2000,Developing,55.0,61.59
+South Africa,2015,Developing,62.9,58.64
+South Africa,2014,Developing,62.0,57.87
+South Africa,2013,Developing,69.0,57.09
+South Africa,2012,Developing,59.2,59.01
+South Africa,2011,Developing,58.9,55.75
+South Africa,2010,Developing,58.0,55.68
+South Africa,2009,Developing,56.5,54.83
+South Africa,2008,Developing,55.3,53.53
+South Africa,2007,Developing,54.5,53.17
+South Africa,2006,Developing,54.0,52.6
+South Africa,2005,Developing,53.8,52.1
+South Africa,2004,Developing,53.7,51.78
+South Africa,2003,Developing,54.0,52.44
+South Africa,2002,Developing,54.9,53.46
+South Africa,2001,Developing,56.0,53.94
+South Africa,2000,Developing,57.3,54.24
+South Sudan,2015,Developing,57.3,56.54
+South Sudan,2014,Developing,56.6,56.05
+South Sudan,2013,Developing,56.4,55.91
+South Sudan,2012,Developing,56.0,56.28
+South Sudan,2011,Developing,55.4,56.43
+South Sudan,2010,Developing,55.0,56.57
+South Sudan,2009,Developing,54.3,56.34
+South Sudan,2008,Developing,53.6,55.56
+South Sudan,2007,Developing,53.1,55.38
+South Sudan,2006,Developing,52.5,55.15
+South Sudan,2005,Developing,51.9,55.17
+South Sudan,2004,Developing,51.4,55.09
+South Sudan,2003,Developing,58.0,54.91
+South Sudan,2002,Developing,52.0,54.79
+South Sudan,2001,Developing,49.6,54.75
+South Sudan,2000,Developing,48.9,57.02
+Spain,2015,Developed,82.8,82.89
+Spain,2014,Developed,82.6,83.02
+Spain,2013,Developed,82.4,81.26
+Spain,2012,Developed,82.0,82.57
+Spain,2011,Developed,82.1,82.7
+Spain,2010,Developed,81.9,82.49
+Spain,2009,Developed,81.6,82.68
+Spain,2008,Developed,81.3,81.15
+Spain,2007,Developed,89.0,81.18
+Spain,2006,Developed,88.0,81.83
+Spain,2005,Developed,81.0,80.94
+Spain,2004,Developed,81.0,81.0
+Spain,2003,Developed,79.4,79.97
+Spain,2002,Developed,79.5,79.69
+Spain,2001,Developed,79.4,79.4
+Spain,2000,Developed,79.1,79.16
+Sri Lanka,2015,Developing,74.9,74.45
+Sri Lanka,2014,Developing,74.7,73.72
+Sri Lanka,2013,Developing,74.6,73.7
+Sri Lanka,2012,Developing,74.5,73.78
+Sri Lanka,2011,Developing,74.5,73.68
+Sri Lanka,2010,Developing,74.5,73.71
+Sri Lanka,2009,Developing,71.8,72.19
+Sri Lanka,2008,Developing,72.3,72.49
+Sri Lanka,2007,Developing,73.7,73.72
+Sri Lanka,2006,Developing,73.8,73.78
+Sri Lanka,2005,Developing,74.2,73.7
+Sri Lanka,2004,Developing,69.1,69.23
+Sri Lanka,2003,Developing,73.9,73.38
+Sri Lanka,2002,Developing,73.7,73.1
+Sri Lanka,2001,Developing,72.7,73.29
+Sri Lanka,2000,Developing,71.5,71.46
+Sudan,2015,Developing,64.1,66.23
+Sudan,2014,Developing,63.8,66.16
+Sudan,2013,Developing,63.5,65.9
+Sudan,2012,Developing,63.2,65.2
+Sudan,2011,Developing,62.7,63.96
+Sudan,2010,Developing,62.5,62.83
+Sudan,2009,Developing,62.0,63.37
+Sudan,2008,Developing,61.8,63.4
+Sudan,2007,Developing,61.4,63.47
+Sudan,2006,Developing,61.0,66.6
+Sudan,2005,Developing,67.0,62.55
+Sudan,2004,Developing,59.7,61.32
+Sudan,2003,Developing,59.6,61.23
+Sudan,2002,Developing,59.4,60.63
+Sudan,2001,Developing,58.9,60.81
+Sudan,2000,Developing,58.6,60.68
+Suriname,2015,Developing,71.6,72.33
+Suriname,2014,Developing,71.4,71.78
+Suriname,2013,Developing,71.2,71.7
+Suriname,2012,Developing,71.3,71.23
+Suriname,2011,Developing,76.0,70.54
+Suriname,2010,Developing,73.0,72.34
+Suriname,2009,Developing,70.0,69.81
+Suriname,2008,Developing,69.8,69.98
+Suriname,2007,Developing,69.5,71.21
+Suriname,2006,Developing,69.3,69.05
+Suriname,2005,Developing,68.9,71.9
+Suriname,2004,Developing,68.3,64.43
+Suriname,2003,Developing,68.0,64.86
+Suriname,2002,Developing,67.9,64.33
+Suriname,2001,Developing,67.7,63.35
+Suriname,2000,Developing,67.4,67.81
+Swaziland,2015,Developing,58.9,57.5
+Swaziland,2014,Developing,58.4,57.38
+Swaziland,2013,Developing,57.6,56.61
+Swaziland,2012,Developing,56.5,55.87
+Swaziland,2011,Developing,55.0,55.0
+Swaziland,2010,Developing,53.6,54.45
+Swaziland,2009,Developing,52.6,58.03
+Swaziland,2008,Developing,51.4,52.31
+Swaziland,2007,Developing,50.0,57.61
+Swaziland,2006,Developing,47.8,49.87
+Swaziland,2005,Developing,46.0,57.61
+Swaziland,2004,Developing,45.6,57.4
+Swaziland,2003,Developing,45.9,57.3
+Swaziland,2002,Developing,46.4,48.45
+Swaziland,2001,Developing,47.1,49.09
+Swaziland,2000,Developing,48.4,49.4
+Sweden,2015,Developed,82.4,82.71
+Sweden,2014,Developed,82.3,82.47
+Sweden,2013,Developed,81.9,82.63
+Sweden,2012,Developed,81.7,82.29
+Sweden,2011,Developed,81.7,82.24
+Sweden,2010,Developed,81.5,81.88
+Sweden,2009,Developed,81.4,81.95
+Sweden,2008,Developed,81.1,81.95
+Sweden,2007,Developed,89.0,81.87
+Sweden,2006,Developed,88.0,82.0
+Sweden,2005,Developed,85.0,82.01
+Sweden,2004,Developed,83.0,81.44
+Sweden,2003,Developed,82.0,81.49
+Sweden,2002,Developed,79.9,81.37
+Sweden,2001,Developed,79.8,81.19
+Sweden,2000,Developed,79.6,80.98
+Switzerland,2015,Developed,83.4,82.54
+Switzerland,2014,Developed,83.2,82.34
+Switzerland,2013,Developed,83.0,82.39
+Switzerland,2012,Developed,82.7,82.49
+Switzerland,2011,Developed,82.6,82.53
+Switzerland,2010,Developed,82.3,82.71
+Switzerland,2009,Developed,82.1,82.46
+Switzerland,2008,Developed,82.0,82.52
+Switzerland,2007,Developed,81.7,83.05
+Switzerland,2006,Developed,81.5,83.02
+Switzerland,2005,Developed,81.1,82.9
+Switzerland,2004,Developed,81.0,82.97
+Switzerland,2003,Developed,85.0,83.01
+Switzerland,2002,Developed,84.0,83.02
+Switzerland,2001,Developed,82.0,83.13
+Switzerland,2000,Developed,79.7,80.64
+Syrian Arab Republic,2015,Developing,64.5,62.57
+Syrian Arab Republic,2014,Developing,64.4,62.98
+Syrian Arab Republic,2013,Developing,63.6,69.44
+Syrian Arab Republic,2012,Developing,62.8,70.36
+Syrian Arab Republic,2011,Developing,71.7,69.88
+Syrian Arab Republic,2010,Developing,73.7,71.89
+Syrian Arab Republic,2009,Developing,73.8,71.9
+Syrian Arab Republic,2008,Developing,73.8,72.15
+Syrian Arab Republic,2007,Developing,73.8,71.23
+Syrian Arab Republic,2006,Developing,73.7,70.99
+Syrian Arab Republic,2005,Developing,73.5,70.62
+Syrian Arab Republic,2004,Developing,73.2,70.25
+Syrian Arab Republic,2003,Developing,73.0,70.45
+Syrian Arab Republic,2002,Developing,72.8,70.17
+Syrian Arab Republic,2001,Developing,72.7,69.71
+Syrian Arab Republic,2000,Developing,72.6,69.99
+Tajikistan,2015,Developing,69.7,70.68
+Tajikistan,2014,Developing,69.6,70.19
+Tajikistan,2013,Developing,69.3,70.11
+Tajikistan,2012,Developing,68.8,69.52
+Tajikistan,2011,Developing,68.1,69.43
+Tajikistan,2010,Developing,67.3,69.3
+Tajikistan,2009,Developing,66.7,69.15
+Tajikistan,2008,Developing,66.4,69.0
+Tajikistan,2007,Developing,66.1,69.0
+Tajikistan,2006,Developing,65.9,68.74
+Tajikistan,2005,Developing,65.5,68.43
+Tajikistan,2004,Developing,65.9,68.39
+Tajikistan,2003,Developing,65.2,67.61
+Tajikistan,2002,Developing,64.3,67.05
+Tajikistan,2001,Developing,64.0,66.93
+Tajikistan,2000,Developing,63.7,66.68
+Thailand,2015,Developing,74.9,73.88
+Thailand,2014,Developing,74.6,73.1
+Thailand,2013,Developing,74.5,73.02
+Thailand,2012,Developing,74.3,72.92
+Thailand,2011,Developing,74.1,72.47
+Thailand,2010,Developing,73.9,72.12
+Thailand,2009,Developing,73.7,71.88
+Thailand,2008,Developing,73.5,71.56
+Thailand,2007,Developing,73.3,70.82
+Thailand,2006,Developing,73.0,70.57
+Thailand,2005,Developing,72.5,70.33
+Thailand,2004,Developing,71.6,69.55
+Thailand,2003,Developing,71.7,69.31
+Thailand,2002,Developing,71.4,66.03
+Thailand,2001,Developing,71.2,65.18
+Thailand,2000,Developing,71.1,65.19
+The former Yugoslav republic of Macedonia,2015,Developing,75.7,75.69
+The former Yugoslav republic of Macedonia,2014,Developing,75.5,75.37
+The former Yugoslav republic of Macedonia,2013,Developing,75.3,75.46
+The former Yugoslav republic of Macedonia,2012,Developing,75.1,75.35
+The former Yugoslav republic of Macedonia,2011,Developing,74.9,75.24
+The former Yugoslav republic of Macedonia,2010,Developing,74.7,75.22
+The former Yugoslav republic of Macedonia,2009,Developing,74.4,75.22
+The former Yugoslav republic of Macedonia,2008,Developing,74.2,75.01
+The former Yugoslav republic of Macedonia,2007,Developing,73.5,75.13
+The former Yugoslav republic of Macedonia,2006,Developing,73.7,74.51
+The former Yugoslav republic of Macedonia,2005,Developing,73.6,73.25
+The former Yugoslav republic of Macedonia,2004,Developing,73.5,73.29
+The former Yugoslav republic of Macedonia,2003,Developing,73.2,73.5
+The former Yugoslav republic of Macedonia,2002,Developing,72.8,73.45
+The former Yugoslav republic of Macedonia,2001,Developing,73.1,73.5
+The former Yugoslav republic of Macedonia,2000,Developing,72.6,73.49
+Timor-Leste,2015,Developing,68.3,71.69
+Timor-Leste,2014,Developing,68.0,70.81
+Timor-Leste,2013,Developing,67.7,71.09
+Timor-Leste,2012,Developing,67.4,71.01
+Timor-Leste,2011,Developing,67.2,70.55
+Timor-Leste,2010,Developing,66.9,70.48
+Timor-Leste,2009,Developing,66.6,70.19
+Timor-Leste,2008,Developing,66.2,68.71
+Timor-Leste,2007,Developing,65.8,67.81
+Timor-Leste,2006,Developing,64.9,67.17
+Timor-Leste,2005,Developing,63.7,66.23
+Timor-Leste,2004,Developing,62.3,64.21
+Timor-Leste,2003,Developing,61.0,65.21
+Timor-Leste,2002,Developing,62.0,63.5
+Timor-Leste,2001,Developing,59.4,63.09
+Timor-Leste,2000,Developing,58.7,62.37
+Togo,2015,Developing,59.9,62.58
+Togo,2014,Developing,59.7,62.12
+Togo,2013,Developing,59.4,62.15
+Togo,2012,Developing,58.9,62.07
+Togo,2011,Developing,58.3,62.44
+Togo,2010,Developing,57.4,60.77
+Togo,2009,Developing,56.7,57.96
+Togo,2008,Developing,56.2,56.83
+Togo,2007,Developing,55.9,57.22
+Togo,2006,Developing,55.7,57.36
+Togo,2005,Developing,55.0,55.87
+Togo,2004,Developing,54.9,56.09
+Togo,2003,Developing,54.7,55.94
+Togo,2002,Developing,54.7,55.45
+Togo,2001,Developing,54.6,54.94
+Togo,2000,Developing,54.6,55.62
+Tonga,2015,Developing,73.5,76.71
+Tonga,2014,Developing,73.3,76.23
+Tonga,2013,Developing,73.2,76.22
+Tonga,2012,Developing,73.0,76.14
+Tonga,2011,Developing,72.9,77.3
+Tonga,2010,Developing,72.8,76.09
+Tonga,2009,Developing,72.5,75.92
+Tonga,2008,Developing,72.6,75.98
+Tonga,2007,Developing,72.5,75.52
+Tonga,2006,Developing,72.4,75.46
+Tonga,2005,Developing,72.3,77.3
+Tonga,2004,Developing,72.2,75.82
+Tonga,2003,Developing,72.0,75.51
+Tonga,2002,Developing,71.9,75.36
+Tonga,2001,Developing,71.8,75.4
+Tonga,2000,Developing,71.6,75.29
+Trinidad and Tobago,2015,Developing,71.2,74.24
+Trinidad and Tobago,2014,Developing,71.1,73.14
+Trinidad and Tobago,2013,Developing,71.0,72.98
+Trinidad and Tobago,2012,Developing,78.0,72.83
+Trinidad and Tobago,2011,Developing,76.0,72.82
+Trinidad and Tobago,2010,Developing,74.0,72.26
+Trinidad and Tobago,2009,Developing,71.0,72.97
+Trinidad and Tobago,2008,Developing,69.9,72.6
+Trinidad and Tobago,2007,Developing,69.7,70.74
+Trinidad and Tobago,2006,Developing,69.6,71.55
+Trinidad and Tobago,2005,Developing,69.5,71.54
+Trinidad and Tobago,2004,Developing,69.4,69.48
+Trinidad and Tobago,2003,Developing,69.3,70.84
+Trinidad and Tobago,2002,Developing,69.2,69.52
+Trinidad and Tobago,2001,Developing,69.1,69.11
+Trinidad and Tobago,2000,Developing,69.1,69.12
+Tunisia,2015,Developing,75.3,74.55
+Tunisia,2014,Developing,75.1,74.02
+Tunisia,2013,Developing,74.9,73.88
+Tunisia,2012,Developing,74.9,74.0
+Tunisia,2011,Developing,74.8,74.02
+Tunisia,2010,Developing,74.8,74.01
+Tunisia,2009,Developing,74.7,73.71
+Tunisia,2008,Developing,74.7,72.59
+Tunisia,2007,Developing,74.6,72.81
+Tunisia,2006,Developing,74.4,73.38
+Tunisia,2005,Developing,74.2,72.93
+Tunisia,2004,Developing,74.0,72.67
+Tunisia,2003,Developing,73.7,72.96
+Tunisia,2002,Developing,73.5,72.57
+Tunisia,2001,Developing,73.2,73.13
+Tunisia,2000,Developing,72.9,73.23
+Turkey,2015,Developing,75.8,74.07
+Turkey,2014,Developing,75.5,73.57
+Turkey,2013,Developing,75.2,73.44
+Turkey,2012,Developing,74.8,73.78
+Turkey,2011,Developing,74.5,73.93
+Turkey,2010,Developing,74.2,73.88
+Turkey,2009,Developing,73.9,73.79
+Turkey,2008,Developing,73.5,73.58
+Turkey,2007,Developing,73.2,73.5
+Turkey,2006,Developing,72.8,72.92
+Turkey,2005,Developing,72.4,72.63
+Turkey,2004,Developing,72.0,73.23
+Turkey,2003,Developing,71.6,72.8
+Turkey,2002,Developing,71.2,73.28
+Turkey,2001,Developing,78.0,72.53
+Turkey,2000,Developing,74.0,72.65
+Turkmenistan,2015,Developing,66.3,68.83
+Turkmenistan,2014,Developing,66.0,68.95
+Turkmenistan,2013,Developing,65.4,67.8
+Turkmenistan,2012,Developing,65.6,71.77
+Turkmenistan,2011,Developing,65.6,68.43
+Turkmenistan,2010,Developing,65.8,68.71
+Turkmenistan,2009,Developing,65.6,67.42
+Turkmenistan,2008,Developing,64.5,65.24
+Turkmenistan,2007,Developing,64.1,64.09
+Turkmenistan,2006,Developing,63.7,64.22
+Turkmenistan,2005,Developing,63.3,63.18
+Turkmenistan,2004,Developing,63.5,64.09
+Turkmenistan,2003,Developing,63.4,65.02
+Turkmenistan,2002,Developing,63.3,65.38
+Turkmenistan,2001,Developing,64.0,65.99
+Turkmenistan,2000,Developing,63.8,65.51
+Uganda,2015,Developing,62.3,58.89
+Uganda,2014,Developing,61.5,58.53
+Uganda,2013,Developing,67.0,57.76
+Uganda,2012,Developing,60.0,56.2
+Uganda,2011,Developing,59.3,56.08
+Uganda,2010,Developing,58.4,55.54
+Uganda,2009,Developing,57.5,55.28
+Uganda,2008,Developing,56.3,54.03
+Uganda,2007,Developing,55.5,52.88
+Uganda,2006,Developing,54.9,53.01
+Uganda,2005,Developing,53.2,53.32
+Uganda,2004,Developing,51.3,53.16
+Uganda,2003,Developing,51.0,52.46
+Uganda,2002,Developing,48.8,51.46
+Uganda,2001,Developing,47.7,50.09
+Uganda,2000,Developing,46.6,49.02
+Ukraine,2015,Developing,71.3,72.08
+Ukraine,2014,Developing,78.0,72.85
+Ukraine,2013,Developing,71.0,72.37
+Ukraine,2012,Developing,77.0,72.63
+Ukraine,2011,Developing,75.0,72.16
+Ukraine,2010,Developing,69.8,71.78
+Ukraine,2009,Developing,69.2,70.7
+Ukraine,2008,Developing,67.7,67.66
+Ukraine,2007,Developing,67.5,67.41
+Ukraine,2006,Developing,67.7,68.12
+Ukraine,2005,Developing,67.0,67.45
+Ukraine,2004,Developing,67.4,68.39
+Ukraine,2003,Developing,67.6,68.54
+Ukraine,2002,Developing,67.6,68.05
+Ukraine,2001,Developing,67.7,67.91
+Ukraine,2000,Developing,67.5,67.5
+United Arab Emirates,2015,Developing,77.1,76.43
+United Arab Emirates,2014,Developing,76.9,76.48
+United Arab Emirates,2013,Developing,76.7,76.04
+United Arab Emirates,2012,Developing,76.5,76.24
+United Arab Emirates,2011,Developing,76.3,76.0
+United Arab Emirates,2010,Developing,76.2,76.11
+United Arab Emirates,2009,Developing,76.0,76.09
+United Arab Emirates,2008,Developing,75.8,76.38
+United Arab Emirates,2007,Developing,75.6,76.3
+United Arab Emirates,2006,Developing,75.4,76.23
+United Arab Emirates,2005,Developing,75.3,75.93
+United Arab Emirates,2004,Developing,75.1,75.65
+United Arab Emirates,2003,Developing,74.9,75.46
+United Arab Emirates,2002,Developing,74.7,74.83
+United Arab Emirates,2001,Developing,74.5,74.3
+United Arab Emirates,2000,Developing,74.2,73.83
+United Kingdom of Great Britain and Northern Ireland,2015,Developed,81.2,77.74
+United Kingdom of Great Britain and Northern Ireland,2014,Developed,81.0,78.33
+United Kingdom of Great Britain and Northern Ireland,2013,Developed,87.0,78.29
+United Kingdom of Great Britain and Northern Ireland,2012,Developed,86.0,78.23
+United Kingdom of Great Britain and Northern Ireland,2011,Developed,86.0,78.13
+United Kingdom of Great Britain and Northern Ireland,2010,Developed,82.0,78.12
+United Kingdom of Great Britain and Northern Ireland,2009,Developed,81.0,78.07
+United Kingdom of Great Britain and Northern Ireland,2008,Developed,79.6,77.73
+United Kingdom of Great Britain and Northern Ireland,2007,Developed,79.5,77.7
+United Kingdom of Great Britain and Northern Ireland,2006,Developed,79.3,77.87
+United Kingdom of Great Britain and Northern Ireland,2005,Developed,79.0,77.33
+United Kingdom of Great Britain and Northern Ireland,2004,Developed,78.8,77.34
+United Kingdom of Great Britain and Northern Ireland,2003,Developed,78.3,77.73
+United Kingdom of Great Britain and Northern Ireland,2002,Developed,78.2,77.66
+United Kingdom of Great Britain and Northern Ireland,2001,Developed,78.0,77.54
+United Kingdom of Great Britain and Northern Ireland,2000,Developed,77.8,77.42
+United Republic of Tanzania,2015,Developing,61.8,60.26
+United Republic of Tanzania,2014,Developing,67.0,62.92
+United Republic of Tanzania,2013,Developing,59.7,57.79
+United Republic of Tanzania,2012,Developing,58.6,53.0
+United Republic of Tanzania,2011,Developing,58.3,53.44
+United Republic of Tanzania,2010,Developing,57.5,61.4
+United Republic of Tanzania,2009,Developing,56.9,53.65
+United Republic of Tanzania,2008,Developing,56.2,52.6
+United Republic of Tanzania,2007,Developing,54.5,52.05
+United Republic of Tanzania,2006,Developing,53.1,51.69
+United Republic of Tanzania,2005,Developing,52.2,50.61
+United Republic of Tanzania,2004,Developing,51.5,51.36
+United Republic of Tanzania,2003,Developing,58.0,51.19
+United Republic of Tanzania,2002,Developing,52.0,59.45
+United Republic of Tanzania,2001,Developing,49.6,57.65
+United Republic of Tanzania,2000,Developing,49.2,49.64
+United States of America,2015,Developed,79.3,78.33
+United States of America,2014,Developed,79.1,80.11
+United States of America,2013,Developed,78.9,79.79
+United States of America,2012,Developed,78.8,79.45
+United States of America,2011,Developed,78.7,79.84
+United States of America,2010,Developed,78.7,79.63
+United States of America,2009,Developed,78.5,79.62
+United States of America,2008,Developed,78.2,79.93
+United States of America,2007,Developed,78.1,79.61
+United States of America,2006,Developed,77.8,77.31
+United States of America,2005,Developed,77.5,77.54
+United States of America,2004,Developed,77.5,77.52
+United States of America,2003,Developed,77.2,76.8
+United States of America,2002,Developed,77.0,76.72
+United States of America,2001,Developed,76.9,76.83
+United States of America,2000,Developed,76.8,76.46
+Uruguay,2015,Developing,77.0,76.13
+Uruguay,2014,Developing,76.8,76.08
+Uruguay,2013,Developing,76.8,76.04
+Uruguay,2012,Developing,76.5,75.92
+Uruguay,2011,Developing,77.0,76.34
+Uruguay,2010,Developing,76.3,75.88
+Uruguay,2009,Developing,76.6,75.51
+Uruguay,2008,Developing,76.4,75.18
+Uruguay,2007,Developing,75.4,75.18
+Uruguay,2006,Developing,76.2,75.74
+Uruguay,2005,Developing,75.7,75.51
+Uruguay,2004,Developing,75.4,75.58
+Uruguay,2003,Developing,75.4,75.69
+Uruguay,2002,Developing,75.4,75.09
+Uruguay,2001,Developing,75.2,75.15
+Uruguay,2000,Developing,75.1,74.81
+Uzbekistan,2015,Developing,69.4,71.69
+Uzbekistan,2014,Developing,69.2,70.86
+Uzbekistan,2013,Developing,69.1,70.97
+Uzbekistan,2012,Developing,68.8,71.04
+Uzbekistan,2011,Developing,68.5,71.19
+Uzbekistan,2010,Developing,68.3,70.82
+Uzbekistan,2009,Developing,68.0,70.77
+Uzbekistan,2008,Developing,67.9,70.49
+Uzbekistan,2007,Developing,67.8,69.76
+Uzbekistan,2006,Developing,67.6,69.89
+Uzbekistan,2005,Developing,67.3,68.63
+Uzbekistan,2004,Developing,67.8,69.72
+Uzbekistan,2003,Developing,67.2,69.0
+Uzbekistan,2002,Developing,67.1,68.61
+Uzbekistan,2001,Developing,67.4,68.56
+Uzbekistan,2000,Developing,67.1,66.96
+Vanuatu,2015,Developing,72.0,70.59
+Vanuatu,2014,Developing,71.7,70.12
+Vanuatu,2013,Developing,71.6,69.95
+Vanuatu,2012,Developing,71.4,69.08
+Vanuatu,2011,Developing,71.2,70.33
+Vanuatu,2010,Developing,71.0,70.25
+Vanuatu,2009,Developing,78.0,69.88
+Vanuatu,2008,Developing,75.0,69.82
+Vanuatu,2007,Developing,73.0,69.65
+Vanuatu,2006,Developing,71.0,69.0
+Vanuatu,2005,Developing,69.9,68.58
+Vanuatu,2004,Developing,69.6,68.64
+Vanuatu,2003,Developing,69.4,67.94
+Vanuatu,2002,Developing,69.3,67.76
+Vanuatu,2001,Developing,69.1,67.47
+Vanuatu,2000,Developing,69.0,66.9
+Venezuela (Bolivarian Republic of),2015,Developing,74.1,74.57
+Venezuela (Bolivarian Republic of),2014,Developing,73.9,74.17
+Venezuela (Bolivarian Republic of),2013,Developing,73.8,73.99
+Venezuela (Bolivarian Republic of),2012,Developing,73.7,73.18
+Venezuela (Bolivarian Republic of),2011,Developing,73.8,74.09
+Venezuela (Bolivarian Republic of),2010,Developing,73.7,74.11
+Venezuela (Bolivarian Republic of),2009,Developing,73.6,73.42
+Venezuela (Bolivarian Republic of),2008,Developing,73.2,73.13
+Venezuela (Bolivarian Republic of),2007,Developing,73.4,73.11
+Venezuela (Bolivarian Republic of),2006,Developing,73.6,72.87
+Venezuela (Bolivarian Republic of),2005,Developing,73.6,73.36
+Venezuela (Bolivarian Republic of),2004,Developing,73.3,73.14
+Venezuela (Bolivarian Republic of),2003,Developing,72.4,72.28
+Venezuela (Bolivarian Republic of),2002,Developing,73.1,71.76
+Venezuela (Bolivarian Republic of),2001,Developing,72.5,71.93
+Venezuela (Bolivarian Republic of),2000,Developing,72.5,72.04
+Viet Nam,2015,Developing,76.0,73.81
+Viet Nam,2014,Developing,75.9,73.68
+Viet Nam,2013,Developing,75.7,72.61
+Viet Nam,2012,Developing,75.6,73.97
+Viet Nam,2011,Developing,75.4,73.39
+Viet Nam,2010,Developing,75.2,73.01
+Viet Nam,2009,Developing,75.0,72.93
+Viet Nam,2008,Developing,74.9,71.24
+Viet Nam,2007,Developing,74.7,70.78
+Viet Nam,2006,Developing,74.6,70.59
+Viet Nam,2005,Developing,74.4,70.47
+Viet Nam,2004,Developing,74.2,70.49
+Viet Nam,2003,Developing,74.0,70.52
+Viet Nam,2002,Developing,73.8,69.45
+Viet Nam,2001,Developing,73.6,71.12
+Viet Nam,2000,Developing,73.4,71.03
+Yemen,2015,Developing,65.7,64.34
+Yemen,2014,Developing,65.4,64.25
+Yemen,2013,Developing,65.4,64.2
+Yemen,2012,Developing,64.7,63.57
+Yemen,2011,Developing,64.6,63.59
+Yemen,2010,Developing,64.4,63.56
+Yemen,2009,Developing,64.1,63.45
+Yemen,2008,Developing,63.8,63.43
+Yemen,2007,Developing,63.4,65.91
+Yemen,2006,Developing,63.0,63.29
+Yemen,2005,Developing,62.6,63.61
+Yemen,2004,Developing,62.2,63.17
+Yemen,2003,Developing,61.9,62.81
+Yemen,2002,Developing,61.5,64.95
+Yemen,2001,Developing,61.1,63.0
+Yemen,2000,Developing,68.0,63.02
+Zambia,2015,Developing,61.8,59.69
+Zambia,2014,Developing,61.1,60.02
+Zambia,2013,Developing,63.0,58.5
+Zambia,2012,Developing,59.2,56.3
+Zambia,2011,Developing,58.2,56.18
+Zambia,2010,Developing,58.0,55.57
+Zambia,2009,Developing,57.4,56.22
+Zambia,2008,Developing,55.7,54.76
+Zambia,2007,Developing,52.6,50.66
+Zambia,2006,Developing,58.0,49.35
+Zambia,2005,Developing,49.3,49.66
+Zambia,2004,Developing,47.9,48.61
+Zambia,2003,Developing,46.4,52.9
+Zambia,2002,Developing,45.5,52.4
+Zambia,2001,Developing,44.6,48.21
+Zambia,2000,Developing,43.8,47.96
+Zimbabwe,2015,Developing,67.0,57.64
+Zimbabwe,2014,Developing,59.2,56.33
+Zimbabwe,2013,Developing,58.0,55.13
+Zimbabwe,2012,Developing,56.6,54.38
+Zimbabwe,2011,Developing,54.9,52.11
+Zimbabwe,2010,Developing,52.4,49.34
+Zimbabwe,2009,Developing,50.0,48.26
+Zimbabwe,2008,Developing,48.2,47.76
+Zimbabwe,2007,Developing,46.6,52.03
+Zimbabwe,2006,Developing,45.4,53.02
+Zimbabwe,2005,Developing,44.6,47.99
+Zimbabwe,2004,Developing,44.3,47.77
+Zimbabwe,2003,Developing,44.5,48.01
+Zimbabwe,2002,Developing,44.8,52.04
+Zimbabwe,2001,Developing,45.3,48.31
+Zimbabwe,2000,Developing,46.0,47.95
