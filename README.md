@@ -24,6 +24,7 @@ See [README_UPDATES.md](README_UPDATES.md) for the full list of changes.
 - [Experimental results](#experimental-results)
 - [Running the project](#running-the-project)
 - [Testing on unseen countries](#testing-on-unseen-countries)
+- [Interactive app](#interactive-app)
 - [Limitations](#limitations)
 - [Conclusion](#conclusion)
 
@@ -206,6 +207,24 @@ Run the training (about one minute) and the automated checks from the project fo
 python -m src.model
 python -m pytest
 ```
+
+## Interactive app
+
+After installing the libraries, start the app from the project folder:
+
+```bash
+streamlit run app.py
+```
+
+It opens in the browser at http://localhost:8501 and has five pages:
+
+- **Overview:** world map by year, highest and lowest countries, and the main findings
+- **Explore:** countries compared over time, and any factor plotted against life expectancy
+- **Predict:** the model's estimate for a country, updated as you change the main factors
+- **Model:** model comparison, most important factors, and the largest errors
+- **About:** data, method, limitations and credits
+
+The map needs an internet connection to load country shapes.
 
 ## Limitations
 
