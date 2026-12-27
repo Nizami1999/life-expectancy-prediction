@@ -43,7 +43,7 @@ The project answers three questions:
 | 📥 Data script | Downloads the official figures | `src/data.py` |
 | ✅ Automated checks | Test the data, model and app | `tests/` |
 
-The original notebook comes from [Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects). The changes made to it are listed in [Part 3](#-part-3-the-notebook).
+The changes made to the notebook are listed in [Part 3](#-part-3-the-notebook).
 
 ---
 
