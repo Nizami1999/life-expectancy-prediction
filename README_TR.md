@@ -43,7 +43,7 @@ Proje üç soruya yanıt arar:
 | 📥 Veri betiği | Resmî verileri indirir | `src/data.py` |
 | ✅ Otomatik kontroller | Veriyi, modeli ve uygulamayı sınar | `tests/` |
 
-Özgün not defteri [Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects) deposundan alınmıştır. Not defterinde yapılan değişiklikler [Bölüm 3](#-bölüm-3-not-defteri) içinde listelenmiştir.
+Not defterinde yapılan değişiklikler [Bölüm 3](#-bölüm-3-not-defteri) içinde listelenmiştir.
 
 ---
 

@@ -43,9 +43,7 @@ Its settings are {settings}.
 - Many official figures are estimates and can be revised.
 
 ### Credits
-The original notebook comes from
-[Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects).
-The code for this version is on [GitHub](https://github.com/Nizami1999/life-expectancy-prediction).
+The code for this project is on [GitHub](https://github.com/Nizami1999/life-expectancy-prediction).
 """
 
 turkish = f"""
@@ -81,9 +79,7 @@ Ayarları: {settings}.
 - Resmî değerlerin çoğu tahmindir ve sonradan güncellenebilir.
 
 ### Kaynaklar
-Özgün not defteri
-[Machine-Learning-Data-Science-Projects](https://github.com/Ahmadova11/Machine-Learning-Data-Science-Projects)
-deposundan alınmıştır. Bu sürümün kodu [GitHub](https://github.com/Nizami1999/life-expectancy-prediction) üzerindedir.
+Bu projenin kodu [GitHub](https://github.com/Nizami1999/life-expectancy-prediction) üzerindedir.
 """
 
 st.markdown(t(english, turkish))
